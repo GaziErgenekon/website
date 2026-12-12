@@ -47,12 +47,21 @@ const Footer = () => {
               <ul className="col-start gap-3 mt-2">
                 {links.map((link) => (
                   <li key={link.key}>
-                    <Link
-                      to={link.href}
-                      className="hover:text-primary transition-colors"
-                    >
-                      {t(link.key)}
-                    </Link>
+                    {link.href.includes("#") ? (
+                      <a
+                        href={link.href}
+                        className="hover:text-primary transition-colors"
+                      >
+                        {t(link.key)}
+                      </a>
+                    ) : (
+                      <Link
+                        to={link.href}
+                        className="hover:text-primary transition-colors"
+                      >
+                        {t(link.key)}
+                      </Link>
+                    )}
                   </li>
                 ))}
               </ul>
