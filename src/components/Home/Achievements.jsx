@@ -89,9 +89,11 @@ const Achievements = () => {
               <div className="px-4 md:px-0 flex flex-col justify-between w-full">
                 <div>
                   <span className="inline-block bg-primary/20 text-primary px-4 py-1 rounded-full text-xs font-bold tracking-wider mb-3">
-                    {item.link
-                      ? t("achievements.badgeActivity")
-                      : t("achievements.badgeAward")}
+                    {item.badge
+                      ? tx(item.badge)
+                      : item.link
+                        ? t("achievements.badgeActivity")
+                        : t("achievements.badgeAward")}
                   </span>
                   <div className="row-center gap-3 mb-2">
                     <div className="p-2 rounded-lg border border-primary/20 bg-primary/5 text-primary flex-center">

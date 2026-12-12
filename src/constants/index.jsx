@@ -83,6 +83,98 @@ export const sponsors = pa([
 
 export const achievements = pa([
   {
+    id: 5,
+    year: "2026",
+    title: {
+      tr: "E-Safe 11. Siber Güvenlik Zirvesi'nde İkincilik",
+      en: "2nd Place at the E-Safe 11th Cybersecurity Summit",
+    },
+    desc: {
+      tr: "4 Kasım 2026'da Ankara'da düzenlenen E-Safe 11. Siber Güvenlik Zirvesi kapsamındaki yarışmada GaziSiber'i temsil eden ekibimiz ikincilik elde etti. Abdullah Zeynel, Gökhan Tonkal, Ahmet Kılıç, Batuhan Canal ve Aliberk Sandıkçı'dan oluşan ekibimiz, siber güvenlik alanındaki yetkinliğini bir kez daha sahaya taşıdı.",
+      en: "At the competition within the E-Safe 11th Cybersecurity Summit held in Ankara on November 4, 2026, our team representing GaziSiber achieved 2nd place. Our team of Abdullah Zeynel, Gökhan Tonkal, Ahmet Kılıç, Batuhan Canal and Aliberk Sandıkçı once again demonstrated its cybersecurity competence on stage.",
+    },
+    mainImage: "/oduller/gazisiber/e-safe-11.webp",
+    thumbnails: [
+      asset("/oduller/gazisiber/e-safe-11-1.webp"),
+      asset("/oduller/gazisiber/e-safe-11-5.webp"),
+      {
+        logo: "/logolar/gazisiber_logo.png",
+        url: "https://gazisiber.org/etkinlik-detay.html?id=e-safe-11-ikincilik",
+        title: "GaziSiber",
+      },
+    ],
+  },
+  {
+    id: 6,
+    year: "2026",
+    title: {
+      tr: "TEKNOFEST 2026 Pardus'ta Birincilik",
+      en: "1st Place at TEKNOFEST 2026 Pardus",
+    },
+    desc: {
+      tr: "GaziSiber Özgür Yazılım ve Linux Ekibi bünyesindeki Anadolu Penguenleri Takımı, TÜBİTAK tarafından düzenlenen TEKNOFEST 2026 Pardus Hata Yakalama ve Öneri Yarışması'nda Geliştirme Kategorisi birinciliğini kazandı. Takım kaptanı Yunus Erdem Ergül, Murat Yalçın ve Eyyub Güler'in geliştirdiği Pardus Z Kütüphane ve akıllı kalem çözümleriyle üniversitemizi başarıyla temsil etti.",
+      en: "The Anadolu Penguenleri Team within GaziSiber's Libre Software and Linux Crew won 1st place in the Development Category of the TEKNOFEST 2026 Pardus Bug Hunting and Suggestion Competition organized by TÜBİTAK. With the Pardus Z Library and smart pen solutions developed by team captain Yunus Erdem Ergül, Murat Yalçın and Eyyub Güler, the team successfully represented our university.",
+    },
+    mainImage: "/oduller/gazisiber/anadolu-penguenleri.webp",
+    thumbnails: [
+      asset("/oduller/gazisiber/anadolu-penguenleri-2.webp"),
+      asset("/oduller/gazisiber/anadolu-penguenleri-3.webp"),
+      {
+        logo: "/logolar/gazi_logo.jpg",
+        url: "https://tyk.gazi.edu.tr/view/news/305057/universitemiz-anadolu-penguenleri-takimi-tubitak-teknofest-2026-pardus-hata-yakalama-ve-oneri-yarismasi-nda-gelistirme-kategorisi-birinciligini-elde-etti",
+        title: "Gazi Üniversitesi",
+      },
+      {
+        logo: "/logolar/gazisiber_logo.png",
+        url: "https://gazisiber.org/etkinlik-detay.html?id=teknofest-26-pardus-birincilik",
+        title: "GaziSiber",
+      },
+    ],
+  },
+  {
+    id: 7,
+    year: "2026",
+    title: {
+      tr: "DataForge'26'da Birincilik",
+      en: "1st Place at DataForge'26",
+    },
+    desc: {
+      tr: "Topluluğumuzdan Muhammed Emin Korkut, DataForge'26 yarışmasında birincilik elde etti. Veri odaklı çözümlerin ve yoğun rekabetin öne çıktığı organizasyonda kazanılan bu derece, topluluğumuzun veri ve yazılım alanındaki üretim gücünü bir kez daha gösterdi.",
+      en: "Muhammed Emin Korkut from our community won 1st place at the DataForge'26 competition. This result, achieved in an event where data-driven solutions and intense competition stood out, once again demonstrated our community's strength in data and software.",
+    },
+    mainImage: "/oduller/gazisiber/dataforge-26.webp",
+    imageFit: "object-contain",
+    thumbnails: [
+      asset("/oduller/gazisiber/dataforge-26-2.webp"),
+      {
+        logo: "/logolar/gazisiber_logo.png",
+        url: "https://gazisiber.org/etkinlik-detay.html?id=dataforge-26-birincilik",
+        title: "GaziSiber",
+      },
+    ],
+  },
+  {
+    id: 8,
+    year: "2026",
+    title: {
+      tr: "HACKMETU'26'da İkincilik",
+      en: "2nd Place at HACKMETU'26",
+    },
+    desc: {
+      tr: "Pardus LiderAhenk temalı HACKMETU'26'da GaziSiber ekibimiz ikincilik elde etti. Edip Hazuri, Aliberk Sandıkçı ve Yunus Erdem Ergül'den oluşan ekibimiz, ODTÜ'de düzenlenen yarışmada açık kaynak ekosistemi ve yerli teknolojiler odağındaki çözümüyle jüri karşısında güçlü bir performans sergiledi.",
+      en: "Our GaziSiber team achieved 2nd place at HACKMETU'26, themed around Pardus LiderAhenk. Our team of Edip Hazuri, Aliberk Sandıkçı and Yunus Erdem Ergül delivered a strong performance before the jury at the competition held at METU with a solution focused on the open-source ecosystem and indigenous technologies.",
+    },
+    mainImage: "/oduller/gazisiber/hackmetu-26.webp",
+    imageFit: "object-contain",
+    thumbnails: [
+      {
+        logo: "/logolar/gazisiber_logo.png",
+        url: "https://gazisiber.org/etkinlik-detay.html?id=hackmetu-26-ikincilik",
+        title: "GaziSiber",
+      },
+    ],
+  },
+  {
     id: 1,
     year: "2025",
     title: {
@@ -177,6 +269,27 @@ export const achievements = pa([
         logo: "/logolar/idef_logo.png",
         url: "https://gaziergenekonarge.idef.com.tr/",
         title: "IDEF",
+      },
+    ],
+  },
+  {
+    id: 9,
+    year: "2025",
+    badge: { tr: "DESTEK", en: "SUPPORT" },
+    title: {
+      tr: "E-Safe Siber Güvenlik Zirvesi Desteği",
+      en: "Support for the E-Safe Cybersecurity Summit",
+    },
+    desc: {
+      tr: "E-Safe Siber Güvenlik Zirvesi'nin destekleyen topluluklarından biri olarak yer aldık. Zirvede siber güvenlik ekosisteminin paydaşlarıyla bir araya gelerek bilgi ve deneyim paylaşımına katkı sunduk.",
+      en: "We took part as one of the supporting communities of the E-Safe Cybersecurity Summit. We came together with stakeholders of the cybersecurity ecosystem and contributed to knowledge and experience sharing.",
+    },
+    mainImage: "/oduller/gazisiber/e-safe-destek.webp",
+    thumbnails: [
+      {
+        logo: "/logolar/gazisiber_logo.png",
+        url: "https://gazisiber.org/etkinlik-detay.html?id=e-safe-zirve-destegi",
+        title: "GaziSiber",
       },
     ],
   },
@@ -465,7 +578,7 @@ export const stats = [
     color: "primary",
   },
   {
-    title: "4+",
+    title: "8+",
     value: { tr: "Ödül", en: "Awards" },
     color: "primary",
   },
