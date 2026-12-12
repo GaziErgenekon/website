@@ -1,7 +1,7 @@
 import React from "react";
 import { FaPaperPlane, FaLinkedinIn, FaEnvelope, FaPhone } from "react-icons/fa";
 import Button from "../ui/Button";
-import { teamContact } from "../../constants";
+import { teamContact, teamStructure } from "../../constants";
 import emailjs from "@emailjs/browser";
 import { useState } from "react";
 import { AiOutlineLoading3Quarters } from "react-icons/ai";
@@ -17,6 +17,7 @@ const SHOW_CONTACT_FORM = false;
 const Contact = () => {
   const [isLoading, setLoading] = useState(false);
   const { t, tx } = useLanguage();
+  const viceCaptain = teamStructure.leadership[1];
   const onSubmit = async (e) => {
     e.preventDefault();
 
@@ -95,63 +96,101 @@ const Contact = () => {
     }
   };
   return (
-    <section className="w-full py-20 bg-background text-foreground relative">
-      <div id="contact" className="container px-4 mx-auto max-w-4xl">
-        <div className="text-center mb-16">
-          <h3 className="text-4xl  font-bold mb-4 sec-title text-gradient-b from-foreground to-foreground/20">
+    <section className="w-full py-12 sm:py-20 bg-background text-foreground relative">
+      <div id="contact" className="container px-4 mx-auto max-w-4xl scroll-mt-28">
+        <div className="text-center mb-10 sm:mb-16">
+          <h3 className="text-3xl sm:text-4xl font-bold mb-4 sec-title text-gradient-b from-foreground to-foreground/20">
             {t("contact.heading")}
           </h3>
-          <p className="text-foreground/60 text-lg font-light">
+          <p className="text-foreground/60 text-base sm:text-lg font-light">
             {t("contact.subtitle")}
           </p>
         </div>
 
-        <div className={SHOW_CONTACT_FORM ? "flex justify-center mb-16" : "flex justify-center"}>
-          <div className="col-center md:!flex-row gap-6 p-6 rounded-2xl border border-secondary/20 bg-transparent hover:border-primary/40 transition-all duration-300 w-full md:w-auto">
-            <div className="size-24 md:size-32 rounded-full p-1 border border-primary/30">
-              <img
-                src={teamContact.img}
-                alt="Abdullah Zeynel"
-                className="w-full h-full object-cover rounded-full hover:scale-105 transition-transform duration-500"
-              />
-            </div>
+        <div className={`max-w-4xl mx-auto ${SHOW_CONTACT_FORM ? "mb-16" : ""}`}>
+          <p className="text-center text-primary text-sm font-bold tracking-widest uppercase mb-4">
+            {t("team.captains")}
+          </p>
 
-            <div className="text-center md:text-left">
-              <h3 className="text-2xl font-bold text-foreground">
-                {teamContact.name}
-              </h3>
-              <p className="text-primary font-medium mb-3">
-                {tx(teamContact.title)}
-              </p>
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-6">
+            <div className="col-center md:!flex-row h-full gap-4 sm:gap-6 p-4 sm:p-6 rounded-2xl border border-secondary/20 bg-transparent hover:border-primary/40 transition-all duration-300 w-full">
+              <div className="size-20 xs:size-24 md:size-32 shrink-0 rounded-full p-1 border border-primary/30">
+                <img
+                  src={teamContact.img}
+                  alt={teamContact.name}
+                  className="w-full h-full object-cover rounded-full hover:scale-105 transition-transform duration-500"
+                />
+              </div>
 
-                <div className="flex-center md:justify-start gap-4 flex-wrap">
-                <a
-                  href={`mailto:${teamContact.email}`}
-                  className="flex items-center gap-2 text-foreground/60 hover:text-secondary transition-colors text-sm"
-                >
-                  <FaEnvelope />
-                  <span>{t("contact.email")}</span>
-                </a>
-                {teamContact.phone && (
+              <div className="text-center md:text-left w-full min-w-0">
+                <h3 className="text-2xl font-bold text-foreground">
+                  {teamContact.name}
+                </h3>
+                <p className="text-primary font-medium mb-3">
+                  {tx(teamContact.title)}
+                </p>
+
+                <div className="mt-2 grid w-full grid-cols-1 xs:grid-cols-2 gap-2 sm:gap-3 md:flex md:flex-wrap md:justify-start">
                   <a
-                    href={`tel:${teamContact.phone.replace(/\s/g, '')}`}
-                    className="flex items-center gap-2 text-foreground/60 hover:text-primary transition-colors text-sm"
+                    href={`mailto:${teamContact.email}`}
+                    aria-label={`${t("contact.email")}: ${teamContact.email}`}
+                    className="flex items-center justify-center md:justify-start gap-2 rounded-lg border border-secondary/10 px-3 py-3 text-foreground/70 hover:text-secondary hover:border-secondary/30 transition-colors text-sm"
                   >
-                    <FaPhone />
-                    <span>{teamContact.phone}</span>
+                    <FaEnvelope className="shrink-0" />
+                    <span className="break-all">{teamContact.email}</span>
                   </a>
-                )}
-                <a
-                  href={teamContact.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 text-foreground/60 hover:text-third transition-colors text-sm"
-                >
-                  <FaLinkedinIn />
-                  <span>{t("contact.linkedin")}</span>
-                </a>
+                  {teamContact.phone && (
+                    <a
+                      href={`tel:${teamContact.phone.replace(/\s/g, '')}`}
+                      className="flex items-center justify-center md:justify-start gap-2 rounded-lg border border-secondary/10 px-3 py-3 text-foreground/70 hover:text-primary hover:border-primary/30 transition-colors text-sm"
+                    >
+                      <FaPhone className="shrink-0" />
+                      <span>{teamContact.phone}</span>
+                    </a>
+                  )}
+                  <a
+                    href={teamContact.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-center md:justify-start gap-2 rounded-lg border border-secondary/10 px-3 py-3 text-foreground/70 hover:text-third hover:border-third/30 transition-colors text-sm"
+                  >
+                    <FaLinkedinIn className="shrink-0" />
+                    <span>{t("contact.linkedin")}</span>
+                  </a>
+                </div>
               </div>
             </div>
+
+            {viceCaptain && (
+              <div className="col-center md:!flex-row h-full gap-4 sm:gap-6 p-4 sm:p-6 rounded-2xl border border-secondary/20 bg-transparent hover:border-primary/40 transition-all duration-300 w-full">
+                <div className="size-20 xs:size-24 md:size-32 shrink-0 rounded-full p-1 border border-primary/30">
+                  <img
+                    src={viceCaptain.image}
+                    alt={viceCaptain.name}
+                    className="w-full h-full object-cover rounded-full hover:scale-105 transition-transform duration-500"
+                  />
+                </div>
+
+                <div className="text-center md:text-left w-full min-w-0">
+                  <h3 className="text-2xl font-bold text-foreground">
+                    {viceCaptain.name}
+                  </h3>
+                  <p className="text-primary font-medium mb-3">
+                    {tx(viceCaptain.role)}
+                  </p>
+
+                  <a
+                    href={viceCaptain.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center gap-2 rounded-lg border border-secondary/10 px-3 py-3 text-foreground/70 hover:text-third hover:border-third/30 transition-colors text-sm"
+                  >
+                    <FaLinkedinIn className="shrink-0" />
+                    <span>{t("contact.linkedin")}</span>
+                  </a>
+                </div>
+              </div>
+            )}
           </div>
         </div>
 

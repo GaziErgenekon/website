@@ -272,19 +272,24 @@ const ROLES = {
   electronics: { tr: "Elektronik Mühendisi", en: "Electronics Engineer" },
 };
 
+const CAPTAIN = {
+  name: "Aliberk SANDIKÇI",
+  image: "/uyeler_images/aliberk_sandikci.jpeg",
+  linkedin: "https://www.linkedin.com/in/asandikci/",
+};
+
 export const teamStructure = pa({
   leadership: [
     {
       role: ROLES.captain,
-      name: "Abdullah ZEYNEL",
-      image: "/yonetim_denetim_images/abdullah_zeynel.png",
-      linkedin: "https://www.linkedin.com/in/abdullah-zeynel/",
+      ...CAPTAIN,
     },
     {
       role: ROLES.viceCaptain,
-      name: "Zeren KAVAZ",
-      image: "/yonetim_denetim_images/zeren_kavaz.jpg",
-      linkedin: "https://www.linkedin.com/in/zerenkavaz/",
+      name: "Mehmet Asaf AKDOĞAN",
+      image: "/uyeler_images/mehmet_asaf_akdogan.jpg",
+      linkedin:
+        "https://www.linkedin.com/in/mehmet-asaf-akdo%C4%9Fan-85b822225/",
     },
   ],
   auditBoard: [
@@ -305,6 +310,12 @@ export const teamStructure = pa({
       name: "Yusuf Said SAMUR",
       image: "/yonetim_denetim_images/yusuf_said_samur.jpeg",
       linkedin: "https://www.linkedin.com/in/yusufsaidsamur/",
+    },
+    {
+      role: ROLES.audit,
+      name: "Zeren KAVAZ",
+      image: "/yonetim_denetim_images/zeren_kavaz.jpg",
+      linkedin: "https://www.linkedin.com/in/zerenkavaz/",
     },
   ],
   managementBoard: [
@@ -344,6 +355,12 @@ export const teamStructure = pa({
       name: "Hümeyra EKİNCİ",
       image: "/yonetim_denetim_images/humeyra_ekinci.jpg",
       linkedin: "https://www.linkedin.com/in/h%C3%BCmeyraekinci/",
+    },
+    {
+      role: ROLES.management,
+      name: "Abdullah ZEYNEL",
+      image: "/yonetim_denetim_images/abdullah_zeynel.png",
+      linkedin: "https://www.linkedin.com/in/abdullah-zeynel/",
     },
   ],
   subTeams: {
@@ -386,12 +403,6 @@ export const teamStructure = pa({
         image: "/uyeler_images/nehir_darici.jpg",
         linkedin: "https://www.linkedin.com/in/nehir-darıcı-636483331",
       },
-      {
-        name: "Aliberk SANDIKÇI",
-        role: ROLES.developer,
-        image: "/uyeler_images/aliberk_sandikci.jpeg",
-        linkedin: "https://www.linkedin.com/in/asandikci/",
-      },
     ],
     mechanics: [
       {
@@ -428,13 +439,6 @@ export const teamStructure = pa({
         linkedin:
           "https://www.linkedin.com/in/ozan-bilgin-898040385?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
       },
-      {
-        name: "Mehmet Asaf AKDOĞAN",
-        role: ROLES.electronics,
-        image: "/uyeler_images/mehmet_asaf_akdogan.jpg",
-        linkedin:
-          "https://www.linkedin.com/in/mehmet-asaf-akdo%C4%9Fan-85b822225/",
-      },
     ],
   },
 });
@@ -469,12 +473,12 @@ export const stats = [
 ];
 
 export const teamContact = pa({
-  name: "Abdullah ZEYNEL",
+  name: CAPTAIN.name,
   title: { tr: "Takım Kaptanı", en: "Team Captain" },
-  email: "info@teamergenekon.org",
-  phone: "+90 552 264 49 55",
-  img: "/yonetim_denetim_images/abdullah_zeynel.png",
-  linkedin: "https://linkedin.com/company/team-ergenekon",
+  email: "bilgi@teamergenekon.org",
+  phone: "+90 501 621 27 43",
+  img: CAPTAIN.image,
+  linkedin: CAPTAIN.linkedin,
   instagram: "https://www.instagram.com/team.ergenekon",
   linktree: "https://linktr.ee/ergenekon",
   location: "Gazi Üniversitesi, Ankara",
