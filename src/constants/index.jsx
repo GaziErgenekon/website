@@ -422,7 +422,6 @@ export const teamStructure = pa({
       {
         name: "Ata Efe AY",
         role: ROLES.electronics,
-        image: "/uyeler_images/ata_efe_ay.jpeg",
         linkedin: "https://www.linkedin.com/in/efe-ata-ay-b96b01386/",
       },
       {

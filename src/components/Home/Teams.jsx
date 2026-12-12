@@ -8,36 +8,53 @@ const Teams = () => {
   const [activeTab, setActiveTab] = useState("software");
   const { t, tx } = useLanguage();
 
-  const MemberCard = ({ member, compact = false }) => (
-    <div className={`col-center text-center border border-secondary/10 rounded-xl bg-transparent hover:border-primary/50 transition-colors duration-300 ${compact ? "p-3 sm:p-4" : "p-4 sm:p-6"}`}>
-      <div className={`rounded-full overflow-hidden border-2 border-secondary/5 ${compact ? "size-20 sm:size-24 mb-3" : "size-28 xs:size-32 sm:size-40 lg:size-48 mb-4"}`}>
-        <img
-          src={member.image}
-          alt={member.name}
-          loading="lazy"
-          decoding="async"
-          className="size-full object-cover hover:scale-110 transition-transform duration-500"
-        />
+  const MemberCard = ({ member, compact = false }) => {
+    const initials = member.name
+      .split(" ")
+      .filter(Boolean)
+      .map((part) => part[0])
+      .slice(0, 2)
+      .join("");
+
+    return (
+      <div className={`col-center text-center border border-secondary/10 rounded-xl bg-transparent hover:border-primary/50 transition-colors duration-300 ${compact ? "p-3 sm:p-4" : "p-4 sm:p-6"}`}>
+        <div className={`relative rounded-full overflow-hidden border-2 border-secondary/5 bg-secondary/10 ${compact ? "size-20 sm:size-24 mb-3" : "size-28 xs:size-32 sm:size-40 lg:size-48 mb-4"}`}>
+          <span className={`absolute inset-0 flex-center font-bold text-foreground/50 ${compact ? "text-xl" : "text-3xl"}`}>
+            {initials}
+          </span>
+          {member.image && (
+            <img
+              src={member.image}
+              alt={member.name}
+              loading="lazy"
+              decoding="async"
+              onError={(e) => {
+                e.currentTarget.style.display = "none";
+              }}
+              className="relative size-full object-cover hover:scale-110 transition-transform duration-500"
+            />
+          )}
+        </div>
+
+        <h3 className={`font-bold text-foreground mb-1 ${compact ? "text-base sm:text-lg" : "text-lg sm:text-xl"}`}>{member.name}</h3>
+
+        <p className={`text-foreground/60 ${compact ? "text-xs mb-2" : "text-sm mb-3"}`}>{tx(member.role)}</p>
+
+        <div className="flex gap-4 justify-center mt-auto">
+          <Button asChild variant="outline" colorMode="info" size="icon" className="p-2">
+            <a
+              href={member.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`${member.name} LinkedIn`}
+            >
+              <FaLinkedinIn size={15} />
+            </a>
+          </Button>
+        </div>
       </div>
-
-      <h3 className={`font-bold text-foreground mb-1 ${compact ? "text-base sm:text-lg" : "text-lg sm:text-xl"}`}>{member.name}</h3>
-
-      <p className={`text-foreground/60 ${compact ? "text-xs mb-2" : "text-sm mb-3"}`}>{tx(member.role)}</p>
-
-      <div className="flex gap-4 justify-center mt-auto">
-        <Button asChild variant="outline" colorMode="info" size="icon" className="p-2">
-          <a
-            href={member.linkedin}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={`${member.name} LinkedIn`}
-          >
-            <FaLinkedinIn size={15} />
-          </a>
-        </Button>
-      </div>
-    </div>
-  );
+    );
+  };
 
   return (
     <section className="w-full py-12 sm:py-20 bg-background text-foreground">
