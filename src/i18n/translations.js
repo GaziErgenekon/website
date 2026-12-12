@@ -102,10 +102,11 @@ export const translations = {
     },
     join: {
       heading: "Bize Katıl",
-      subtitle: "Ekibimize katılmak için aşağıdaki formu doldurabilirsiniz.",
-      iframeTitle: "Ergenekon Üye Alım Formu",
-      fallbackPre: "Form görüntülenmiyorsa",
-      fallbackLink: "buradan doğrudan açabilirsiniz",
+      subtitle: "Ekibimize katılmak için başvuru bağlantımızı kullanabilirsiniz.",
+      ctaText:
+        "Başvuru formu ve güncel duyurularımız Linktree sayfamızda yer alıyor.",
+      openForm: "Başvuru Sayfasını Aç",
+      newTab: "Bağlantı yeni sekmede açılır.",
     },
     error: {
       title: "İstediğiniz sayfa bulunamadı :(",
@@ -225,10 +226,11 @@ export const translations = {
     },
     join: {
       heading: "Join Us",
-      subtitle: "You can fill out the form below to join our team.",
-      iframeTitle: "Ergenekon Membership Application Form",
-      fallbackPre: "If the form is not displayed,",
-      fallbackLink: "you can open it directly here",
+      subtitle: "Use our application link to join our team.",
+      ctaText:
+        "Our application form and latest announcements are on our Linktree page.",
+      openForm: "Open Application Page",
+      newTab: "The link opens in a new tab.",
     },
     error: {
       title: "The page you requested was not found :(",

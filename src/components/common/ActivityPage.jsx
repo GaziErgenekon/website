@@ -24,48 +24,48 @@ const ActivityPage = ({ activity }) => {
   useDocumentMeta(tx(activity.pageTitle), tx(activity.metaDescription));
 
   return (
-    <div className="container mt-40">
+    <div className="container mt-28 sm:mt-40">
       {/* Sayfa Başlığı */}
-      <div className="text-center mb-16 space-y-4">
-        <h2 className="text-4xl md:text-6xl font-bold pb-4 sec-title text-gradient-br from-foreground to-foreground/20">
+      <div className="text-center mb-10 sm:mb-16 space-y-4">
+        <h2 className="text-3xl sm:text-4xl md:text-6xl font-bold pb-4 sec-title text-gradient-br from-foreground to-foreground/20">
           {tx(activity.pageTitle)}
         </h2>
         <div className="w-24 h-1 bg-gradient-to-r from-primary to-secondary mx-auto rounded-full"></div>
-        <p className="text-xl text-foreground/60 max-w-3xl mx-auto font-light leading-relaxed">
+        <p className="text-base sm:text-xl text-foreground/60 max-w-3xl mx-auto font-light leading-relaxed">
           {tx(activity.pageSubtitle)}
         </p>
       </div>
 
       {/* Hero */}
-      <div className="relative w-full h-[400px] md:h-[500px] rounded-3xl overflow-hidden mb-24 shadow-2xl border border-white/5 group">
+      <div className="relative w-full h-[320px] sm:h-[400px] md:h-[500px] rounded-3xl overflow-hidden mb-16 sm:mb-24 shadow-2xl border border-white/5 group">
         <img
           src={activity.heroImage}
           alt={tx(activity.heroTitle)}
           className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent flex flex-col justify-end p-8 md:p-12">
-          <h2 className="text-3xl md:text-5xl font-bold text-white mb-4">
+        <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent flex flex-col justify-end p-6 sm:p-8 md:p-12">
+          <h2 className="text-2xl sm:text-3xl md:text-5xl font-bold text-white mb-4">
             {tx(activity.heroTitle)}
           </h2>
-          <p className="text-gray-300 text-lg md:text-xl max-w-2xl">
+          <p className="text-gray-300 text-base sm:text-lg md:text-xl max-w-2xl">
             {tx(activity.heroDesc)}
           </p>
         </div>
       </div>
 
       {/* Hakkında */}
-      <section className="mb-24 flex flex-col md:flex-row gap-12 items-center">
+      <section className="mb-16 sm:mb-24 flex flex-col md:flex-row gap-12 items-center">
         <div className="w-full md:w-1/2 space-y-6">
           <h2 className="text-3xl md:text-4xl font-bold text-primary border-l-4 border-primary pl-6">
             {tx(activity.aboutTitle)}
           </h2>
-          <div className="bg-white/5 p-8 rounded-2xl border border-white/10">
+          <div className="bg-white/5 p-6 sm:p-8 rounded-2xl border border-white/10">
             <p className="text-lg leading-relaxed text-foreground/80">
               {tx(activity.aboutText)}
             </p>
           </div>
         </div>
-        <div className="w-full md:w-1/2 h-[300px] md:h-[400px] rounded-2xl overflow-hidden shadow-lg border border-white/5 relative">
+        <div className="w-full md:w-1/2 h-[260px] sm:h-[300px] md:h-[400px] rounded-2xl overflow-hidden shadow-lg border border-white/5 relative">
           <img
             src={activity.aboutLogo}
             alt={tx(activity.aboutTitle)}
@@ -77,7 +77,7 @@ const ActivityPage = ({ activity }) => {
       </section>
 
       {/* Vurgu Alanı */}
-      <section className="mb-24 bg-radial-[at_50%_0%] from-secondary/5 to-transparent from-7% p-8 md:p-12 rounded-3xl border border-white/10">
+      <section className="mb-16 sm:mb-24 bg-radial-[at_50%_0%] from-secondary/5 to-transparent from-7% p-6 sm:p-8 md:p-12 rounded-3xl border border-white/10">
         <div className="max-w-4xl mx-auto text-center space-y-8">
           <div className="inline-block bg-primary/20 text-primary px-6 py-2 rounded-full text-sm font-bold tracking-wider mb-4">
             {tx(activity.badge)}
@@ -93,7 +93,7 @@ const ActivityPage = ({ activity }) => {
 
       {/* İstatistikler */}
       {activity.stats && (
-        <section className="mb-24">
+        <section className="mb-16 sm:mb-24">
           <div className="grid xls:grid-cols-2 lg:grid-cols-4 gap-4">
             {activity.stats.map((stat) => (
               <div
@@ -114,7 +114,7 @@ const ActivityPage = ({ activity }) => {
 
       {/* Sunum Videosu */}
       {activity.video && (
-        <section className="mb-24">
+        <section className="mb-16 sm:mb-24">
           <h2 className="sec-title text-gradient-br from-foreground to-foreground/20 text-4xl font-bold text-center mb-12">
             {tx(activity.video.heading)}
           </h2>
@@ -134,7 +134,7 @@ const ActivityPage = ({ activity }) => {
 
       {/* Resmi Profil Kartı */}
       {activity.profileCard && (
-        <section className="mb-24">
+        <section className="mb-16 sm:mb-24">
           <h2 className="sec-title text-gradient-br from-foreground to-foreground/20 text-4xl font-bold text-center mb-4">
             {tx(activity.profileCard.heading)}
           </h2>
@@ -146,7 +146,7 @@ const ActivityPage = ({ activity }) => {
             href={activity.profileCard.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="block w-full h-[400px] border border-white/10 rounded-2xl overflow-hidden shadow-xl group relative transform hover:-translate-y-1 transition-all duration-300"
+            className="block w-full h-[340px] sm:h-[400px] border border-white/10 rounded-2xl overflow-hidden shadow-xl group relative transform hover:-translate-y-1 transition-all duration-300"
           >
             <div
               className="absolute inset-0 bg-cover bg-center blur-sm opacity-50 group-hover:opacity-40 transition-opacity duration-500"
@@ -154,7 +154,7 @@ const ActivityPage = ({ activity }) => {
             />
             <div className="absolute inset-0 bg-black/60 group-hover:bg-black/50 transition-colors duration-500"></div>
 
-            <div className="relative z-10 col-center h-full text-center space-y-6 p-8">
+            <div className="relative z-10 col-center h-full text-center space-y-6 p-6 sm:p-8">
               <div className="w-24 h-24 bg-white/10 rounded-full flex-center backdrop-blur-md border border-white/20 mb-4 shadow-lg group-hover:scale-110 transition-transform duration-300">
                 <img
                   src={activity.profileCard.logo}
@@ -188,7 +188,7 @@ const ActivityPage = ({ activity }) => {
 
       {/* Basında Biz */}
       {activity.sources && (
-        <section className="mb-24">
+        <section className="mb-16 sm:mb-24">
           <h2 className="sec-title text-gradient-br from-foreground to-foreground/20 text-4xl font-bold text-center mb-4">
             {tx(activity.sourcesTitle)}
           </h2>
@@ -203,7 +203,7 @@ const ActivityPage = ({ activity }) => {
                 href={source.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="col-center text-center gap-5 p-8 border border-white/10 rounded-2xl bg-white/5 hover:border-primary/40 transform hover:-translate-y-1 transition-all duration-300 group"
+                className="col-center text-center gap-5 p-6 sm:p-8 border border-white/10 rounded-2xl bg-white/5 hover:border-primary/40 transform hover:-translate-y-1 transition-all duration-300 group"
               >
                 <div className="w-24 h-24 bg-white rounded-full flex-center border border-white/20 shadow-lg group-hover:scale-110 transition-transform duration-300 p-3">
                   <img

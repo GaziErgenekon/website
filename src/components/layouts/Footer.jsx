@@ -18,7 +18,7 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="mt-12 mb-6">
+    <footer className="mt-10 sm:mt-12 mb-6">
       <div className="container">
         <div className=" flex flex-col sm:flex-row sm:justify-between ">
           <div className="sm:w-[40%] lg:w-[45%]">

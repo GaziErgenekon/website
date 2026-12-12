@@ -8,7 +8,7 @@ const Ekibimiz = () => {
   useDocumentMeta(t("meta.teamTitle"), t("meta.teamDesc"))
 
   return (
-    <div className="pt-28">
+    <div className="pt-24 sm:pt-28">
       <Teams />
     </div>
   )

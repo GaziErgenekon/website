@@ -3,7 +3,7 @@ import GalleryTemplate from "../common/GalleryTemplate";
 
 const Gallery = () => {
   return (
-    <section className="container my-12">
+    <section className="container my-10 sm:my-12">
       <GalleryTemplate imagesArr={mainGalleryImages} headerTitle="Galeri" />
     </section>
   );

@@ -6,11 +6,11 @@ const AboutUs = () => {
   const { t, tx } = useLanguage();
   return (
     <section>
-      <div id="about-us" className="container my-16">
-        <h3 className="sec-title text-4xl text-gradient-br from-foreground to-foreground/20 font-semibold">
+      <div id="about-us" className="container my-12 sm:my-16 scroll-mt-28">
+        <h3 className="sec-title text-3xl sm:text-4xl text-gradient-br from-foreground to-foreground/20 font-semibold">
           {t("about.heading")}
         </h3>
-        <div className="col-center sm:!flex-row sm:justify-center gap-12 md:gap-24 my-24 ">
+        <div className="col-center sm:!flex-row sm:justify-center gap-8 sm:gap-12 md:gap-24 my-12 sm:my-24 ">
           <img
             src={asset("/Ergenekon.png")}
             className="h-24 object-cover"
@@ -68,7 +68,7 @@ const AboutUs = () => {
                 ))}
               </div>
             </div>
-            <div className="lg:flex-2 xl:flex-1 h-96">
+            <div className="lg:flex-2 xl:flex-1 h-64 sm:h-80 lg:h-96">
               <img
                 src={asset("/galeri/sergi.JPG")}
                 alt="Neler Yapıyoruz"

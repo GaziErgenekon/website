@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import Overlay from "./Overlay";
 import Backdrop from "./Backdrop";
 import { FaXmark } from "react-icons/fa6";
@@ -12,6 +13,17 @@ const Modal = ({
   className,
   wrapperClassName,
 }) => {
+  useEffect(() => {
+    if (!open) return;
+
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+
+    return () => {
+      document.body.style.overflow = previousOverflow;
+    };
+  }, [open]);
+
   return (
     <>
       {open && (
@@ -23,11 +35,11 @@ const Modal = ({
                 onOutsideClick={() => closeModal()}
               >
                 <div
-                  className={`relative custom-scroll overflow-y-auto p-3 mx-auto w-full xs:w-[90%] sm:w-[600px] bg-foreground/5 border border-foreground/10 backdrop-blur-2xl rounded-lg xs:p-4 min-h-[10vh] max-h-[80vh] ${className}`}
+                  className={`relative custom-scroll overflow-y-auto p-4 sm:p-5 mx-auto w-full xs:w-[90%] sm:w-[600px] bg-foreground/5 border border-foreground/10 backdrop-blur-2xl rounded-lg min-h-[10vh] max-h-[85dvh] ${className}`}
                 >
                   {children}
                   <FaXmark
-                    className="absolute right-4 top-4 cursor-pointer"
+                    className="absolute right-2 top-2 cursor-pointer rounded-full p-2 hover:bg-foreground/10 transition-colors"
                     onClick={() => closeModal()}
                     size={25}
                   />

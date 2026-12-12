@@ -16,7 +16,7 @@ const Hero = () => {
     <section
       id="hero"
       style={{ backgroundImage: `url(${asset("/hero-bg.jpg")})` }}
-      className="relative min-h-screen flex-center
+      className="relative min-h-svh flex-center pt-24 sm:pt-28 pb-8
                  bg-cover bg-center bg-no-repeat"
     >
       <ParticleBackground />
@@ -32,7 +32,7 @@ const Hero = () => {
         <img
           src={asset("/logo-full.png")}
           alt="Ergenekon Logo"
-          className="w-48 sm:w-64 md:w-80 object-contain mx-auto mb-4 sm:mb-6 animate-pulse-slow hover:scale-110 hover:rotate-3 
+          className="w-36 xs:w-44 sm:w-64 md:w-80 object-contain mx-auto mb-3 sm:mb-6 animate-pulse-slow hover:scale-110 hover:rotate-3
                              transition-all duration-700 ease-out cursor-pointer
                              drop-shadow-[0_0_30px_rgba(220,38,38,0.5)]
                              hover:drop-shadow-[0_0_50px_rgba(220,38,38,0.9)]"
@@ -73,8 +73,8 @@ const Hero = () => {
         </h1>
 
         <p
-          className="font-exo text-secondary text-base sm:text-lg md:text-xl max-w-2xl mx-auto 
-                    mb-8 sm:mb-3 leading-relaxed font-bold px-4
+          className="font-exo text-secondary text-sm xs:text-base sm:text-lg md:text-xl max-w-2xl mx-auto
+                    mb-6 sm:mb-8 leading-relaxed font-bold px-4
                     hover:text-white transition-colors duration-300"
         >
           {t("hero.description")}
@@ -95,7 +95,7 @@ const Hero = () => {
           onClick={scrollToNext}
           variant="elevated"
           colorMode="primary"
-          className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce cursor-pointer z-50 "
+          className="absolute bottom-6 right-6 lg:bottom-8 lg:right-8 animate-bounce cursor-pointer z-50 max-lg:!hidden"
           aria-label="Scroll to next section"
         >
           <svg

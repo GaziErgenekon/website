@@ -8,15 +8,15 @@ const Projects = () => {
   const { t, tx } = useLanguage();
 
   return (
-    <section className="container my-16">
-      <h3 id="projects" className="sec-title text-4xl text-gradient-br from-foreground to-foreground/20 font-semibold">
+    <section className="container my-12 sm:my-16">
+      <h3 id="projects" className="sec-title text-3xl sm:text-4xl text-gradient-br from-foreground to-foreground/20 font-semibold scroll-mt-28">
         {t("projects.heading")}
       </h3>
-      <p className="text-center mt-3 text-secondary sm:mx-24">
+      <p className="text-center mt-3 text-secondary text-sm sm:text-base sm:mx-24">
         {t("projects.subtitle")}
       </p>
 
-      <div className="grid grid-cols-1 xls:grid-cols-2 lg:grid-cols-4 gap-2 xl:gap-8 my-12">
+      <div className="grid grid-cols-1 xls:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 xl:gap-8 my-8 sm:my-12">
         {projectsData.map((project) => (
           <button
             type="button"
@@ -26,7 +26,7 @@ const Projects = () => {
           >
             <img
               src={project.image}
-              className="w-full object-contain border-b border-secondary/20 h-48 p-6"
+              className="w-full object-contain border-b border-secondary/20 h-40 xs:h-44 sm:h-48 p-4 sm:p-6"
               alt={project.title}
               loading="lazy"
               decoding="async"

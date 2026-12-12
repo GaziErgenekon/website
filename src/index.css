@@ -117,7 +117,7 @@
     scroll-behavior: smooth;
   }
   .container {
-    @apply max-sm:px-[var(--container-padding)] mx-auto max-sm:!max-w-full
+    @apply mx-auto w-full px-[var(--container-padding)] sm:px-6 lg:px-8 max-sm:!max-w-full;
   }
 }
 

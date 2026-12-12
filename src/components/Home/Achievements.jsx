@@ -8,6 +8,14 @@ import { useLanguage } from "../../i18n/LanguageContext";
 
 const ImageViewer = lazy(() => import("../common/ImageViewer"));
 
+const sliderOptions = {
+  perView: 1,
+  hoverpause: true,
+  autoplay: 10000,
+  type: "carousel",
+  gap: 10,
+};
+
 const Achievements = () => {
   const navigate = useNavigate();
   const { t, tx } = useLanguage();
@@ -21,14 +29,6 @@ const Achievements = () => {
     setViewer({ ...viewer, isOpen: false });
   };
 
-  const sliderOptions = {
-    perView: 1,
-    hoverpause: true,
-    autoplay: 10000,
-    type: "carousel",
-    gap: 10,
-  };
-
   const byYear = achievements.reduce((acc, item) => {
     const year = item.year || "Diğer";
     (acc[year] = acc[year] || []).push(item);
@@ -40,9 +40,9 @@ const Achievements = () => {
   );
 
   return (
-    <section className="w-full py-16 bg-background text-foreground">
-      <div id="achievements" className="container">
-        <div className="text-center mb-12">
+    <section className="w-full py-12 sm:py-16 bg-background text-foreground">
+      <div id="achievements" className="container scroll-mt-28">
+        <div className="text-center mb-10 sm:mb-12">
           <h3 className="text-3xl md:text-4xl font-bold mb-2 sec-title text-gradient-br from-foreground to-foreground/20">
             {t("achievements.heading")}
           </h3>
@@ -62,7 +62,7 @@ const Achievements = () => {
             >
               <div className="w-full md:w-[45%] shrink-0 relative">
                 <div
-                  className="h-48 md:h-72 rounded-lg overflow-hidden border border-secondary/5 cursor-pointer group/img"
+                  className="h-40 xs:h-48 md:h-72 rounded-lg overflow-hidden border border-secondary/5 cursor-pointer group/img"
                   onClick={() =>
                     item.link ? navigate(item.link) : openImage(item.mainImage)
                   }
@@ -148,7 +148,7 @@ const Achievements = () => {
           ))}
         </Carousel>
 
-        <div className="mt-28">
+        <div className="mt-20 sm:mt-28">
           <h4 className="text-center text-primary text-lg font-bold tracking-widest uppercase mb-10">
             {t("achievements.timeline")}
           </h4>
@@ -193,7 +193,7 @@ const Achievements = () => {
                           </div>
                           <div className="flex items-center gap-2 min-w-0">
                             <FaAward className="text-primary shrink-0" />
-                            <span className="font-semibold truncate">
+                            <span className="font-semibold break-words leading-snug">
                               {tx(item.title)}
                             </span>
                           </div>

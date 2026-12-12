@@ -6,9 +6,9 @@ import { useLanguage } from "../../i18n/LanguageContext";
 const News = () => {
   const { t, tx } = useLanguage();
   return (
-    <section className="w-full py-16 bg-background text-foreground">
-      <div id="news" className="container">
-        <div className="text-center mb-12">
+    <section className="w-full py-12 sm:py-16 bg-background text-foreground">
+      <div id="news" className="container scroll-mt-28">
+        <div className="text-center mb-10 sm:mb-12">
           <h3 className="text-3xl md:text-4xl font-bold mb-2 sec-title text-gradient-br from-foreground to-foreground/20">
             {t("news.heading")}
           </h3>
@@ -17,11 +17,11 @@ const News = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
           {news.map((item) => (
             <article
               key={item.id}
-              className="flex flex-col p-6 rounded-xl border border-secondary/10 bg-transparent hover:border-primary/40 transition-colors duration-300"
+              className="flex flex-col p-5 sm:p-6 rounded-xl border border-secondary/10 bg-transparent hover:border-primary/40 transition-colors duration-300"
             >
               <div className="flex items-center gap-3 mb-3">
                 <span className="text-xs font-bold tracking-wider bg-primary/20 text-primary px-3 py-1 rounded-full">

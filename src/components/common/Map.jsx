@@ -9,7 +9,7 @@ const Map = ({ src, className, ...props }) => {
         src={src}
         width="100%"
         height="450"
-        className={cn("border-0 mt-12 mb-24 invert-100", className)}
+        className={cn("border-0 mt-8 sm:mt-12 mb-16 sm:mb-24 h-[300px] sm:h-[400px] md:h-[450px] invert-100", className)}
         loading="lazy"
         referrerPolicy="no-referrer-when-downgrade"
         {...props}
