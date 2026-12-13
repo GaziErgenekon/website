@@ -62,7 +62,6 @@ export const navItems = [
 export const footerLinks = [
   { key: "home", to: "/" },
   { key: "about", to: "/hakkimizda" },
-  { key: "projects", to: "/#projects" },
   { key: "activities", to: "/faaliyetler" },
   { key: "team", to: "/ekibimiz" },
   { key: "alumni", to: "/iz-birakanlar" },

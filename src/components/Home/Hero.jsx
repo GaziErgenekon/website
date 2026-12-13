@@ -84,7 +84,7 @@ const Hero = () => {
 
         <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center px-4">
           <Button asChild variant="default" colorMode="primary" size="lg">
-            <a href="#projects">{t("hero.ctaPrimary")}</a>
+            <a href="#activities">{t("hero.ctaPrimary")}</a>
           </Button>
 
           <Button asChild variant="outline" colorMode="primary" size="lg">

@@ -2,7 +2,6 @@ import React from "react";
 import Hero from "../components/Home/Hero";
 import AboutPreview from "../components/Home/AboutPreview";
 import Stats from "../components/Home/Stats";
-import Projects from "../components/Home/Projects";
 import FeaturedActivities from "../components/Home/FeaturedActivities";
 import Stakeholders from "../components/Home/Stakeholders";
 import Supporters from "../components/Home/Supporters";
@@ -18,7 +17,6 @@ const Home = () => {
       <Hero />
       <AboutPreview />
       <Stats />
-      <Projects />
       <FeaturedActivities />
       <Stakeholders />
       <Supporters />

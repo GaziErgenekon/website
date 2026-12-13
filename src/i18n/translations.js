@@ -20,7 +20,7 @@ export const translations = {
       title: "ERGENEKON R&D TEAM",
       description:
         "Milli Savunma ve İleri Teknoloji için Yenilikçi, Yerli ve Milli Çözümler.",
-      ctaPrimary: "Projelerimiz",
+      ctaPrimary: "Faaliyetlerimiz",
       ctaSecondary: "İletişim",
     },
     footer: {
@@ -311,7 +311,7 @@ export const translations = {
       title: "ERGENEKON R&D TEAM",
       description:
         "Innovative, indigenous and national solutions for National Defense and Advanced Technology.",
-      ctaPrimary: "Our Projects",
+      ctaPrimary: "Our Activities",
       ctaSecondary: "Contact",
     },
     footer: {
