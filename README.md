@@ -55,12 +55,12 @@ faaliyetleri de gösterir. Veri, `test.gazisiber.org` üzerinden çekilip
 harici JavaScript çalıştırmaz.
 
 ```bash
-npm run sync:gazisiber   # people-data.js + events-data.js -> snapshot
+npm run sync:gazisiber   # /api/people.json -> snapshot
 ```
 
-- `src/data/gazisiber.json` — üretilen veri (25 kişi, 44 faaliyet)
+- `src/data/gazisiber.json` — üretilen veri (şu an 66 kişi, 44 faaliyet)
 - `src/data/gazisiber.js` — eşleştirme/API katmanı
-- `scripts/sync-gazisiber-people.mjs` — sync script'i (VM, ağ yok)
+- `scripts/sync-gazisiber-people.mjs` — API'den snapshot üreten sync script'i
 
 ### Çok dillilik (TR/EN)
 - `src/i18n/` — `LanguageContext` + `t()` (UI) ve `tx({tr,en})` (veri).

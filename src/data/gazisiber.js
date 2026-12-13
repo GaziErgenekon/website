@@ -8,7 +8,9 @@ const normalize = (value) =>
     .trim();
 
 const gazisiberPeople = snapshot.people || [];
-const gazisiberEvents = snapshot.events || [];
+const activityMap = snapshot.activityMap || {};
+const gazisiberEvents =
+  snapshot.events || Object.values(activityMap);
 
 const peopleById = new Map(gazisiberPeople.map((person) => [person.id, person]));
 const peopleByName = new Map(
@@ -21,8 +23,9 @@ const eventsById = new Map(
 export const gazisiberMeta = {
   source: snapshot.source,
   generatedAt: snapshot.generatedAt,
+  hash: snapshot.hash || "",
   peopleCount: gazisiberPeople.length,
-  eventCount: gazisiberEvents.length,
+  eventCount: Object.keys(activityMap).length || gazisiberEvents.length,
 };
 
 export const getGazisiberPerson = (personOrIdOrName) => {
@@ -42,23 +45,35 @@ export const getGazisiberPerson = (personOrIdOrName) => {
 
   if (!match) return null;
 
+  const eventIds = match.activities || match.events || [];
+  const events = eventIds
+    .map(
+      (eventId) =>
+        activityMap[eventId] ||
+        eventsById.get(eventId) ||
+        (match.activityDetails || []).find((event) => event.id === eventId),
+    )
+    .filter(Boolean);
+
   return {
     ...match,
-    eventIds: match.events || [],
-    events: (match.events || [])
-      .map((eventId) => eventsById.get(eventId))
-      .filter(Boolean),
+    eventIds,
+    events,
+    activities: events,
   };
 };
 
-export const getGazisiberEventUrl = (eventId) =>
-  `${snapshot.source}/etkinlik-detay.html?id=${encodeURIComponent(eventId)}`;
+export const getGazisiberEventUrl = (eventId) => {
+  const id =
+    eventId && typeof eventId === "object" ? eventId.id : eventId;
+  return `${snapshot.source}/etkinlik-detay.html?id=${encodeURIComponent(id)}`;
+};
 
 export const getGazisiberTeamUrl = () => `${snapshot.source}/ekibimiz.html`;
 
 export const getGazisiberStats = () => ({
   people: gazisiberPeople.length,
-  events: gazisiberEvents.length,
+  events: Object.keys(activityMap).length || gazisiberEvents.length,
 });
 
 // İleride Gazisiber tarafındaki kişileri yerel ekip listesiyle
