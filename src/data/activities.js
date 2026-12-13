@@ -56,6 +56,16 @@ export const activities = [
         "https://gazisiber.org/etkinlik-detay.html?id=e-safe-11-ikincilik",
         "/logolar/gazisiber_logo.png",
       ),
+      {
+        title: { tr: "GaziSiber LinkedIn", en: "GaziSiber LinkedIn" },
+        desc: {
+          tr: "E-Safe 11. Siber Güvenlik Zirvesi'ndeki ikinciliğimize ilişkin LinkedIn paylaşımı.",
+          en: "LinkedIn post about our 2nd place at the E-Safe 11th Cybersecurity Summit.",
+        },
+        label: { tr: "Gönderiyi Aç", en: "Open Post" },
+        logo: img("/logolar/linkedin_logo.svg"),
+        url: "https://www.linkedin.com/feed/update/urn:li:activity:7528907193627308032",
+      },
     ],
     people: ["abdullah-zeynel", "gokhan-tonkal", "aliperk-sandikci"],
     projects: [],
