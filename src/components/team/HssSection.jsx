@@ -10,6 +10,7 @@ import { useLanguage } from "../../i18n/LanguageContext";
 
 const HSS_ROLE_TITLES = new Set([
   ROLES.hssCaptain,
+  ROLES.hssCoordinator,
   ROLES.hssSoftwareCaptain,
   ROLES.software,
   ROLES.electronicsEmbedded,

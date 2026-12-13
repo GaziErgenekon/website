@@ -27,6 +27,7 @@ export const projectsData = [
     active: true,
     year: "2024",
     members: [
+      "abdullah-zeynel",
       "edip-hazuri",
       "kerem-durgut",
       "mehmet-asaf-akdogan",

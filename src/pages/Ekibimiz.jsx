@@ -125,7 +125,7 @@ const Ekibimiz = () => {
           >
             {t("team.management")}
           </h2>
-          <div className="mx-auto grid max-w-6xl grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4">
+          <div className="mx-auto grid max-w-6xl grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4 xl:grid-cols-5">
             {teamStructure.managementBoard.map((person) => (
               <PersonCard
                 key={person.id}
