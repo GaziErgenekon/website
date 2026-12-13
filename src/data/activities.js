@@ -558,15 +558,23 @@ export const getStats = () => {
   const activeProjects = projectsData.filter((project) => project.active);
   return [
     {
-      title: String(activities.filter((activity) => activity.award).length),
-      value: { tr: "Ödül", en: "Awards" },
+      title: String(
+        activities.filter(
+          (activity) =>
+            activity.award || activity.type === "competition",
+        ).length,
+      ),
+      value: { tr: "Başarı", en: "Achievements" },
       color: "primary",
     },
     {
       title: String(
-        activities.filter((activity) => activity.type === "competition").length,
+        activities.filter(
+          (activity) =>
+            activity.type === "event" || activity.type === "support",
+        ).length,
       ),
-      value: { tr: "Yarışma", en: "Competitions" },
+      value: { tr: "Etkinlik & Destek", en: "Events & Support" },
       color: "secondary",
     },
     {
