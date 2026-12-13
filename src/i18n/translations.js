@@ -138,7 +138,7 @@ export const translations = {
       address: "Adres",
       formTitle: "Bize Ulaşın",
       formDesc:
-        "Aşağıdaki formu doldurarak bize mesaj bırakabilirsiniz. Form yüklenmezse yeni sekmede açabilirsiniz.",
+        "Aşağıdaki formu doldurarak bize mesaj bırakabilirsiniz.",
       openForm: "Formu yeni sekmede aç",
       formNote:
         "Form, harici bir LimeSurvey sayfasında açılır. Formun iframe içinde görüntülenmesi sunucu ayarlarına bağlıdır.",
@@ -420,7 +420,7 @@ export const translations = {
       address: "Address",
       formTitle: "Contact Us",
       formDesc:
-        "You can leave us a message by filling out the form below. If the form does not load, you can open it in a new tab.",
+        "You can leave us a message by filling out the form below.",
       openForm: "Open form in new tab",
       formNote:
         "The form opens on an external LimeSurvey page. Displaying it inside an iframe depends on the server settings.",
