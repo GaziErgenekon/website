@@ -16,7 +16,9 @@ const sources = {
 
 const readJson = async (source) => {
   try {
-    const response = await fetch(source.remote);
+    const url = new URL(source.remote);
+    url.searchParams.set("v", Date.now().toString());
+    const response = await fetch(url, { cache: "no-store" });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return { data: await response.json(), origin: "remote" };
   } catch (error) {

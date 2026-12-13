@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-13T04:03:35.230Z",
+  "generatedAt": "2026-12-13T09:57:03.739Z",
   "source": "https://test.gazisiber.org",
-  "hash": "84558c2eacb1",
-  "count": 66,
+  "hash": "061ad52faa4c",
+  "count": 65,
   "origins": {
     "people": "remote",
     "events": "remote"
@@ -937,36 +937,6 @@
           "org": {
             "tr": "Tanıtım ve Etkinlik",
             "en": "Promotion & Events"
-          },
-          "title": {
-            "tr": "Birim Üyesi",
-            "en": "Unit Member"
-          },
-          "period": "2026-2027",
-          "current": true
-        }
-      ],
-      "projects": [],
-      "activities": [],
-      "activityDetails": []
-    },
-    {
-      "id": "elif-sena-ozden",
-      "slug": "elif-sena-ozden",
-      "name": "Elif Sena Özden",
-      "image": "https://test.gazisiber.org/assets/images/ekip/elif-sena-ozden.webp",
-      "linkedin": "",
-      "status": "active",
-      "visible": true,
-      "groups": [
-        "unit"
-      ],
-      "positions": [
-        {
-          "orgType": "unit",
-          "org": {
-            "tr": "Sponsorluk ve Finans",
-            "en": "Sponsorship & Finance"
           },
           "title": {
             "tr": "Birim Üyesi",
