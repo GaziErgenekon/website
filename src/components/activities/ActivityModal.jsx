@@ -51,9 +51,11 @@ const ActivityModal = ({ activity, onClose }) => {
                     </span>
                   )}
               </span>
-              <span className="rounded-full border border-secondary/15 px-2.5 py-0.5 text-xs">
-                {tx(activityTypes[activity.type]) || activity.type}
-              </span>
+              {activity.award && (
+                <span className="rounded-full border border-secondary/15 px-2.5 py-0.5 text-xs">
+                  {tx(activityTypes[activity.type]) || activity.type}
+                </span>
+              )}
             </div>
 
             <h3 className="pr-8 text-xl font-bold leading-snug text-foreground sm:text-2xl">
