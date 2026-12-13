@@ -21,6 +21,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://teamergenekon.org/faaliyetler/meta-student-hackathon-ikincilik</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://teamergenekon.org/faaliyetler/guardion-ankara-ai-cup</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://teamergenekon.org/faaliyetler/teknofest-26-pardus-birincilik</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

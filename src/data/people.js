@@ -160,19 +160,6 @@ export const people = [
     activities: [],
   },
   {
-    id: "murat-yalcin",
-    slug: "murat-yalcin",
-    name: "Murat YALÇIN",
-    image: "",
-    linkedin: "",
-    status: "active",
-    visible: true,
-    groups: ["hss"],
-    positions: [position(HSS, ROLES.software)],
-    projects: [{ slug: "burkay", role: ROLES.software }],
-    activities: ["teknofest-26-pardus-birincilik"],
-  },
-  {
     id: "yagiz-alp-durur",
     slug: "yagiz-alp-durur",
     name: "Yağız Alp DURUR",
@@ -431,7 +418,6 @@ export const teamStructure = {
   hssTeam: pick([
     "edip-hazuri",
     "kerem-durgut",
-    "murat-yalcin",
     "mehmet-asaf-akdogan",
     "yagiz-alp-durur",
   ]),

@@ -86,6 +86,9 @@ export const translations = {
       back: "Tüm Faaliyetlere Dön",
       relatedPeople: "İlgili Kişiler",
       relatedProjects: "İlgili Projeler",
+      partners: "Paydaşlar",
+      partnersSubtitle:
+        "Bu faaliyette birlikte yer aldığımız ekipler ve kurumlar.",
       sources: "Basında Biz",
       sourcesSubtitle:
         "Faaliyetin resmi kaynaklardaki ve basındaki yankısı.",
@@ -368,6 +371,9 @@ export const translations = {
       back: "Back to All Activities",
       relatedPeople: "Related People",
       relatedProjects: "Related Projects",
+      partners: "Partners",
+      partnersSubtitle:
+        "Teams and institutions we took part in this activity with.",
       sources: "In the Press",
       sourcesSubtitle:
         "The reflection of this activity in official sources and the press.",

@@ -346,6 +346,31 @@ const ActivityDetailContent = ({ activity }) => {
         </>
       )}
 
+      {/* Paydaşlar */}
+      {activity.partners?.length > 0 && (
+        <section>
+          <h2 className={SECTION_TITLE}>{t("activities.partners")}</h2>
+          <p className="mx-auto -mt-2 mb-6 max-w-2xl text-center text-sm text-secondary sm:mb-8 sm:text-base">
+            {t("activities.partnersSubtitle")}
+          </p>
+          <div className="flex flex-wrap justify-center gap-3">
+            {activity.partners.map((partner) => (
+              <div
+                key={partner.name}
+                className="rounded-xl border border-secondary/10 bg-foreground/[0.02] px-5 py-3 text-center"
+              >
+                <p className="font-semibold text-foreground">{partner.name}</p>
+                {partner.desc && (
+                  <p className="mt-1 text-xs text-secondary">
+                    {tx(partner.desc)}
+                  </p>
+                )}
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* İlgili kişiler */}
       {people.length > 0 && (
         <section>

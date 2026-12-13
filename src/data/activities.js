@@ -25,6 +25,91 @@ const source = (title, url, logo, desc) => ({
 
 export const activities = [
   {
+    id: "meta-student-hackathon",
+    slug: "meta-student-hackathon-ikincilik",
+    type: "competition",
+    award: true,
+    year: "2026",
+    date: { tr: "Aralık 2026", en: "December 2026" },
+    title: {
+      tr: "YTU Startup House x Meta Student Hackathon'da İkincilik",
+      en: "2nd Place at the YTU Startup House x Meta Student Hackathon",
+    },
+    summary: {
+      tr: "Team Reptilians olarak YTU Startup House x Meta Student Hackathon'da ikinci olduk ve 3.000 $ ödül kazandık. Meta Glimmer ve SAM modelleriyle etkinlik planlaması için yapay zeka destekli bir ajan geliştirdik.",
+      en: "As Team Reptilians, we took second place at the YTU Startup House x Meta Student Hackathon and won $3,000. We built an AI-powered agent for on-site event planning using Meta Glimmer and SAM models.",
+    },
+    body: {
+      tr: "YTU Startup House x Meta Student Hackathon'da Team Reptilians olarak Abdullah Zeynel, Osman Efe Fidan, Aliberk Sandıkçı, Ensar Duner ve M. Ferit Avcı'dan oluşan ekibimizle ikinci olduk ve 3.000 $ ödül kazandık.\n\nMeta'nın Glimmer ve SAM modellerini kullanarak etkinlik planlaması için yapay zeka destekli bir ajan geliştirdik. Bu kadar kısa sürede bir fikri çalışan bir ürüne dönüştürmek harika bir deneyimdi.\n\nYTU Startup House ve Meta'ya bu fırsat için teşekkür ederiz. Hackathon boyunca değerli mentorluk ve destekleri için Neslihan Gunduz, Zehra Atmaca ve Cansu Kambur'a özel teşekkürler.\n\nEtkinlikte İTÜ ekibi de paydaş olarak yer aldı.",
+      en: "At the YTU Startup House x Meta Student Hackathon, our Team Reptilians teammates Abdullah Zeynel, Osman Efe Fidan, Aliberk Sandıkçı, Ensar Duner and M. Ferit Avcı took second place and won $3,000.\n\nWe built an AI-powered agent for on-site event planning using Meta's Glimmer and SAM models. It was a great experience turning an idea into a working product in such a short time.\n\nWe thank YTU Startup House and Meta for this opportunity. Special thanks to Neslihan Gunduz, Zehra Atmaca and Cansu Kambur for their valuable mentorship and support throughout the hackathon.\n\nThe ITU team also took part in the event as a stakeholder.",
+    },
+    cover: img("/galeri/meta-hackathon-1.jpg"),
+    imageFit: "object-cover",
+    gallery: [
+      img("/galeri/meta-hackathon-1.jpg"),
+      img("/galeri/meta-hackathon-2.jpg"),
+    ],
+    sources: [
+      {
+        title: {
+          tr: "Abdullah Zeynel LinkedIn",
+          en: "Abdullah Zeynel LinkedIn",
+        },
+        desc: {
+          tr: "Hackathon ikinciliğine ilişkin LinkedIn paylaşımı.",
+          en: "LinkedIn post about the hackathon second place.",
+        },
+        label: { tr: "Gönderiyi Aç", en: "Open Post" },
+        logo: img("/logolar/linkedin_logo.svg"),
+        url: "https://www.linkedin.com/posts/abdullah-zeynel_hackathon-artificialintelligence-ugcPost-7535973893673762816-0xTy",
+      },
+    ],
+    partners: [
+      {
+        name: "İTÜ",
+        desc: { tr: "İTÜ ekibi", en: "ITU team" },
+      },
+    ],
+    people: ["abdullah-zeynel", "aliperk-sandikci"],
+    projects: [],
+    tags: [
+      "meta",
+      "hackathon",
+      "yapay-zeka",
+      "team-reptilians",
+      "odul",
+    ],
+    featured: true,
+  },
+  {
+    id: "guardion-ankara-ai-cup",
+    slug: "guardion-ankara-ai-cup",
+    type: "competition",
+    award: true,
+    year: "2026",
+    date: { tr: "2026", en: "2026" },
+    title: {
+      tr: "Guardion — Ankara AI Cup'ta İkincilik",
+      en: "Guardion — 2nd Place at Ankara AI Cup",
+    },
+    summary: {
+      tr: "Büyük dil modelleriyle saldırı verilerini yorumlayan yapay zeka destekli SOC ürünümüz Guardion, Ankara AI Cup girişimcilik hackathonunda ikincilik kazandı.",
+      en: "Guardion, our AI-powered SOC product that interprets attack data with large language models, won second place at the Ankara AI Cup entrepreneurship hackathon.",
+    },
+    body: {
+      tr: "Guardion, büyük dil modelleriyle saldırı verilerini yorumlayan yapay zeka destekli bir SOC ve tehdit avcılığı asistanıdır. Ankara AI Cup Yapay Zeka Yarışması kapsamında düzenlenen girişimcilik hackathonunun Demo Day etabında ikincilik elde ettik. Hekaton Ödülü kapsamında değerlendirilen projemiz, güvenlik ekiplerinin saldırı verilerini daha hızlı yorumlamasına ve tehdit avcılığı süreçlerini otomatikleştirmesine odaklanıyor.",
+      en: "Guardion is an AI-powered SOC and threat hunting assistant that interprets attack data with large language models. We won second place at the Demo Day stage of the entrepreneurship hackathon organized within the Ankara AI Cup Artificial Intelligence Competition. Evaluated within the scope of the Hekaton Award, our project focuses on helping security teams interpret attack data faster and automate threat hunting processes.",
+    },
+    cover: img("/galeri/guardion.jpg"),
+    imageFit: "object-cover",
+    gallery: [img("/galeri/guardion.jpg")],
+    sources: [],
+    people: [],
+    projects: [],
+    tags: ["guardion", "ankara-ai-cup", "soc", "yapay-zeka", "odul"],
+    featured: true,
+  },
+  {
     id: "e-safe-11",
     slug: "e-safe-11-ikincilik",
     type: "competition",
@@ -110,7 +195,7 @@ export const activities = [
         "/logolar/gazisiber_logo.png",
       ),
     ],
-    people: ["murat-yalcin"],
+    people: [],
     projects: [],
     tags: ["teknofest", "pardus", "odul"],
     featured: true,
@@ -150,7 +235,7 @@ export const activities = [
     people: [],
     projects: [],
     tags: ["veri", "dataforge", "odul"],
-    featured: false,
+    featured: true,
   },
   {
     id: "hackmetu-26",
@@ -530,7 +615,10 @@ export const activities = [
     },
     cover: img("/oduller/gazisiber/e-safe-destek.webp"),
     imageFit: "object-cover",
-    gallery: [img("/oduller/gazisiber/e-safe-destek.webp")],
+    gallery: [
+      img("/oduller/gazisiber/e-safe-destek.webp"),
+      img("/oduller/gazisiber/e-safe-destek-2.png"),
+    ],
     sources: [
       source(
         "GaziSiber",

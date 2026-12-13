@@ -29,7 +29,6 @@ export const projectsData = [
     members: [
       "edip-hazuri",
       "kerem-durgut",
-      "murat-yalcin",
       "mehmet-asaf-akdogan",
       "yagiz-alp-durur",
     ],
