@@ -47,6 +47,21 @@ npm run preview  # build önizleme
 - `framer-motion` kaldırılıp lightbox yeniden yazıldı (chunk 123 kB → 1.9 kB);
   görsellerde `loading="lazy"`.
 
+### Gazisiber kişi verisi
+
+Kişi modalları, Ergenekon ekibinin yanı sıra Gazisiber'deki görevleri ve
+faaliyetleri de gösterir. Veri, `test.gazisiber.org` üzerinden çekilip
+`src/data/gazisiber.json` içine snapshot olarak alınır; site çalışma anında
+harici JavaScript çalıştırmaz.
+
+```bash
+npm run sync:gazisiber   # people-data.js + events-data.js -> snapshot
+```
+
+- `src/data/gazisiber.json` — üretilen veri (25 kişi, 44 faaliyet)
+- `src/data/gazisiber.js` — eşleştirme/API katmanı
+- `scripts/sync-gazisiber-people.mjs` — sync script'i (VM, ağ yok)
+
 ### Çok dillilik (TR/EN)
 - `src/i18n/` — `LanguageContext` + `t()` (UI) ve `tx({tr,en})` (veri).
 - Tüm site iki dilli; Header'da **TR | EN** geçişi (localStorage'da kalıcı,

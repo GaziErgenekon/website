@@ -12,12 +12,14 @@ import HssSection from "../components/team/HssSection";
 import useDocumentMeta from "../hooks/useDocumentMeta";
 import { useLanguage } from "../i18n/LanguageContext";
 import { peopleBySlug, teamStructure } from "../constants";
+import { getGazisiberStats } from "../data/gazisiber";
 
 const getPersonFromSlug = (slug) =>
   slug ? peopleBySlug[slug] || null : null;
 
 const Ekibimiz = () => {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
+  const gazisiberStats = getGazisiberStats();
   useDocumentMeta(t("meta.teamTitle"), t("meta.teamDesc"));
 
   const { hash, pathname } = useLocation();
@@ -197,6 +199,11 @@ const Ekibimiz = () => {
             <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-foreground/60 sm:text-base">
               {t("team.technicalLinkText")}
             </p>
+            <span className="mt-3 text-xs font-medium text-primary/70">
+              {lang === "tr"
+                ? `${gazisiberStats.people} kişi · ${gazisiberStats.events} faaliyet`
+                : `${gazisiberStats.people} people · ${gazisiberStats.events} events`}
+            </span>
           </a>
         </section>
       </div>

@@ -4,6 +4,11 @@ import { FaLinkedinIn } from "react-icons/fa";
 import Modal from "../ui/Modal";
 import Button from "../ui/Button";
 import { activitiesBySlug, projectsBySlug } from "../../constants";
+import {
+  getGazisiberEventUrl,
+  getGazisiberPerson,
+  getGazisiberTeamUrl,
+} from "../../data/gazisiber";
 import { useLanguage } from "../../i18n/LanguageContext";
 
 const getInitials = (name = "") =>
@@ -29,13 +34,19 @@ const SectionHeading = ({ id, children }) => (
 );
 
 const PersonModal = ({ person, onClose }) => {
-  const { t, tx } = useLanguage();
+  const { t, tx, lang } = useLanguage();
 
   if (!person) return null;
 
   const isAlumni = person.status === "alumni";
   const initials = getInitials(person.name);
   const primaryRole = getPrimaryRole(person);
+  const gazisiber = getGazisiberPerson(person);
+  const gazisiberSummary = gazisiber
+    ? lang === "tr"
+      ? `${gazisiber.positions.length} görev · ${gazisiber.events.length} faaliyet`
+      : `${gazisiber.positions.length} positions · ${gazisiber.events.length} activities`
+    : "";
 
   const projectEntries = (person.projects ?? [])
     .map((entry) => ({ entry, project: projectsBySlug[entry.slug] }))
@@ -112,6 +123,18 @@ const PersonModal = ({ person, onClose }) => {
                 </a>
               </Button>
             )}
+
+            {gazisiber && (
+              <a
+                href={getGazisiberTeamUrl()}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-1 inline-flex w-max items-center gap-1.5 rounded-full border border-primary/30 bg-primary/10 px-3 py-1.5 text-xs font-semibold text-primary transition-colors hover:border-primary/60 hover:bg-primary/15"
+              >
+                {t("team.gazisiber")} · {gazisiberSummary}
+                <span aria-hidden="true">↗</span>
+              </a>
+            )}
           </div>
         </div>
 
@@ -150,6 +173,44 @@ const PersonModal = ({ person, onClose }) => {
             ))}
           </div>
         </section>
+
+        {gazisiber && gazisiber.positions.length > 0 && (
+          <section aria-labelledby="person-gazisiber-positions-heading">
+            <SectionHeading id="person-gazisiber-positions-heading">
+              {t("team.gazisiberPositions")}
+            </SectionHeading>
+            <div className="grid gap-3 sm:grid-cols-2">
+              {gazisiber.positions.map((position, index) => (
+                <div
+                  key={`${tx(position.org)}-${index}`}
+                  className="rounded-xl border border-secondary/10 bg-foreground/[0.02] p-4"
+                >
+                  <p className="text-[11px] uppercase tracking-wider text-foreground/40">
+                    {tx(position.org)}
+                  </p>
+                  <p className="mt-1 font-semibold text-foreground">
+                    {tx(position.title)}
+                  </p>
+                  <div className="mt-2 flex flex-wrap items-center gap-2 text-xs text-foreground/50">
+                    <span>{position.period}</span>
+                    {position.term && <span>· {tx(position.term)}</span>}
+                    <span
+                      className={`rounded-full border px-2 py-0.5 font-medium ${
+                        position.current
+                          ? "border-success/30 bg-success/10 text-success"
+                          : "border-secondary/15 bg-foreground/5 text-foreground/50"
+                      }`}
+                    >
+                      {position.current
+                        ? t("team.current")
+                        : t("team.pastPeriod")}
+                    </span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
 
         <div className="grid gap-6 lg:grid-cols-2">
           {/* Projeler */}
@@ -240,6 +301,50 @@ const PersonModal = ({ person, onClose }) => {
             )}
           </section>
         </div>
+
+        {gazisiber && gazisiber.events.length > 0 && (
+          <section aria-labelledby="person-gazisiber-activities-heading">
+            <SectionHeading id="person-gazisiber-activities-heading">
+              {t("team.gazisiberActivities")}
+            </SectionHeading>
+            <div className="grid gap-2.5 sm:grid-cols-2">
+              {gazisiber.events.map((event) => (
+                <a
+                  key={event.id}
+                  href={getGazisiberEventUrl(event.id)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group flex items-start gap-3 rounded-xl border border-secondary/10 bg-foreground/[0.02] p-3 transition-colors hover:border-primary/40"
+                >
+                  <span
+                    className="mt-1 size-2.5 shrink-0 rounded-full"
+                    style={{
+                      backgroundColor: event.categoryColor || "#DC2626",
+                    }}
+                    aria-hidden="true"
+                  />
+                  <div className="min-w-0">
+                    <span className="text-[10px] font-semibold uppercase tracking-wider text-foreground/40">
+                      {tx(event.categoryLabel)}
+                    </span>
+                    <h5 className="mt-0.5 line-clamp-2 text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-primary">
+                      {tx(event.title)}
+                    </h5>
+                    <p className="mt-1 text-xs text-foreground/50">
+                      {tx(event.dateLabel)}
+                    </p>
+                  </div>
+                  <span
+                    aria-hidden="true"
+                    className="ml-auto shrink-0 text-xs text-foreground/30 transition-colors group-hover:text-primary"
+                  >
+                    ↗
+                  </span>
+                </a>
+              ))}
+            </div>
+          </section>
+        )}
       </div>
     </Modal>
   );

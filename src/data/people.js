@@ -163,7 +163,7 @@ export const people = [
     id: "yagiz-alp-durur",
     slug: "yagiz-alp-durur",
     name: "Yağız Alp DURUR",
-    image: "",
+    image: asset("/uyeler_images/yagiz_alp_durur.webp"),
     linkedin: "",
     status: "active",
     visible: true,
