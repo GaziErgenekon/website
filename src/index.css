@@ -110,7 +110,7 @@
   }
 
   body {
-    @apply bg-background font-exo text-foreground transition-colors;
+    @apply bg-background font-exo text-foreground transition-colors overflow-x-hidden;
   }
 
   html{

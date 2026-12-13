@@ -9,11 +9,8 @@ const YEARS = getActivityYears();
 
 const TYPE_FILTERS = [
   { key: "all", label: "activities.all" },
-  { key: "awards", label: "activities.awards" },
-  { key: "competition", label: "activities.competitions" },
-  { key: "event", label: "activities.events" },
-  { key: "support", label: "activities.support" },
-  { key: "news", label: "activities.news" },
+  { key: "achievements", label: "activities.achievements" },
+  { key: "eventsSupport", label: "activities.eventsSupport" },
 ];
 
 const chipClass = (isActive) =>
@@ -35,9 +32,11 @@ const Faaliyetler = () => {
       activities.filter((activity) => {
         const typeMatches =
           typeFilter === "all" ||
-          (typeFilter === "awards"
-            ? activity.award
-            : activity.type === typeFilter);
+          (typeFilter === "achievements"
+            ? activity.award || activity.type === "competition"
+            : typeFilter === "eventsSupport"
+              ? activity.type === "event" || activity.type === "support"
+              : activity.type === typeFilter);
         const yearMatches =
           yearFilter === "all" || activity.year === yearFilter;
 

@@ -71,7 +71,9 @@ export const translations = {
       all: "Tümü",
       awards: "Ödüller",
       competitions: "Yarışmalar",
+      achievements: "Başarılar",
       events: "Etkinlikler",
+      eventsSupport: "Etkinlikler & Destek",
       support: "Destek",
       news: "Haberler",
       year: "Yıl",
@@ -137,7 +139,7 @@ export const translations = {
       formTitle: "Bize Ulaşın",
       formDesc:
         "Aşağıdaki formu doldurarak bize mesaj bırakabilirsiniz. Form yüklenmezse yeni sekmede açabilirsiniz.",
-      openForm: "Formu Yeni Sekmede Aç",
+      openForm: "Formu yeni sekmede aç",
       formNote:
         "Form, harici bir LimeSurvey sayfasında açılır. Formun iframe içinde görüntülenmesi sunucu ayarlarına bağlıdır.",
       metaTitle: "İletişim",
@@ -351,7 +353,9 @@ export const translations = {
       all: "All",
       awards: "Awards",
       competitions: "Competitions",
+      achievements: "Achievements",
       events: "Events",
+      eventsSupport: "Events & Support",
       support: "Support",
       news: "News",
       year: "Year",
@@ -417,7 +421,7 @@ export const translations = {
       formTitle: "Contact Us",
       formDesc:
         "You can leave us a message by filling out the form below. If the form does not load, you can open it in a new tab.",
-      openForm: "Open Form in New Tab",
+      openForm: "Open form in new tab",
       formNote:
         "The form opens on an external LimeSurvey page. Displaying it inside an iframe depends on the server settings.",
       metaTitle: "Contact",

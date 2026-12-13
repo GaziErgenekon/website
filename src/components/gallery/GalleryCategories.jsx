@@ -98,7 +98,7 @@ const GalleryCategories = ({ categories }) => {
                 role="region"
                 aria-labelledby={headerId}
                 hidden={!isOpen}
-                className="px-4 pb-4 sm:px-6 sm:pb-6"
+                className="px-3 pb-3 sm:px-6 sm:pb-6"
               >
                 {count ? (
                   <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4 xl:grid-cols-5">

@@ -1,5 +1,4 @@
 import { FaInstagram, FaLinkedinIn } from "react-icons/fa";
-import { SiSignal } from "react-icons/si";
 import { Link } from "react-router-dom";
 import { useLanguage } from "../../i18n/LanguageContext";
 import { asset } from "../../libs/utils";
@@ -84,15 +83,6 @@ const Footer = () => {
                   className="rounded-full inset-shadow-sm p-3 inset-shadow-primary/40 border border-primary/40 hover:border-primary transition-colors"
                 >
                   <FaLinkedinIn size={20} />
-                </a>
-                <a
-                  href={teamContact.signal}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Signal"
-                  className="rounded-full inset-shadow-sm p-3 inset-shadow-primary/40 border border-primary/40 hover:border-primary transition-colors"
-                >
-                  <SiSignal size={20} />
                 </a>
               </div>
 

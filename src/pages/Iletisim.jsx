@@ -8,7 +8,7 @@ const Iletisim = () => {
 
   return (
     <div className="pt-28 sm:pt-36 pb-20">
-      <div className="container px-4 mx-auto max-w-5xl">
+      <div className="container max-w-5xl">
         <div className="text-center mb-10 sm:mb-14 space-y-4">
           <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold pb-4 sec-title text-gradient-br from-foreground to-foreground/20">
             {t("contact.heading")}

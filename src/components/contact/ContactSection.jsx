@@ -29,14 +29,6 @@ const ContactSection = ({ showForm = false, showHeading = true }) => {
       href: `tel:${teamContact.phone.replace(/\s/g, "")}`,
       external: false,
     },
-    {
-      key: "signal",
-      icon: SiSignal,
-      label: t("contact.signal"),
-      value: t("contact.signalLabel"),
-      href: teamContact.signal,
-      external: true,
-    },
   ];
 
   return (
@@ -44,7 +36,7 @@ const ContactSection = ({ showForm = false, showHeading = true }) => {
       id="contact"
       className="w-full py-10 sm:py-14 bg-background text-foreground relative scroll-mt-28"
     >
-      <div className="container px-4 mx-auto max-w-5xl">
+      <div className="container max-w-5xl">
         {showHeading && (
           <div className="text-center mb-10 sm:mb-14">
             <h2 className="text-3xl sm:text-4xl font-bold mb-4 sec-title text-gradient-br from-foreground to-foreground/20">
@@ -85,22 +77,37 @@ const ContactSection = ({ showForm = false, showHeading = true }) => {
                     {tx(person.positions?.[0]?.title)}
                   </p>
 
-                  <a
-                    href={person.linkedin}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`${person.name} ${t("contact.linkedin")}`}
-                    className="inline-flex items-center justify-center gap-2 rounded-lg border border-secondary/10 px-4 py-2 text-sm text-foreground/70 hover:text-third hover:border-third/30 transition-colors"
-                  >
-                    <FaLinkedinIn className="shrink-0" />
-                    <span>{t("contact.linkedin")}</span>
-                  </a>
+                  <div className="flex flex-wrap items-center justify-center gap-2">
+                    <a
+                      href={person.linkedin}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${person.name} ${t("contact.linkedin")}`}
+                      className="inline-flex items-center justify-center gap-2 rounded-lg border border-secondary/10 px-4 py-2 text-sm text-foreground/70 hover:text-third hover:border-third/30 transition-colors"
+                    >
+                      <FaLinkedinIn className="shrink-0" />
+                      <span>{t("contact.linkedin")}</span>
+                    </a>
+
+                    {person.id === "aliperk-sandikci" && teamContact.signal && (
+                      <a
+                        href={teamContact.signal}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`${person.name} ${t("contact.signal")}`}
+                        className="inline-flex items-center justify-center gap-2 rounded-lg border border-secondary/10 px-4 py-2 text-sm text-foreground/70 hover:text-primary hover:border-primary/30 transition-colors"
+                      >
+                        <SiSignal className="shrink-0" />
+                        <span>{t("contact.signal")}</span>
+                      </a>
+                    )}
+                  </div>
                 </div>
               </div>
             ))}
           </div>
 
-          <div className="grid sm:grid-cols-3 gap-3 max-w-3xl mx-auto mt-8">
+          <div className="grid sm:grid-cols-2 gap-3 max-w-2xl mx-auto mt-8">
             {contactChannels.map((channel) => {
               const Icon = channel.icon;
 
@@ -142,26 +149,23 @@ const ContactSection = ({ showForm = false, showHeading = true }) => {
               </p>
             </div>
 
+            <div className="mb-3 flex justify-end">
+              <a
+                href={contactForm.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-xs font-medium text-foreground/40 transition-colors hover:text-primary hover:underline underline-offset-4"
+              >
+                {t("contact.openForm")} ↗
+              </a>
+            </div>
+
             <iframe
               src={contactForm.url}
               title={tx(contactForm.title)}
               className="w-full h-[700px] rounded-2xl border border-secondary/20 bg-white"
               loading="lazy"
             />
-
-            <div className="mt-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
-              <p className="text-xs sm:text-sm text-foreground/50 max-w-2xl">
-                {t("contact.formNote")}
-              </p>
-              <a
-                href={contactForm.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-primary px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-primary/90"
-              >
-                {t("contact.openForm")} ↗
-              </a>
-            </div>
           </div>
         )}
       </div>

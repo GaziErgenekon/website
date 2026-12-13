@@ -10,7 +10,7 @@ const BizeKatil = () => {
   useDocumentMeta(t("meta.joinTitle"), t("meta.joinDesc"));
 
   return (
-    <div className="container mt-28 sm:mt-40 pb-20">
+    <div className="container pt-28 sm:pt-36 pb-20">
       <div className="text-center mb-10 sm:mb-16 space-y-4">
         <h2 className="text-3xl sm:text-4xl md:text-6xl font-bold pb-4 sec-title text-gradient-br from-foreground to-foreground/20">
           {t("join.heading")}

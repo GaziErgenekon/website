@@ -6,7 +6,7 @@ const Stakeholders = () => {
     const { t } = useLanguage();
     return (
         <section className="w-full py-12 sm:py-20 bg-background text-foreground">
-            <div className="container px-4 mx-auto">
+            <div className="container">
 
                 <div className="text-center mb-10 sm:mb-16">
                     <h2 className="text-3xl md:text-4xl font-bold mb-4 sec-title">

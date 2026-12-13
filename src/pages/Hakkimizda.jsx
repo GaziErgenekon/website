@@ -8,7 +8,7 @@ const Hakkimizda = () => {
   useDocumentMeta(t("meta.aboutTitle"), t("meta.aboutDesc"));
 
   return (
-    <div className="pt-24 sm:pt-28">
+    <div className="pt-28 sm:pt-32">
       <AboutUs />
     </div>
   );

@@ -81,7 +81,7 @@ const Ekibimiz = () => {
   };
 
   return (
-    <div className="pt-24 sm:pt-28">
+    <div className="pt-28 sm:pt-32">
       <div className="container pb-16 sm:pb-24">
         <header className="mb-10 text-center sm:mb-16">
           <h1 className="sec-title text-gradient-br from-foreground to-foreground/20 pb-4 text-3xl font-bold sm:text-4xl md:text-5xl">
