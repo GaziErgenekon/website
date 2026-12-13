@@ -181,6 +181,9 @@ export const translations = {
       alumniCta: "İz Bırakanlar",
       alumniCtaText:
         "Bizimle çalışmış, iz bırakmış eski yönetim, denetim ve teknik ekip üyelerimiz.",
+      technicalLink: "Teknik Ekiplerimizi Görüntüle",
+      technicalLinkText:
+        "Yazılım, mekanik ve elektronik ekiplerimizi Gazisiber üzerindeki ekipler sayfasında inceleyin.",
     },
     alumni: {
       heading: "İz Bırakanlar",
@@ -467,6 +470,9 @@ export const translations = {
       alumniCta: "Alumni",
       alumniCtaText:
         "Our former management, audit and technical team members who left their mark.",
+      technicalLink: "View Our Technical Teams",
+      technicalLinkText:
+        "Explore our software, mechanical and electronics teams on the Gazisiber teams page.",
     },
     alumni: {
       heading: "Alumni",

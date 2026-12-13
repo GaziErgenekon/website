@@ -163,10 +163,10 @@ const Ekibimiz = () => {
           onOpenPerson={handleOpenPerson}
         />
 
-        <section className="mt-12 sm:mt-20">
+        <section className="mt-12 grid gap-4 sm:mt-20 sm:grid-cols-2">
           <Link
             to="/iz-birakanlar"
-            className="group block rounded-2xl border border-secondary/10 bg-foreground/[0.02] p-6 text-center transition-colors hover:border-primary/40 sm:p-10"
+            className="group flex h-full flex-col items-center justify-center rounded-2xl border border-secondary/10 bg-foreground/[0.02] p-6 text-center transition-colors hover:border-primary/40 sm:p-10"
           >
             <span className="inline-flex items-center gap-2 text-lg font-bold text-foreground transition-colors group-hover:text-primary sm:text-xl">
               {t("team.alumniCta")}
@@ -181,6 +181,23 @@ const Ekibimiz = () => {
               {t("team.alumniCtaText")}
             </p>
           </Link>
+
+          <a
+            href="https://gazisiber.org/ekipler.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group flex h-full flex-col items-center justify-center rounded-2xl border border-secondary/10 bg-foreground/[0.02] p-6 text-center transition-colors hover:border-primary/40 sm:p-10"
+          >
+            <span className="inline-flex items-center gap-2 text-lg font-bold text-foreground transition-colors group-hover:text-primary sm:text-xl">
+              {t("team.technicalLink")}
+              <span aria-hidden="true" className="text-sm">
+                ↗
+              </span>
+            </span>
+            <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-foreground/60 sm:text-base">
+              {t("team.technicalLinkText")}
+            </p>
+          </a>
         </section>
       </div>
 

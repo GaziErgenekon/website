@@ -43,7 +43,7 @@ export const activities = [
       tr: "YTU Startup House x Meta Student Hackathon'da Team Reptilians olarak Abdullah Zeynel, Osman Efe Fidan, Aliberk Sandıkçı, Ensar Duner ve M. Ferit Avcı'dan oluşan ekibimizle ikinci olduk ve 3.000 $ ödül kazandık.\n\nMeta'nın Glimmer ve SAM modellerini kullanarak etkinlik planlaması için yapay zeka destekli bir ajan geliştirdik. Bu kadar kısa sürede bir fikri çalışan bir ürüne dönüştürmek harika bir deneyimdi.\n\nYTU Startup House ve Meta'ya bu fırsat için teşekkür ederiz. Hackathon boyunca değerli mentorluk ve destekleri için Neslihan Gunduz, Zehra Atmaca ve Cansu Kambur'a özel teşekkürler.\n\nEtkinlikte İTÜ ekibi de paydaş olarak yer aldı.",
       en: "At the YTU Startup House x Meta Student Hackathon, our Team Reptilians teammates Abdullah Zeynel, Osman Efe Fidan, Aliberk Sandıkçı, Ensar Duner and M. Ferit Avcı took second place and won $3,000.\n\nWe built an AI-powered agent for on-site event planning using Meta's Glimmer and SAM models. It was a great experience turning an idea into a working product in such a short time.\n\nWe thank YTU Startup House and Meta for this opportunity. Special thanks to Neslihan Gunduz, Zehra Atmaca and Cansu Kambur for their valuable mentorship and support throughout the hackathon.\n\nThe ITU team also took part in the event as a stakeholder.",
     },
-    cover: img("/galeri/meta-hackathon-1.jpg"),
+    cover: img("/galeri/meta-hackathon-2.jpg"),
     imageFit: "object-cover",
     gallery: [
       img("/galeri/meta-hackathon-1.jpg"),

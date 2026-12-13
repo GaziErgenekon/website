@@ -22,7 +22,7 @@ const Stats = () => {
             className={`col-center gap-2 inset-shadow-sm p-4 sm:p-6 rounded-lg border ${COLOR_VARIANTS[stat.color]} bg-radial-[at_50%_75%] to-100%`}
           >
             <div className="font-semibold text-2xl sm:text-3xl xl:text-4xl text-gradient-br from-foreground to-foreground/20">
-              {stat.title}
+              {stat.title}+
             </div>
             <p className="text-base sm:text-lg font-semibold text-center">
               {tx(stat.value)}
