@@ -226,3 +226,8 @@
     @apply bg-gradient-to-br text-transparent bg-clip-text;
   }
 }
+
+/* Harita iframe'lerini koyu temaya yaklaştırır. */
+.dark-map-filter {
+  filter: invert(0.92) hue-rotate(180deg) saturate(0.75) brightness(0.92);
+}

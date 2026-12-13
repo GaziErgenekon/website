@@ -1,10 +1,23 @@
-import { useEffect } from "react";
-import { useLocation } from "react-router-dom";
+import { useEffect, useRef } from "react";
+import { useLocation, useNavigate } from "react-router-dom";
+
+const LEGACY_HASHES = {
+  "#achievements": "/faaliyetler",
+  "#news": "/faaliyetler",
+  "#team": "/ekibimiz",
+};
 
 const ScrollTop = () => {
   const { pathname, hash } = useLocation();
+  const navigate = useNavigate();
+  const previousPath = useRef(pathname);
 
   useEffect(() => {
+    if (hash && LEGACY_HASHES[hash] && pathname === "/") {
+      navigate(LEGACY_HASHES[hash], { replace: true });
+      return;
+    }
+
     if (hash) {
       const id = hash.slice(1);
       let attempts = 0;
@@ -20,11 +33,17 @@ const ScrollTop = () => {
       };
 
       const timer = setTimeout(scrollToHash, 50);
+      previousPath.current = pathname;
       return () => clearTimeout(timer);
     }
 
-    window.scrollTo({ behavior: "smooth", top: 0 });
-  }, [pathname, hash]);
+    // Aynı sayfada yalnızca hash temizlendiyse (ör. modal/HSS kapanışı)
+    // sayfayı yukarı sıçratma; gerçek sayfa değişiminde başa dön.
+    if (previousPath.current !== pathname) {
+      window.scrollTo({ behavior: "smooth", top: 0 });
+    }
+    previousPath.current = pathname;
+  }, [pathname, hash, navigate]);
 
   return null;
 };

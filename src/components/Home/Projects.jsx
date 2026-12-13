@@ -9,7 +9,10 @@ const Projects = () => {
 
   return (
     <section className="container my-12 sm:my-16">
-      <h3 id="projects" className="sec-title text-3xl sm:text-4xl text-gradient-br from-foreground to-foreground/20 font-semibold scroll-mt-28">
+      <h3
+        id="projects"
+        className="sec-title text-3xl sm:text-4xl text-gradient-br from-foreground to-foreground/20 font-semibold scroll-mt-28"
+      >
         {t("projects.heading")}
       </h3>
       <p className="text-center mt-3 text-secondary text-sm sm:text-base sm:mx-24">
@@ -33,10 +36,15 @@ const Projects = () => {
             />
             <div className="mt-2 p-3">
               <h5 className="font-semibold text-xl">{project.title}</h5>
+              {project.subtitle && (
+                <p className="text-sm text-primary/90 font-medium">
+                  {tx(project.subtitle)}
+                </p>
+              )}
 
               <div className="my-1 flex gap-1 flex-wrap">
                 <div className="text-sm bg-gradient-to-r from-primary/35 to-primary/55 rounded-full px-2 w-max font-semibold">
-                  {project.category}
+                  {tx(project.category)}
                 </div>
               </div>
 
@@ -64,9 +72,16 @@ const Projects = () => {
             </div>
 
             <div className="flex flex-wrap items-center gap-2">
-              <h4 className="font-bold text-2xl mr-auto">{selected.title}</h4>
+              <div className="mr-auto">
+                <h4 className="font-bold text-2xl">{selected.title}</h4>
+                {selected.fullName && (
+                  <p className="text-sm text-primary/90 font-medium">
+                    {tx(selected.fullName)}
+                  </p>
+                )}
+              </div>
               <span className="text-xs bg-gradient-to-r from-primary/35 to-primary/55 rounded-full px-3 py-1 font-semibold">
-                {selected.category}
+                {tx(selected.category)}
               </span>
             </div>
 
@@ -95,12 +110,12 @@ const Projects = () => {
                   {t("projects.highlights")}
                 </h6>
                 <div className="flex flex-wrap gap-2">
-                  {selected.achievements.map((a) => (
+                  {selected.achievements.map((achievement) => (
                     <span
-                      key={tx(a)}
+                      key={tx(achievement)}
                       className="text-sm border border-primary/30 bg-primary/10 text-primary rounded-full px-3 py-1"
                     >
-                      {tx(a)}
+                      {tx(achievement)}
                     </span>
                   ))}
                 </div>
