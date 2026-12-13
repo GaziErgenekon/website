@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T09:57:03.739Z",
+  "generatedAt": "2026-12-13T22:53:48.377Z",
   "source": "https://test.gazisiber.org",
-  "hash": "061ad52faa4c",
+  "hash": "556fd182ee35",
   "count": 65,
   "origins": {
     "people": "remote",
@@ -15,6 +15,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/abdullah-zeynel.webp",
       "linkedin": "https://www.linkedin.com/in/abdullah-zeynel/",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "management",
@@ -165,6 +166,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/ahmet-turan-tasdelen.webp",
       "linkedin": "",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "unit"
@@ -195,6 +197,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/akin-arda-ozdas.webp",
       "linkedin": "https://www.linkedin.com/in/akinardaozdas",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "unit"
@@ -225,6 +228,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/aliberk-sandikci.webp",
       "linkedin": "https://www.linkedin.com/in/asandikci/",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "leadership",
@@ -336,6 +340,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/alperen-mert-can.webp",
       "linkedin": "https://linkedin.com/in/alperenmertcan/",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "unit"
@@ -366,6 +371,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/ayse-unver.webp",
       "linkedin": "https://www.linkedin.com/in/ay%C5%9Fe-%C3%BCnver-530596378?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "community",
@@ -412,6 +418,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/azra-kurtoglu.webp",
       "linkedin": "https://www.linkedin.com/in/azra-kurto%C4%9Flu-53372b376/",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "team"
@@ -442,6 +449,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/azra-on.webp",
       "linkedin": "https://www.linkedin.com/in/azra-%C3%B6n-4571b9376",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "unit"
@@ -472,6 +480,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/baris-donmez.webp",
       "linkedin": "https://www.linkedin.com/in/bar%C4%B1%C5%9F-d%C3%B6nmez-21a5b72b2",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "unit"
@@ -502,6 +511,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/batincan-yurtoglu.webp",
       "linkedin": "",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "unit"
@@ -532,6 +542,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/batuhan-canal.webp",
       "linkedin": "https://www.linkedin.com/in/batuhancanal",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "management",
@@ -642,6 +653,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/batuhan-turkyilmaz.webp",
       "linkedin": "https://www.linkedin.com/in/batuhant%C3%BCrky%C4%B1lmaz/",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "management",
@@ -710,6 +722,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/bensu-ogut.webp",
       "linkedin": "https://www.linkedin.com/in/bensu-%C3%B6%C4%9F%C3%BCt-177424369/",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "unit"
@@ -740,6 +753,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/bilal-ayas.webp",
       "linkedin": "",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "unit"
@@ -770,6 +784,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/deniz-topcuoglu.webp",
       "linkedin": "",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "management",
@@ -838,6 +853,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/edip-hazuri.webp",
       "linkedin": "https://www.linkedin.com/in/edip-hazuri/",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "management",
@@ -927,6 +943,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/elif-berra-baylar.webp",
       "linkedin": "",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "unit"
@@ -957,6 +974,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/eren-zeyrek.webp",
       "linkedin": "https://www.linkedin.com/in/eren-zeyrek-b5ab76386",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "unit"
@@ -987,6 +1005,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/eyyub-guler.webp",
       "linkedin": "",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "competition",
@@ -1069,6 +1088,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/fatma-safak.webp",
       "linkedin": "https://www.linkedin.com/in/fatma-şafak-45948b386?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "team"
@@ -1099,6 +1119,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/gokhan-tonkal.webp",
       "linkedin": "https://www.linkedin.com/in/g%C3%B6khan-tonkal0",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "community",
@@ -1175,6 +1196,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/havva-betul-barut.webp",
       "linkedin": "",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "unit"
@@ -1205,6 +1227,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/kerem-durgut.webp",
       "linkedin": "https://www.linkedin.com/in/kerem-durgut-bb/",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "management",
@@ -1294,6 +1317,10 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/mehmet-asaf-akdogan.webp",
       "linkedin": "",
       "status": "active",
+      "modalRole": {
+        "tr": "Ergenekon işlerinden sorumlu Birim Başkan Yardımcısı",
+        "en": "Deputy Unit Head for Ergenekon Affairs"
+      },
       "visible": true,
       "groups": [
         "management",
@@ -1308,8 +1335,8 @@
             "en": "Education & R&D"
           },
           "title": {
-            "tr": "Birim Üyesi",
-            "en": "Unit Member"
+            "tr": "Ergenekon İşlerinden Sorumlu Birim Başkan Yardımcısı",
+            "en": "Deputy Unit Head for Ergenekon Affairs"
           },
           "period": "2026-2027",
           "current": true
@@ -1362,6 +1389,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/mehmet-eren-iskender.webp",
       "linkedin": "",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "unit"
@@ -1392,6 +1420,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/mehmet-hirali.webp",
       "linkedin": "",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "unit"
@@ -1422,6 +1451,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/mert-yigit.webp",
       "linkedin": "https://www.linkedin.com/in/mert-yigit1",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "community",
@@ -1468,6 +1498,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/muhammed-berat-yuzer.webp",
       "linkedin": "https://www.linkedin.com/in/muhammed-berat-y%C3%BCzer-039113388/",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "unit"
@@ -1498,6 +1529,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/emin-korkut.webp",
       "linkedin": "https://www.linkedin.com/in/muhammedeminkorkut",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "management",
@@ -1608,6 +1640,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/murat-yalcin.webp",
       "linkedin": "",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "competition",
@@ -1690,6 +1723,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/nehir-darici.webp",
       "linkedin": "https://www.linkedin.com/in/nehir-dar%C4%B1c%C4%B1-636483331?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "community",
@@ -1736,6 +1770,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/ibrahim-alper-dogru.webp",
       "linkedin": "https://www.linkedin.com/in/ibrahim-alper-do%C4%9Fru-96871560/",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "community",
@@ -1791,6 +1826,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/recep-karabulut.webp",
       "linkedin": "https://www.linkedin.com/in/recep-karabulut-29b49932b/",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "unit"
@@ -1821,6 +1857,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/ruveyda-mumcu.webp",
       "linkedin": "",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "unit"
@@ -1851,6 +1888,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/salih-yigit-olmez.webp",
       "linkedin": "https://www.linkedin.com/in/salih-yi%C4%9Fit-%C3%B6lmez-815333322",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "unit"
@@ -1904,6 +1942,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/seyda-nur-karabayir.webp",
       "linkedin": "https://www.linkedin.com/in/seyda-nur-karabay%C4%B1r-7758743b6/",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "unit"
@@ -1934,6 +1973,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/talha-avci.webp",
       "linkedin": "",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "unit"
@@ -1964,6 +2004,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/tuana-naz-isik.webp",
       "linkedin": "",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "unit"
@@ -1994,8 +2035,13 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/umit-dogan.webp",
       "linkedin": "",
       "status": "active",
+      "modalRole": {
+        "tr": "Birim işlerinden sorumlu Birim Başkan Yardımcısı",
+        "en": "Deputy Unit Head for Unit Affairs"
+      },
       "visible": true,
       "groups": [
+        "management",
         "unit"
       ],
       "positions": [
@@ -2006,8 +2052,8 @@
             "en": "Education & R&D"
           },
           "title": {
-            "tr": "Birim Üyesi",
-            "en": "Unit Member"
+            "tr": "Birim İşlerinden Sorumlu Birim Başkan Yardımcısı",
+            "en": "Deputy Unit Head for Unit Affairs"
           },
           "period": "2026-2027",
           "current": true
@@ -2024,6 +2070,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/yagiz-alp-durur.webp",
       "linkedin": "",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "management",
@@ -2113,6 +2160,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/yigit-kaya.webp",
       "linkedin": "https://www.linkedin.com/in/yi%C4%9Fit-kaya-544183311",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "unit"
@@ -2143,6 +2191,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/yunus-erdem-ergul.webp",
       "linkedin": "https://www.linkedin.com/in/yunus-erdem-erg%C3%BCl-8b20b4331/",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "competition",
@@ -2259,6 +2308,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/zeynep-saltik.webp",
       "linkedin": "https://www.linkedin.com/in/zeynepsalt%C4%B1k",
       "status": "active",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "community",
@@ -2305,6 +2355,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/ahmet-kilic.webp",
       "linkedin": "https://www.linkedin.com/in/ahmet-kili%C3%A7-962431321/",
       "status": "alumni",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "alumni",
@@ -2359,6 +2410,7 @@
       "image": "https://test.gazisiber.org/assets/images/izbirakanlar/anil-eray-kocabiyik.webp",
       "linkedin": "https://www.linkedin.com/in/an%C4%B1l-eray-kocab%C4%B1y%C4%B1k/",
       "status": "alumni",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "alumni",
@@ -2390,6 +2442,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/atakan-erdogan.webp",
       "linkedin": "https://www.linkedin.com/in/atakanerdognn/",
       "status": "alumni",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "alumni",
@@ -2444,6 +2497,7 @@
       "image": "https://test.gazisiber.org/assets/images/izbirakanlar/burak-cayir.webp",
       "linkedin": "https://www.linkedin.com/in/burakcayir18/",
       "status": "alumni",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "alumni",
@@ -2475,6 +2529,7 @@
       "image": "https://test.gazisiber.org/assets/images/izbirakanlar/burcum-eken.webp",
       "linkedin": "https://www.linkedin.com/in/burcumeken/",
       "status": "alumni",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "alumni",
@@ -2506,6 +2561,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/cem-civelek.webp",
       "linkedin": "https://www.linkedin.com/pub/dir/Cem/Civelek",
       "status": "alumni",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "alumni",
@@ -2537,6 +2593,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/cinar-genc.webp",
       "linkedin": "",
       "status": "alumni",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "alumni",
@@ -2568,6 +2625,7 @@
       "image": "https://test.gazisiber.org/assets/images/izbirakanlar/dogukan-baysal.webp",
       "linkedin": "https://www.linkedin.com/in/do%C4%9Fukan-baysal-467603220/",
       "status": "alumni",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "alumni",
@@ -2599,6 +2657,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/gulfem-erva-altun.webp",
       "linkedin": "https://www.linkedin.com/in/g%C3%BClfem-erva-altun-239b49294/",
       "status": "alumni",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "alumni",
@@ -2630,6 +2689,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/hilal-tat.webp",
       "linkedin": "https://www.linkedin.com/in/hilaltat/",
       "status": "alumni",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "alumni",
@@ -2661,6 +2721,7 @@
       "image": "https://test.gazisiber.org/assets/images/izbirakanlar/ilayda-cati.webp",
       "linkedin": "https://www.linkedin.com/in/ilayda-cati/",
       "status": "alumni",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "alumni",
@@ -2715,6 +2776,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/mert-colak.webp",
       "linkedin": "https://www.linkedin.com/in/mert-%C3%A7olak-25135b287/",
       "status": "alumni",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "alumni",
@@ -2746,6 +2808,7 @@
       "image": "https://test.gazisiber.org/assets/images/izbirakanlar/muhammed-emin-ergin.webp",
       "linkedin": "https://www.linkedin.com/in/muhammed-emin-ergin-b7705a34b/",
       "status": "alumni",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "alumni",
@@ -2777,6 +2840,7 @@
       "image": "https://test.gazisiber.org/assets/images/izbirakanlar/murat-yildiz.webp",
       "linkedin": "https://www.linkedin.com/in/murat-y%C4%B1ld%C4%B1z-3a258513a/",
       "status": "alumni",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "alumni",
@@ -2808,6 +2872,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/muberra-bozkurt.webp",
       "linkedin": "https://www.linkedin.com/in/muberra-bozkurt/",
       "status": "alumni",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "alumni",
@@ -2854,6 +2919,7 @@
       "image": "https://test.gazisiber.org/assets/images/izbirakanlar/ramin-karimkhani.webp",
       "linkedin": "https://www.linkedin.com/in/ramin-karimkhani-b1902513a/",
       "status": "alumni",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "alumni",
@@ -2885,6 +2951,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/sahra-dede.webp",
       "linkedin": "https://www.linkedin.com/in/sahradede/",
       "status": "alumni",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "alumni",
@@ -2916,6 +2983,7 @@
       "image": "https://test.gazisiber.org/assets/images/izbirakanlar/sedat-kizilcinar.webp",
       "linkedin": "https://www.linkedin.com/in/sedatkizilcinar/",
       "status": "alumni",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "alumni",
@@ -2947,6 +3015,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/turkan-karabulut.webp",
       "linkedin": "https://www.linkedin.com/in/turkankarabulut/",
       "status": "alumni",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "alumni",
@@ -2978,6 +3047,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/yigit-demirbag.webp",
       "linkedin": "https://www.linkedin.com/in/yigit-demirbag/",
       "status": "alumni",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "alumni",
@@ -3032,6 +3102,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/yusuf-kuru.webp",
       "linkedin": "https://www.linkedin.com/in/yusufkuru4206?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
       "status": "alumni",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "alumni",
@@ -3077,6 +3148,7 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/zeren-kavaz.webp",
       "linkedin": "https://tr.linkedin.com/in/zerenkavaz",
       "status": "alumni",
+      "modalRole": null,
       "visible": true,
       "groups": [
         "alumni",
