@@ -36,6 +36,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://teamergenekon.org/faaliyetler/onkoloji-3t-final</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://teamergenekon.org/faaliyetler/udham-25-mansiyon</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

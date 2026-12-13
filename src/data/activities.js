@@ -187,6 +187,56 @@ export const activities = [
     featured: true,
   },
   {
+    id: "onkoloji-3t-final",
+    slug: "onkoloji-3t-final",
+    type: "competition",
+    award: false,
+    year: "2026",
+    date: { tr: "10 Ekim 2026", en: "October 10, 2026" },
+    title: {
+      tr: "Onkolojide 3T Yarışması Finali",
+      en: "Oncology 3T Competition Final",
+    },
+    summary: {
+      tr: "MERGEN projemizle TEKNOFEST Güneydoğu kapsamında düzenlenen Onkolojide 3T Yarışması'nın final etabına katıldık.",
+      en: "We participated in the final stage of the Oncology 3T Competition organized within TEKNOFEST Southeast with our MERGEN project.",
+    },
+    body: {
+      tr: "Ergenekon R&D Team olarak, Şanlıurfa'da düzenlenen TEKNOFEST Güneydoğu kapsamında, CANSAĞLIĞI Vakfı yürütücülüğünde gerçekleştirilen Onkolojide 3T Yarışması'nın final etabına MERGEN projemiz ile katıldık.\n\nFestival alanında geçirdiğimiz beş gün boyunca projemizi alanında uzman jüri üyelerine sunma ve değerli geri bildirimlerini dinleme fırsatı bulduk.\n\nBu süreçte emek veren takım üyelerimiz Batuhan Türkyılmaz, Yiğit Demirbağ, Abdullah Zeynel, Kerem Durgut ve Zeren Kavaz ile takım danışmanımız Doç. Dr. Fuat Türk'e teşekkür ediyoruz. Ortak emeğimizi final sahnesine taşımaktan mutluluk duyuyoruz.\n\nBizlere sağladıkları destek için Gazi Üniversitesi ve Gazi Üniversitesi TEKNOFEST Koordinatörlüğü'ne, bu deneyimi mümkün kılan CANSAĞLIĞI Vakfı ve TEKNOFEST ekiplerine, yol gösterici değerlendirmeleriyle çalışmalarımıza katkı sunan jüri üyelerimize ve organizasyonda emeği geçen herkese teşekkürlerimizi sunuyoruz.",
+      en: "As Ergenekon R&D Team, we participated in the final stage of the Oncology 3T Competition, organized under TEKNOFEST Southeast in Şanlıurfa and executed by the CANSAĞLIĞI Foundation, with our MERGEN project.\n\nDuring the five days we spent at the festival area, we had the opportunity to present our project to expert jury members and receive their valuable feedback.\n\nWe thank our team members Batuhan Türkyılmaz, Yiğit Demirbağ, Abdullah Zeynel, Kerem Durgut and Zeren Kavaz, as well as our team advisor Assoc. Prof. Dr. Fuat Türk, for their efforts in this process. We are happy to carry our collective effort to the final stage.\n\nWe extend our thanks to Gazi University and the Gazi University TEKNOFEST Coordination Office for their support, to the CANSAĞLIĞI Foundation and TEKNOFEST teams who made this experience possible, to the jury members who contributed to our work with their guidance, and to everyone who contributed to the organization.",
+    },
+    cover: img("/galeri/onkoloji-3t-1.jpg"),
+    imageFit: "object-cover",
+    gallery: [
+      img("/galeri/onkoloji-3t-1.jpg"),
+      img("/galeri/onkoloji-3t-2.jpg"),
+      img("/galeri/onkoloji-3t-3.jpg"),
+      img("/galeri/onkoloji-3t-4.jpg"),
+    ],
+    sources: [
+      {
+        title: { tr: "Ergenekon LinkedIn", en: "Ergenekon LinkedIn" },
+        desc: {
+          tr: "Onkolojide 3T finaline ilişkin LinkedIn paylaşımı.",
+          en: "LinkedIn post about the Oncology 3T final.",
+        },
+        label: { tr: "Gönderiyi Aç", en: "Open Post" },
+        logo: img("/logolar/linkedin_logo.svg"),
+        url: "https://www.linkedin.com/feed/update/urn:li:activity:7514775784092303360",
+      },
+    ],
+    people: [
+      "batuhan-turkyilmaz",
+      "yigit-demirbag",
+      "abdullah-zeynel",
+      "kerem-durgut",
+      "zeren-kavaz",
+    ],
+    projects: [],
+    tags: ["onkoloji", "teknofest", "mergen", "saglik", "final"],
+    featured: false,
+  },
+  {
     id: "udham-25",
     slug: "udham-25-mansiyon",
     type: "competition",
