@@ -80,7 +80,7 @@ const IzBirakanlar = () => {
               {t("alumni.boardDesc")}
             </p>
           </div>
-          <div className="mx-auto grid max-w-4xl grid-cols-2 gap-3 sm:gap-6 md:grid-cols-3">
+          <div className="mx-auto grid max-w-4xl grid-cols-1 gap-4 min-[480px]:grid-cols-2 sm:gap-6 md:grid-cols-3">
             {teamStructure.alumniBoard.map((person) => (
               <PersonCard
                 key={person.id}

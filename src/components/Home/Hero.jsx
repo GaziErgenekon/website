@@ -32,6 +32,8 @@ const Hero = () => {
         <img
           src={asset("/logo-full.png")}
           alt="Ergenekon Logo"
+          loading="eager"
+          fetchPriority="high"
           className="w-36 xs:w-44 sm:w-64 md:w-80 object-contain mx-auto mb-3 sm:mb-6 animate-pulse-slow hover:scale-110 hover:rotate-3
                              transition-all duration-700 ease-out cursor-pointer
                              drop-shadow-[0_0_30px_rgba(220,38,38,0.5)]
