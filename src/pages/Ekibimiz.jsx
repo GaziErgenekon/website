@@ -185,7 +185,7 @@ const Ekibimiz = () => {
           </Link>
 
           <a
-            href="https://gazisiber.org/ekipler.html"
+            href="https://test.gazisiber.org/ekipler.html"
             target="_blank"
             rel="noopener noreferrer"
             className="group flex h-full flex-col items-center justify-center rounded-2xl border border-secondary/10 bg-foreground/[0.02] p-6 text-center transition-colors hover:border-primary/40 sm:p-10"
