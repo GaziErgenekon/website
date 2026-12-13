@@ -477,6 +477,16 @@ export const activities = [
         "https://gazisiber.org/etkinlik-detay.html?id=e-safe-zirve-destegi",
         "/logolar/gazisiber_logo.png",
       ),
+      {
+        title: { tr: "GaziSiber LinkedIn", en: "GaziSiber LinkedIn" },
+        desc: {
+          tr: "E-Safe Siber Güvenlik Zirvesi desteğimize ilişkin LinkedIn paylaşımı.",
+          en: "LinkedIn post about our support for the E-Safe Cybersecurity Summit.",
+        },
+        label: { tr: "Gönderiyi Aç", en: "Open Post" },
+        logo: img("/logolar/linkedin_logo.svg"),
+        url: "https://www.linkedin.com/posts/gazi-siber-g%C3%BCvenlik-ar-ge-toplulu%C4%9Fu-olarak-ugcPost-7429218347822686208-AqD2",
+      },
     ],
     people: [],
     projects: [],
