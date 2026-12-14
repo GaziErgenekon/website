@@ -1,73 +1,51 @@
-import { useEffect, useRef } from "react";
+import React from "react";
+import useDocumentMeta from "../hooks/useDocumentMeta";
+import Button from "../components/ui/Button";
+import { useLanguage } from "../i18n/LanguageContext";
+
+const FORM_URL = "https://linktr.ee/gazisiber";
 
 const BizeKatil = () => {
-    const iframeRef = useRef(null);
+  const { t } = useLanguage();
+  useDocumentMeta(t("meta.joinTitle"), t("meta.joinDesc"));
 
-    useEffect(() => {
-        // Listen for resize messages from the form iframe
-        const handleMessage = (event) => {
-            if (iframeRef.current && event.data) {
-                // Handle various auto-resize message formats
-                if (event.data.type === "resize" && event.data.height) {
-                    iframeRef.current.style.height = event.data.height + "px";
-                } else if (typeof event.data === "string") {
-                    try {
-                        const parsed = JSON.parse(event.data);
-                        if (parsed.height) {
-                            iframeRef.current.style.height = parsed.height + "px";
-                        }
-                    } catch {
-                        // not a JSON message, ignore
-                    }
-                }
-            }
-        };
+  return (
+    <div className="container pt-28 sm:pt-36 pb-20">
+      <div className="text-center mb-10 sm:mb-16 space-y-4">
+        <h2 className="text-3xl sm:text-4xl md:text-6xl font-bold pb-4 sec-title text-gradient-br from-foreground to-foreground/20">
+          {t("join.heading")}
+        </h2>
+        <div className="w-24 h-1 bg-gradient-to-r from-primary to-secondary mx-auto rounded-full"></div>
+        <p className="text-base sm:text-xl text-foreground/60 max-w-3xl mx-auto font-light leading-relaxed">
+          {t("join.subtitle")}
+        </p>
+      </div>
 
-        window.addEventListener("message", handleMessage);
+      <div className="max-w-2xl mx-auto">
+        <div className="rounded-2xl border border-secondary/15 bg-foreground/[0.02] p-6 sm:p-10 text-center">
+          <p className="text-foreground/70 text-base sm:text-lg leading-relaxed">
+            {t("join.ctaText")}
+          </p>
 
-        // Load the auto-resize script from the form provider's domain
-        const script = document.createElement("script");
-        script.src = "https://form.gazisiber.org/widgets/iframe.min.js";
-        script.type = "text/javascript";
-        script.onload = () => {
-            if (window.initEmbed) {
-                window.initEmbed("alim-formu", { autoResize: true });
-            }
-        };
-        document.body.appendChild(script);
+          <Button
+            asChild
+            variant="default"
+            colorMode="primary"
+            size="lg"
+            className="mt-6 rounded-full px-8"
+          >
+            <a href={FORM_URL} target="_blank" rel="noopener noreferrer">
+              {t("join.openForm")} ↗
+            </a>
+          </Button>
 
-        return () => {
-            window.removeEventListener("message", handleMessage);
-            if (document.body.contains(script)) {
-                document.body.removeChild(script);
-            }
-        };
-    }, []);
-
-    return (
-        <section className="min-h-screen pt-32 pb-16">
-            <div className="container my-16">
-                <h3 className="sec-title text-4xl text-gradient-br from-foreground to-foreground/20 font-semibold">
-                    Bize Katıl
-                </h3>
-
-                <div className="w-full max-w-4xl mx-auto mt-16">
-                    <iframe
-                        ref={iframeRef}
-                        style={{
-                            border: "none",
-                            width: "100%",
-                            height: "4000px",
-                            colorScheme: "normal",
-                        }}
-                        id="alim-formu"
-                        src="https://form.gazisiber.org/forms/alim-formu"
-                        title="Alım Formu"
-                    />
-                </div>
-            </div>
-        </section>
-    );
+          <p className="text-center text-sm text-foreground/50 mt-4">
+            {t("join.newTab")}
+          </p>
+        </div>
+      </div>
+    </div>
+  );
 };
 
 export default BizeKatil;

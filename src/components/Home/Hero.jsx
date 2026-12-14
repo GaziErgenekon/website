@@ -1,8 +1,10 @@
-import { heroContent } from "../../constants";
 import ParticleBackground from "../common/ParticleBackground";
 import Button from "../ui/Button";
+import { useLanguage } from "../../i18n/LanguageContext";
+import { asset } from "../../libs/utils";
 
 const Hero = () => {
+  const { t } = useLanguage();
   const scrollToNext = () => {
     const nextSection = document.querySelector("#about-us");
     if (nextSection) {
@@ -13,7 +15,8 @@ const Hero = () => {
   return (
     <section
       id="hero"
-      className="relative bg-[url('/hero-bg.jpg')] min-h-screen flex-center 
+      style={{ backgroundImage: `url(${asset("/hero-bg.jpg")})` }}
+      className="relative min-h-svh flex-center pt-24 sm:pt-28 pb-8
                  bg-cover bg-center bg-no-repeat"
     >
       <ParticleBackground />
@@ -21,15 +24,17 @@ const Hero = () => {
       <div className="absolute inset-0 bg-gradient-to-b from-background/80 via-background/60 to-background" />
 
       <div
-        className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] 
+        className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[300px] 
                     bg-primary/20 blur-[120px] rounded-full animate-pulse-slow"
       />
 
       <div className="relative text-center">
         <img
-          src="/logo-full.png"
+          src={asset("/logo-full.png")}
           alt="Ergenekon Logo"
-          className="w-48 sm:w-64 md:w-80 object-contain mx-auto mb-4 sm:mb-6 animate-pulse-slow hover:scale-110 hover:rotate-3 
+          loading="eager"
+          fetchPriority="high"
+          className="w-36 xs:w-44 sm:w-64 md:w-80 object-contain mx-auto mb-3 sm:mb-6 animate-pulse-slow hover:scale-110 hover:rotate-3
                              transition-all duration-700 ease-out cursor-pointer
                              drop-shadow-[0_0_30px_rgba(220,38,38,0.5)]
                              hover:drop-shadow-[0_0_50px_rgba(220,38,38,0.9)]"
@@ -42,7 +47,7 @@ const Hero = () => {
                     hover:drop-shadow-[0_0_20px_rgba(255,255,255,0.6)]
                     hover:tracking-[0.4em] transition-all duration-300 cursor-default"
         >
-          {heroContent.subtitle}
+          {t("hero.subtitle")}
         </p>
 
         <h1
@@ -52,7 +57,7 @@ const Hero = () => {
                              hover:tracking-widest cursor-default
                              group"
         >
-          {heroContent.title.split(" ").map((word, index, arr) => (
+          {t("hero.title").split(" ").map((word, index, arr) => (
             <span
               key={index}
               className={`inline-block transition-all duration-300 ${
@@ -70,25 +75,21 @@ const Hero = () => {
         </h1>
 
         <p
-          className="font-exo text-secondary text-base sm:text-lg md:text-xl max-w-2xl mx-auto 
-                    mb-8 sm:mb-3 leading-relaxed font-bold px-4
+          className="font-exo text-secondary text-sm xs:text-base sm:text-lg md:text-xl max-w-2xl mx-auto
+                    mb-6 sm:mb-8 leading-relaxed font-bold px-4
                     hover:text-white transition-colors duration-300"
         >
-          {heroContent.description}
+          {t("hero.description")}
         </p>
 
         <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center px-4">
-          <a href="#projects">
-            <Button variant="default" colorMode="primary" size="lg">
-              {heroContent.ctaPrimary}
-            </Button>
-          </a>
+          <Button asChild variant="default" colorMode="primary" size="lg">
+            <a href="#activities">{t("hero.ctaPrimary")}</a>
+          </Button>
 
-          <a href="#contact">
-            <Button variant="default" colorMode="primary" size="lg">
-              {heroContent.ctaSecondary}
-            </Button>
-          </a>
+          <Button asChild variant="outline" colorMode="primary" size="lg">
+            <a href="#contact">{t("hero.ctaSecondary")}</a>
+          </Button>
         </div>
 
       </div>
@@ -96,7 +97,7 @@ const Hero = () => {
           onClick={scrollToNext}
           variant="elevated"
           colorMode="primary"
-          className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce cursor-pointer z-50 "
+          className="absolute bottom-6 right-6 lg:bottom-8 lg:right-8 animate-bounce cursor-pointer z-50 max-lg:!hidden"
           aria-label="Scroll to next section"
         >
           <svg

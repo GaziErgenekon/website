@@ -1,0 +1,33 @@
+# Coolify — Docker Compose deployment
+#
+# Coolify ayarlari:
+#   Build Pack           : Docker Compose
+#   Branch               : test
+#   Base Directory       : /
+#   Docker Compose Location : /docker-compose.yml
+#   Domains              : https://<alan-adiniz>  ->  Service: website, Port: 80
+#
+# VITE_* degiskenleri build aninda gomulur. Coolify > Environment Variables
+# altinda tanimlayin ve "Build Variable" olarak isaretleyin.
+services:
+  website:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        VITE_REACT_SERVICE_ID: ${VITE_REACT_SERVICE_ID:-}
+        VITE_REACT_TEMPLATE_ID: ${VITE_REACT_TEMPLATE_ID:-}
+        VITE_REACT_PUBLIC_KEY: ${VITE_REACT_PUBLIC_KEY:-}
+        VITE_CF_BEACON_TOKEN: ${VITE_CF_BEACON_TOKEN:-}
+    restart: unless-stopped
+    expose:
+      - "80"
+    environment:
+      # Coolify bu ismi gorunce servis icin otomatik FQDN/domain uretir.
+      - SERVICE_FQDN_WEBSITE_80
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/healthz"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s

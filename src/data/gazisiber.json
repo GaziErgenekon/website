@@ -1,0 +1,6877 @@
+{
+  "generatedAt": "2026-12-14T23:12:06.613Z",
+  "source": "https://test.gazisiber.org",
+  "hash": "8404fa599771",
+  "count": 115,
+  "origins": {
+    "people": "remote",
+    "events": "remote"
+  },
+  "people": [
+    {
+      "id": "abdullah-zeynel",
+      "slug": "abdullah-zeynel",
+      "name": "Abdullah Zeynel",
+      "image": "https://test.gazisiber.org/assets/images/ekip/abdullah-zeynel.webp",
+      "linkedin": "https://www.linkedin.com/in/abdullah-zeynel/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "management",
+        "project",
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Başkanı",
+            "en": "Unit Head"
+          },
+          "period": "2025-2026",
+          "current": false
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Ergenekon R&D Team",
+            "en": "Ergenekon R&D Team"
+          },
+          "title": {
+            "tr": "Takım Kaptanı",
+            "en": "Team Captain"
+          },
+          "period": "2025-2026",
+          "current": false
+        },
+        {
+          "orgType": "project",
+          "org": {
+            "tr": "TÜBİTAK 2209",
+            "en": "TÜBİTAK 2209"
+          },
+          "title": {
+            "tr": "Proje Yürütücüsü",
+            "en": "Project Lead"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [
+        "udham-mansiyon-odulu",
+        "5g-konumlandirma-ozgun-yazilim-odulu",
+        "e-safe-11-ikincilik"
+      ],
+      "activityDetails": [
+        {
+          "id": "udham-mansiyon-odulu",
+          "slug": "udham-mansiyon-odulu",
+          "title": {
+            "tr": "UDHAM Haberleşme Mansiyon Ödülü",
+            "en": "UDHAM Haberleşme Mansiyon Ödülü"
+          },
+          "dateLabel": {
+            "tr": "UDHAM 2053",
+            "en": "UDHAM 2053"
+          },
+          "year": "2053",
+          "category": "odul",
+          "categoryLabel": {
+            "tr": "MANSİYON",
+            "en": "MANSİYON"
+          },
+          "cover": "https://test.gazisiber.org/data/trophies/UDHAM/UDHAM_odul.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=udham-mansiyon-odulu"
+        },
+        {
+          "id": "5g-konumlandirma-ozgun-yazilim-odulu",
+          "slug": "5g-konumlandirma-ozgun-yazilim-odulu",
+          "title": {
+            "tr": "5G Konumlandırma Yarışması",
+            "en": "5G Konumlandırma Yarışması"
+          },
+          "dateLabel": {
+            "tr": "9-10 AĞUSTOS 2025",
+            "en": "9-10 AĞUSTOS 2025"
+          },
+          "year": "2025",
+          "category": "odul",
+          "categoryLabel": {
+            "tr": "ÖDÜL",
+            "en": "ÖDÜL"
+          },
+          "cover": "https://test.gazisiber.org/data/trophies/5g-konumlandirma-yarismasi/5g_odul.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=5g-konumlandirma-ozgun-yazilim-odulu"
+        },
+        {
+          "id": "e-safe-11-ikincilik",
+          "slug": "e-safe-11-ikincilik",
+          "title": {
+            "tr": "E-Safe 11. Siber Güvenlik Zirvesi'nde İkincilik",
+            "en": "2nd Place at E-Safe 11th Cybersecurity Summit"
+          },
+          "dateLabel": {
+            "tr": "4 KASIM 2026",
+            "en": "NOVEMBER 4, 2026"
+          },
+          "year": "2026",
+          "category": "odul",
+          "categoryLabel": {
+            "tr": "İKİNCİLİK",
+            "en": "2ND PLACE"
+          },
+          "cover": "https://test.gazisiber.org/assets/images/events/e-safe-11-4.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=e-safe-11-ikincilik"
+        }
+      ]
+    },
+    {
+      "id": "ahmet-eren-kaplan",
+      "slug": "ahmet-eren-kaplan",
+      "name": "Ahmet Eren Kaplan",
+      "image": "https://test.gazisiber.org/assets/images/ekip/ahmet-eren-kaplan.webp",
+      "linkedin": "https://www.linkedin.com/in/eren-kaplan-978510372",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "ahmet-turan-tasdelen",
+      "slug": "ahmet-turan-tasdelen",
+      "name": "Ahmet Turan Taşdelen",
+      "image": "https://test.gazisiber.org/assets/images/ekip/ahmet-turan-tasdelen.webp",
+      "linkedin": "https://www.linkedin.com/in/ahmet-turan-ta%C5%9Fdelen-a6b96a383?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "ahmet-yasin-aktas",
+      "slug": "ahmet-yasin-aktas",
+      "name": "Ahmet Yasin Aktaş",
+      "image": "https://test.gazisiber.org/assets/images/ekip/ahmet-yasin-aktas.webp",
+      "linkedin": "https://www.linkedin.com/in/ahmet-yasin-akta%C5%9F-696a953b5/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "akin-arda-ozdas",
+      "slug": "akin-arda-ozdas",
+      "name": "Akın Arda Özdaş",
+      "image": "https://test.gazisiber.org/assets/images/ekip/akin-arda-ozdas.webp",
+      "linkedin": "https://www.linkedin.com/in/akinardaozdas",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Sponsorluk ve Finans",
+            "en": "Sponsorship & Finance"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "aliberk-sandikci",
+      "slug": "aliberk-sandikci",
+      "name": "Aliberk Sandıkçı",
+      "image": "https://test.gazisiber.org/assets/images/ekip/aliberk-sandikci.webp",
+      "linkedin": "https://www.linkedin.com/in/asandikci/",
+      "status": "active",
+      "modalRole": {
+        "tr": "Eğitim ve AR-GE Birim Başkanı",
+        "en": "Head of Education & R&D"
+      },
+      "visible": true,
+      "groups": [
+        "leadership",
+        "management",
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Başkanı",
+            "en": "Unit Head"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Özgür Yazılım ve Linux",
+            "en": "Libre Software & Linux"
+          },
+          "title": {
+            "tr": "Ekip Yönetimi",
+            "en": "Crew Management"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [
+        "teknofest-26-pardus-birincilik",
+        "e-safe-11-ikincilik",
+        "hackmetu-26-ikincilik"
+      ],
+      "activityDetails": [
+        {
+          "id": "teknofest-26-pardus-birincilik",
+          "slug": "teknofest-26-pardus-birincilik",
+          "title": {
+            "tr": "TEKNOFEST 2026 Pardus Hata Yakalama ve Öneri Yarışması'nda Birincilik",
+            "en": "1st Place at TEKNOFEST 2026 Pardus Bug Hunting and Suggestion Competition"
+          },
+          "dateLabel": {
+            "tr": "TEKNOFEST 2026",
+            "en": "TEKNOFEST 2026"
+          },
+          "year": "2026",
+          "category": "odul",
+          "categoryLabel": {
+            "tr": "BİRİNCİLİK",
+            "en": "1ST PLACE"
+          },
+          "cover": "https://test.gazisiber.org/assets/images/events/anadolu-penguenleri-2.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=teknofest-26-pardus-birincilik"
+        },
+        {
+          "id": "e-safe-11-ikincilik",
+          "slug": "e-safe-11-ikincilik",
+          "title": {
+            "tr": "E-Safe 11. Siber Güvenlik Zirvesi'nde İkincilik",
+            "en": "2nd Place at E-Safe 11th Cybersecurity Summit"
+          },
+          "dateLabel": {
+            "tr": "4 KASIM 2026",
+            "en": "NOVEMBER 4, 2026"
+          },
+          "year": "2026",
+          "category": "odul",
+          "categoryLabel": {
+            "tr": "İKİNCİLİK",
+            "en": "2ND PLACE"
+          },
+          "cover": "https://test.gazisiber.org/assets/images/events/e-safe-11-4.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=e-safe-11-ikincilik"
+        },
+        {
+          "id": "hackmetu-26-ikincilik",
+          "slug": "hackmetu-26-ikincilik",
+          "title": {
+            "tr": "HACKMETU'26'da İkincilik",
+            "en": "HACKMETU'26'da İkincilik"
+          },
+          "dateLabel": {
+            "tr": "HACKMETU'26",
+            "en": "HACKMETU'26"
+          },
+          "year": "",
+          "category": "odul",
+          "categoryLabel": {
+            "tr": "DERECE",
+            "en": "DERECE"
+          },
+          "cover": "https://test.gazisiber.org/data/trophies/hackmetu26/1772207544306.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=hackmetu-26-ikincilik"
+        }
+      ]
+    },
+    {
+      "id": "alperen-mert-can",
+      "slug": "alperen-mert-can",
+      "name": "Alperen Mert Can",
+      "image": "https://test.gazisiber.org/assets/images/ekip/alperen-mert-can.webp",
+      "linkedin": "https://www.linkedin.com/in/alperenmertcan?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Evrak ve Raporlama",
+            "en": "Documentation & Reporting"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "arda-tonka",
+      "slug": "arda-tonka",
+      "name": "Arda Tonka",
+      "image": "https://test.gazisiber.org/assets/images/ekip/arda-tonka.webp",
+      "linkedin": "https://www.linkedin.com/in/arda-yiğit-tonka-38aba2395?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "aslihan-elif-akturan",
+      "slug": "aslihan-elif-akturan",
+      "name": "Aslıhan Elif Akturan",
+      "image": "https://test.gazisiber.org/assets/images/ekip/aslihan-elif-akturan.webp",
+      "linkedin": "https://www.linkedin.com/in/aslıhan-elif-akturan-0b19a6389?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "ayse-unver",
+      "slug": "ayse-unver",
+      "name": "Ayşe Naz Ünver",
+      "image": "https://test.gazisiber.org/assets/images/ekip/ayse-unver.webp",
+      "linkedin": "https://www.linkedin.com/in/ay%C5%9Fe-%C3%BCnver-530596378?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": {
+        "tr": "Tasarım ve Sosyal Medya Birim Başkanı",
+        "en": "Head of Design & Social Media"
+      },
+      "visible": true,
+      "groups": [
+        "leadership",
+        "management",
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Tasarım ve Sosyal Medya",
+            "en": "Design & Social Media"
+          },
+          "title": {
+            "tr": "Birim Başkanı",
+            "en": "Unit Head"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "azra-kurtoglu",
+      "slug": "azra-kurtoglu",
+      "name": "Azra Kurtoğlu",
+      "image": "https://test.gazisiber.org/assets/images/ekip/azra-kurtoglu.webp",
+      "linkedin": "https://www.linkedin.com/in/azra-kurto%C4%9Flu-53372b376/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "azra-on",
+      "slug": "azra-on",
+      "name": "Azra Ön",
+      "image": "https://test.gazisiber.org/assets/images/ekip/azra-on.webp",
+      "linkedin": "https://www.linkedin.com/in/azra-%C3%B6n-4571b9376",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Evrak ve Raporlama",
+            "en": "Documentation & Reporting"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "baris-donmez",
+      "slug": "baris-donmez",
+      "name": "Barış Dönmez",
+      "image": "https://test.gazisiber.org/assets/images/ekip/baris-donmez.webp",
+      "linkedin": "https://www.linkedin.com/in/bar%C4%B1%C5%9F-d%C3%B6nmez-21a5b72b2",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Tanıtım ve Etkinlik",
+            "en": "Promotion & Events"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "batincan-yurtoglu",
+      "slug": "batincan-yurtoglu",
+      "name": "Batıncan Yurtoğlu",
+      "image": "https://test.gazisiber.org/assets/images/ekip/batincan-yurtoglu.webp",
+      "linkedin": "https://www.linkedin.com/in/batincanyurtoglu",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Tasarım ve Sosyal Medya",
+            "en": "Design & Social Media"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "batuhan-canal",
+      "slug": "batuhan-canal",
+      "name": "Batuhan Canal",
+      "image": "https://test.gazisiber.org/assets/images/ekip/batuhan-canal.webp",
+      "linkedin": "https://www.linkedin.com/in/batuhancanal",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "management",
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Kaptanı",
+            "en": "Crew Captain"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [
+        "siber-egitimleri-2026",
+        "ctf-aksami-2026",
+        "e-safe-11-ikincilik"
+      ],
+      "activityDetails": [
+        {
+          "id": "siber-egitimleri-2026",
+          "slug": "siber-egitimleri-2026",
+          "title": {
+            "tr": "Siber 101 Eğitimi",
+            "en": "Cybersecurity 101 Training"
+          },
+          "dateLabel": {
+            "tr": "16 EKİM 2026",
+            "en": "OCTOBER 16, 2026"
+          },
+          "year": "2026",
+          "category": "egitim",
+          "categoryLabel": {
+            "tr": "EĞİTİM",
+            "en": "TRAINING"
+          },
+          "cover": "https://test.gazisiber.org/assets/images/events/siber-egitimleri-2026.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=siber-egitimleri-2026"
+        },
+        {
+          "id": "ctf-aksami-2026",
+          "slug": "ctf-aksami-2026",
+          "title": {
+            "tr": "CTF Akşamı",
+            "en": "CTF Night"
+          },
+          "dateLabel": {
+            "tr": "YAKINDA",
+            "en": "COMING SOON"
+          },
+          "year": "",
+          "category": "duyuru",
+          "categoryLabel": {
+            "tr": "DUYURU",
+            "en": "ANNOUNCEMENT"
+          },
+          "cover": "https://test.gazisiber.org/assets/images/events/ctf-aksami-2026.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=ctf-aksami-2026"
+        },
+        {
+          "id": "e-safe-11-ikincilik",
+          "slug": "e-safe-11-ikincilik",
+          "title": {
+            "tr": "E-Safe 11. Siber Güvenlik Zirvesi'nde İkincilik",
+            "en": "2nd Place at E-Safe 11th Cybersecurity Summit"
+          },
+          "dateLabel": {
+            "tr": "4 KASIM 2026",
+            "en": "NOVEMBER 4, 2026"
+          },
+          "year": "2026",
+          "category": "odul",
+          "categoryLabel": {
+            "tr": "İKİNCİLİK",
+            "en": "2ND PLACE"
+          },
+          "cover": "https://test.gazisiber.org/assets/images/events/e-safe-11-4.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=e-safe-11-ikincilik"
+        }
+      ]
+    },
+    {
+      "id": "batuhan-turkyilmaz",
+      "slug": "batuhan-turkyilmaz",
+      "name": "Batuhan Türkyılmaz",
+      "image": "https://test.gazisiber.org/assets/images/ekip/batuhan-turkyilmaz.webp",
+      "linkedin": "https://www.linkedin.com/in/batuhant%C3%BCrky%C4%B1lmaz/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "management",
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Kaptanı",
+            "en": "Crew Captain"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [
+        "yz-sohbetleri-1"
+      ],
+      "activityDetails": [
+        {
+          "id": "yz-sohbetleri-1",
+          "slug": "yz-sohbetleri-1",
+          "title": {
+            "tr": "Yapay Zeka Sohbetleri – 1",
+            "en": "AI Talks – 1"
+          },
+          "dateLabel": {
+            "tr": "YAKINDA",
+            "en": "COMING SOON"
+          },
+          "year": "",
+          "category": "duyuru",
+          "categoryLabel": {
+            "tr": "SÖYLEŞİ",
+            "en": "TALK"
+          },
+          "cover": "",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=yz-sohbetleri-1"
+        }
+      ]
+    },
+    {
+      "id": "begum-sezgin",
+      "slug": "begum-sezgin",
+      "name": "Begüm Sezgin",
+      "image": "https://test.gazisiber.org/assets/images/ekip/begum-sezgin.webp",
+      "linkedin": "https://www.linkedin.com/in/beg%C3%BCm-sezgin-000ba5439?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Özgür Yazılım ve Linux",
+            "en": "Libre Software & Linux"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "bensu-ogut",
+      "slug": "bensu-ogut",
+      "name": "Bensu Öğüt",
+      "image": "https://test.gazisiber.org/assets/images/ekip/bensu-ogut.webp",
+      "linkedin": "https://www.linkedin.com/in/bensu-öğüt-177424369",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Sponsorluk ve Finans",
+            "en": "Sponsorship & Finance"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "berat-kartal",
+      "slug": "berat-kartal",
+      "name": "Berat Kartal",
+      "image": "https://test.gazisiber.org/assets/images/ekip/berat-kartal.webp",
+      "linkedin": "https://www.linkedin.com/in/berat-kartal-809231389?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "bilal-ayas",
+      "slug": "bilal-ayas",
+      "name": "Bilal Ayaş",
+      "image": "https://test.gazisiber.org/assets/images/ekip/bilal-ayas.webp",
+      "linkedin": "https://www.linkedin.com/in/bilal-ayas/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "bilge-kagan-arifogullari",
+      "slug": "bilge-kagan-arifogullari",
+      "name": "Bilge Kağan Arifoğulları",
+      "image": "https://test.gazisiber.org/assets/images/ekip/bilge-kagan-arifogullari.webp",
+      "linkedin": "https://www.linkedin.com/in/bilge-kagan-arifogullari/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "cemal-tarik-tekin",
+      "slug": "cemal-tarik-tekin",
+      "name": "Cemal Tarık Tekin",
+      "image": "https://test.gazisiber.org/assets/images/ekip/cemal-tarik-tekin.webp",
+      "linkedin": "https://www.linkedin.com/in/cemal-tarık-tekin-53543b398",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Özgür Yazılım ve Linux",
+            "en": "Libre Software & Linux"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "cemil-karaca",
+      "slug": "cemil-karaca",
+      "name": "Cemil Karaca",
+      "image": "https://test.gazisiber.org/assets/images/ekip/cemil-karaca.webp",
+      "linkedin": "https://www.linkedin.com/in/cemil-karaca-b83215324",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "davut-sipahi",
+      "slug": "davut-sipahi",
+      "name": "Davut Sipahi",
+      "image": "https://test.gazisiber.org/assets/images/ekip/davut-sipahi.webp",
+      "linkedin": "https://www.linkedin.com/in/davut-sipahi-3b4711419?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "defne-denizoglu",
+      "slug": "defne-denizoglu",
+      "name": "Defne Denizoğlu",
+      "image": "https://test.gazisiber.org/assets/images/ekip/defne-denizoglu.webp",
+      "linkedin": "https://www.linkedin.com/in/defne-denizo%C4%9Flu-196ba0378?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "deniz-topcuoglu",
+      "slug": "deniz-topcuoglu",
+      "name": "Deniz Topçuoğlu",
+      "image": "https://test.gazisiber.org/assets/images/ekip/deniz-topcuoglu.webp",
+      "linkedin": "https://www.linkedin.com/in/topcuogly",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "management",
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Özgür Yazılım ve Linux",
+            "en": "Libre Software & Linux"
+          },
+          "title": {
+            "tr": "Ekip Yönetimi",
+            "en": "Crew Management"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [
+        "linux-egitimleri-2026"
+      ],
+      "activityDetails": [
+        {
+          "id": "linux-egitimleri-2026",
+          "slug": "linux-egitimleri-2026",
+          "title": {
+            "tr": "GNU/Linux Eğitimi",
+            "en": "GNU/Linux Training"
+          },
+          "dateLabel": {
+            "tr": "12 EKİM 2026",
+            "en": "OCTOBER 12, 2026"
+          },
+          "year": "2026",
+          "category": "egitim",
+          "categoryLabel": {
+            "tr": "EĞİTİM",
+            "en": "TRAINING"
+          },
+          "cover": "https://test.gazisiber.org/assets/images/events/linux-egitimleri-2026.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=linux-egitimleri-2026"
+        }
+      ]
+    },
+    {
+      "id": "dilanur-sinem-karagoz",
+      "slug": "dilanur-sinem-karagoz",
+      "name": "Dilanur Sinem Karagöz",
+      "image": "https://test.gazisiber.org/assets/images/ekip/dilanur-sinem-karagoz.webp",
+      "linkedin": "https://www.linkedin.com/in/dilanur-sinem-karagöz-98b951388?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "dorukhan-cirakman",
+      "slug": "dorukhan-cirakman",
+      "name": "Dorukhan Çırakman",
+      "image": "https://test.gazisiber.org/assets/images/ekip/dorukhan-cirakman.webp",
+      "linkedin": "https://www.linkedin.com/in/dorukhan-%C3%A7%C4%B1rakman-07b602301?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "duriye-ikbal-yasar",
+      "slug": "duriye-ikbal-yasar",
+      "name": "Düriye İkbal Yaşar",
+      "image": "https://test.gazisiber.org/assets/images/ekip/duriye-ikbal-yasar.webp",
+      "linkedin": "https://www.linkedin.com/in/düriye-ikbal-yaşar-7bb150416?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "ebrar-bozkurt",
+      "slug": "ebrar-bozkurt",
+      "name": "Ebrar Bozkurt",
+      "image": "https://test.gazisiber.org/assets/images/ekip/ebrar-bozkurt.webp",
+      "linkedin": "https://www.linkedin.com/in/ebrar-bozkurt-15974843b",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Özgür Yazılım ve Linux",
+            "en": "Libre Software & Linux"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "edip-hazuri",
+      "slug": "edip-hazuri",
+      "name": "Edip Hazuri",
+      "image": "https://test.gazisiber.org/assets/images/ekip/edip-hazuri.webp",
+      "linkedin": "https://www.linkedin.com/in/edip-hazuri/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "management",
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Özgür Yazılım ve Linux",
+            "en": "Libre Software & Linux"
+          },
+          "title": {
+            "tr": "Ekip Kaptanı",
+            "en": "Crew Captain"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [
+        "teknofest-26-pardus-birincilik",
+        "hackmetu-26-ikincilik"
+      ],
+      "activityDetails": [
+        {
+          "id": "teknofest-26-pardus-birincilik",
+          "slug": "teknofest-26-pardus-birincilik",
+          "title": {
+            "tr": "TEKNOFEST 2026 Pardus Hata Yakalama ve Öneri Yarışması'nda Birincilik",
+            "en": "1st Place at TEKNOFEST 2026 Pardus Bug Hunting and Suggestion Competition"
+          },
+          "dateLabel": {
+            "tr": "TEKNOFEST 2026",
+            "en": "TEKNOFEST 2026"
+          },
+          "year": "2026",
+          "category": "odul",
+          "categoryLabel": {
+            "tr": "BİRİNCİLİK",
+            "en": "1ST PLACE"
+          },
+          "cover": "https://test.gazisiber.org/assets/images/events/anadolu-penguenleri-2.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=teknofest-26-pardus-birincilik"
+        },
+        {
+          "id": "hackmetu-26-ikincilik",
+          "slug": "hackmetu-26-ikincilik",
+          "title": {
+            "tr": "HACKMETU'26'da İkincilik",
+            "en": "HACKMETU'26'da İkincilik"
+          },
+          "dateLabel": {
+            "tr": "HACKMETU'26",
+            "en": "HACKMETU'26"
+          },
+          "year": "",
+          "category": "odul",
+          "categoryLabel": {
+            "tr": "DERECE",
+            "en": "DERECE"
+          },
+          "cover": "https://test.gazisiber.org/data/trophies/hackmetu26/1772207544306.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=hackmetu-26-ikincilik"
+        }
+      ]
+    },
+    {
+      "id": "efe-turkut",
+      "slug": "efe-turkut",
+      "name": "Efe Turkut",
+      "image": "https://test.gazisiber.org/assets/images/ekip/efe-turkut.webp",
+      "linkedin": "https://www.linkedin.com/in/efe-turkut-927233366?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "elif-berra-baylar",
+      "slug": "elif-berra-baylar",
+      "name": "Elif Berra Baylar",
+      "image": "https://test.gazisiber.org/assets/images/ekip/elif-berra-baylar.webp",
+      "linkedin": "",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Tanıtım ve Etkinlik",
+            "en": "Promotion & Events"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "elif-nisa-yagmur",
+      "slug": "elif-nisa-yagmur",
+      "name": "Elif Nisa Yağmur",
+      "image": "https://test.gazisiber.org/assets/images/ekip/elif-nisa-yagmur.webp",
+      "linkedin": "",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "emir-duman",
+      "slug": "emir-duman",
+      "name": "Emir Duman",
+      "image": "https://test.gazisiber.org/assets/images/ekip/emir-duman.webp",
+      "linkedin": "https://www.linkedin.com/in/emir-duman-b36532456",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "emirhan-senturk",
+      "slug": "emirhan-senturk",
+      "name": "Emirhan Şentürk",
+      "image": "https://test.gazisiber.org/assets/images/ekip/emirhan-senturk.webp",
+      "linkedin": "https://www.linkedin.com/in/emirhan-şentürk-0246133b4?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "enes-bunsuz",
+      "slug": "enes-bunsuz",
+      "name": "Enes Bunsuz",
+      "image": "https://test.gazisiber.org/assets/images/ekip/enes-bunsuz.webp",
+      "linkedin": "https://www.linkedin.com/in/enes-bunsuz-37aabb2a4?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "eren-zeyrek",
+      "slug": "eren-zeyrek",
+      "name": "Eren Zeyrek",
+      "image": "https://test.gazisiber.org/assets/images/ekip/eren-zeyrek.webp",
+      "linkedin": "https://www.linkedin.com/in/eren-zeyrek-b5ab76386",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Tanıtım ve Etkinlik",
+            "en": "Promotion & Events"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "esra-erkan",
+      "slug": "esra-erkan",
+      "name": "Esra Erkan",
+      "image": "https://test.gazisiber.org/assets/images/ekip/esra-erkan.webp",
+      "linkedin": "https://www.linkedin.com/in/esra-erkan-288345399?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "eyyub-guler",
+      "slug": "eyyub-guler",
+      "name": "Eyyub Güler",
+      "image": "https://test.gazisiber.org/assets/images/ekip/eyyub-guler.webp",
+      "linkedin": "",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "competition",
+        "management",
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Özgür Yazılım ve Linux",
+            "en": "Libre Software & Linux"
+          },
+          "title": {
+            "tr": "Ekip Yönetimi",
+            "en": "Crew Management"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "competition",
+          "org": {
+            "tr": "Anadolu Penguenleri",
+            "en": "Anadolu Penguenleri"
+          },
+          "title": {
+            "tr": "Takım Üyesi",
+            "en": "Team Member"
+          },
+          "period": "2025-2026",
+          "current": false
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [
+        "teknofest-26-pardus-birincilik"
+      ],
+      "activityDetails": [
+        {
+          "id": "teknofest-26-pardus-birincilik",
+          "slug": "teknofest-26-pardus-birincilik",
+          "title": {
+            "tr": "TEKNOFEST 2026 Pardus Hata Yakalama ve Öneri Yarışması'nda Birincilik",
+            "en": "1st Place at TEKNOFEST 2026 Pardus Bug Hunting and Suggestion Competition"
+          },
+          "dateLabel": {
+            "tr": "TEKNOFEST 2026",
+            "en": "TEKNOFEST 2026"
+          },
+          "year": "2026",
+          "category": "odul",
+          "categoryLabel": {
+            "tr": "BİRİNCİLİK",
+            "en": "1ST PLACE"
+          },
+          "cover": "https://test.gazisiber.org/assets/images/events/anadolu-penguenleri-2.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=teknofest-26-pardus-birincilik"
+        }
+      ]
+    },
+    {
+      "id": "fatma-safak",
+      "slug": "fatma-safak",
+      "name": "Fatma Şafak",
+      "image": "https://test.gazisiber.org/assets/images/ekip/fatma-safak.webp",
+      "linkedin": "https://www.linkedin.com/in/fatma-şafak-45948b386?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "furkan-camcioglu",
+      "slug": "furkan-camcioglu",
+      "name": "Furkan Camcıoğlu",
+      "image": "https://test.gazisiber.org/assets/images/ekip/furkan-camcioglu.webp",
+      "linkedin": "https://www.linkedin.com/in/furkan-camcioglu/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "furkan-ferdi-isman",
+      "slug": "furkan-ferdi-isman",
+      "name": "Furkan Ferdi İşman",
+      "image": "https://test.gazisiber.org/assets/images/ekip/furkan-ferdi-isman.webp",
+      "linkedin": "https://www.linkedin.com/in/furkan-ferdi-işman-b45878428?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "gokhan-tonkal",
+      "slug": "gokhan-tonkal",
+      "name": "Gökhan Tonkal",
+      "image": "https://test.gazisiber.org/assets/images/ekip/gokhan-tonkal.webp",
+      "linkedin": "https://www.linkedin.com/in/g%C3%B6khan-tonkal0",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "community",
+        "leadership",
+        "management"
+      ],
+      "positions": [
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "Topluluk Başkanı",
+            "en": "Community President"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [
+        "seconf-26",
+        "e-safe-11-ikincilik"
+      ],
+      "activityDetails": [
+        {
+          "id": "seconf-26",
+          "slug": "seconf-26",
+          "title": {
+            "tr": "SECONF'26",
+            "en": "SECONF'26"
+          },
+          "dateLabel": {
+            "tr": "2-4 MAYIS 2026",
+            "en": "2-4 MAYIS 2026"
+          },
+          "year": "2026",
+          "category": "konferans",
+          "categoryLabel": {
+            "tr": "ZİRVE",
+            "en": "ZİRVE"
+          },
+          "cover": "https://test.gazisiber.org/assets/images/seconf26/seconf7.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=seconf-26"
+        },
+        {
+          "id": "e-safe-11-ikincilik",
+          "slug": "e-safe-11-ikincilik",
+          "title": {
+            "tr": "E-Safe 11. Siber Güvenlik Zirvesi'nde İkincilik",
+            "en": "2nd Place at E-Safe 11th Cybersecurity Summit"
+          },
+          "dateLabel": {
+            "tr": "4 KASIM 2026",
+            "en": "NOVEMBER 4, 2026"
+          },
+          "year": "2026",
+          "category": "odul",
+          "categoryLabel": {
+            "tr": "İKİNCİLİK",
+            "en": "2ND PLACE"
+          },
+          "cover": "https://test.gazisiber.org/assets/images/events/e-safe-11-4.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=e-safe-11-ikincilik"
+        }
+      ]
+    },
+    {
+      "id": "hamdi-kucuk",
+      "slug": "hamdi-kucuk",
+      "name": "Hamdi Küçük",
+      "image": "https://test.gazisiber.org/assets/images/ekip/hamdi-kucuk.webp",
+      "linkedin": "https://www.linkedin.com/in/hamdi-küçük-01a988380?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "harun-rasit-mertoglu",
+      "slug": "harun-rasit-mertoglu",
+      "name": "Harun Raşit Mertoğlu",
+      "image": "https://test.gazisiber.org/assets/images/ekip/harun-rasit-mertoglu.webp",
+      "linkedin": "https://www.linkedin.com/in/harunrasitmertoglu/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "havva-betul-barut",
+      "slug": "havva-betul-barut",
+      "name": "Havva Betül Barut",
+      "image": "https://test.gazisiber.org/assets/images/ekip/havva-betul-barut.webp",
+      "linkedin": "https://www.linkedin.com/in/havva-betül-barut-11254a444?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Tasarım ve Sosyal Medya",
+            "en": "Design & Social Media"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "huseyin-sonmez",
+      "slug": "huseyin-sonmez",
+      "name": "Hüseyin Sönmez",
+      "image": "https://test.gazisiber.org/assets/images/ekip/huseyin-sonmez.webp",
+      "linkedin": "https://www.linkedin.com/in/h%C3%BCseyin-s%C3%B6nmez-139a61434?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "irem-onder",
+      "slug": "irem-onder",
+      "name": "İrem Önder",
+      "image": "https://test.gazisiber.org/assets/images/ekip/irem-onder.webp",
+      "linkedin": "https://www.linkedin.com/in/irem-%C3%B6nder-960a52293/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "ismail-ustunol",
+      "slug": "ismail-ustunol",
+      "name": "İsmail Üstünol",
+      "image": "https://test.gazisiber.org/assets/images/ekip/ismail-ustunol.webp",
+      "linkedin": "https://www.linkedin.com/in/ismail-%C3%BCst%C3%BCnol-17a630295?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "kerem-durgut",
+      "slug": "kerem-durgut",
+      "name": "Kerem Durgut",
+      "image": "https://test.gazisiber.org/assets/images/ekip/kerem-durgut.webp",
+      "linkedin": "https://www.linkedin.com/in/kerem-durgut-bb/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "management",
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Özgür Yazılım ve Linux",
+            "en": "Libre Software & Linux"
+          },
+          "title": {
+            "tr": "Ekip Yönetimi",
+            "en": "Crew Management"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [
+        "c-egitimleri-2026",
+        "linux-egitimleri-2026"
+      ],
+      "activityDetails": [
+        {
+          "id": "c-egitimleri-2026",
+          "slug": "c-egitimleri-2026",
+          "title": {
+            "tr": "C Eğitimleri",
+            "en": "C Trainings"
+          },
+          "dateLabel": {
+            "tr": "6, 13, 20, 27 EKİM 2026",
+            "en": "OCTOBER 6, 13, 20, 27, 2026"
+          },
+          "year": "2026",
+          "category": "egitim",
+          "categoryLabel": {
+            "tr": "EĞİTİM",
+            "en": "TRAINING"
+          },
+          "cover": "https://test.gazisiber.org/assets/images/events/c-egitimleri-2026.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=c-egitimleri-2026"
+        },
+        {
+          "id": "linux-egitimleri-2026",
+          "slug": "linux-egitimleri-2026",
+          "title": {
+            "tr": "GNU/Linux Eğitimi",
+            "en": "GNU/Linux Training"
+          },
+          "dateLabel": {
+            "tr": "12 EKİM 2026",
+            "en": "OCTOBER 12, 2026"
+          },
+          "year": "2026",
+          "category": "egitim",
+          "categoryLabel": {
+            "tr": "EĞİTİM",
+            "en": "TRAINING"
+          },
+          "cover": "https://test.gazisiber.org/assets/images/events/linux-egitimleri-2026.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=linux-egitimleri-2026"
+        }
+      ]
+    },
+    {
+      "id": "mehmet-asaf-akdogan",
+      "slug": "mehmet-asaf-akdogan",
+      "name": "Mehmet Asaf Akdoğan",
+      "image": "https://test.gazisiber.org/assets/images/ekip/mehmet-asaf-akdogan.webp",
+      "linkedin": "",
+      "status": "active",
+      "modalRole": {
+        "tr": "Ergenekon işlerinden sorumlu Birim Başkan Yardımcısı",
+        "en": "Deputy Unit Head for Ergenekon Affairs"
+      },
+      "visible": true,
+      "groups": [
+        "management",
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Ergenekon İşlerinden Sorumlu Birim Başkan Yardımcısı",
+            "en": "Deputy Unit Head for Ergenekon Affairs"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Kaptanı",
+            "en": "Crew Captain"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [
+        "kicad-egitimi"
+      ],
+      "activityDetails": [
+        {
+          "id": "kicad-egitimi",
+          "slug": "kicad-egitimi",
+          "title": {
+            "tr": "KiCAD Eğitimi",
+            "en": "KiCAD Training"
+          },
+          "dateLabel": {
+            "tr": "YAKINDA",
+            "en": "COMING SOON"
+          },
+          "year": "",
+          "category": "egitim",
+          "categoryLabel": {
+            "tr": "EĞİTİM",
+            "en": "TRAINING"
+          },
+          "cover": "",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=kicad-egitimi"
+        }
+      ]
+    },
+    {
+      "id": "mehmet-emir-yilmaz",
+      "slug": "mehmet-emir-yilmaz",
+      "name": "Mehmet Emir Yılmaz",
+      "image": "https://test.gazisiber.org/assets/images/ekip/mehmet-emir-yilmaz.webp",
+      "linkedin": "https://www.linkedin.com/in/mehmet-emir-yılmaz-609bba373",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "mehmet-eren-iskender",
+      "slug": "mehmet-eren-iskender",
+      "name": "Mehmet Eren İskender",
+      "image": "https://test.gazisiber.org/assets/images/ekip/mehmet-eren-iskender.webp",
+      "linkedin": "",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "mehmet-hirali",
+      "slug": "mehmet-hirali",
+      "name": "Mehmet Hıralı",
+      "image": "https://test.gazisiber.org/assets/images/ekip/mehmet-hirali.webp",
+      "linkedin": "",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Sponsorluk ve Finans",
+            "en": "Sponsorship & Finance"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "melike-erkocoglu",
+      "slug": "melike-erkocoglu",
+      "name": "Melike Erkoçoğlu",
+      "image": "https://test.gazisiber.org/assets/images/ekip/melike-erkocoglu.webp",
+      "linkedin": "https://www.linkedin.com/in/melike-erko%C3%A7o%C4%9Flu-8609643a6?trk=contact-info",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "mert-yigit",
+      "slug": "mert-yigit",
+      "name": "Mert Yiğit",
+      "image": "https://test.gazisiber.org/assets/images/ekip/mert-yigit.webp",
+      "linkedin": "https://www.linkedin.com/in/mert-yigit1",
+      "status": "active",
+      "modalRole": {
+        "tr": "Sponsorluk ve Finans Birim Başkanı",
+        "en": "Head of Sponsorship & Finance"
+      },
+      "visible": true,
+      "groups": [
+        "leadership",
+        "management",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Sponsorluk ve Finans",
+            "en": "Sponsorship & Finance"
+          },
+          "title": {
+            "tr": "Birim Başkanı",
+            "en": "Unit Head"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "merve-han",
+      "slug": "merve-han",
+      "name": "Merve Han",
+      "image": "https://test.gazisiber.org/assets/images/ekip/merve-han.webp",
+      "linkedin": "https://www.linkedin.com/in/merve-han-a99258304/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "muhammed-berat-yuzer",
+      "slug": "muhammed-berat-yuzer",
+      "name": "Muhammed Berat Yüzer",
+      "image": "https://test.gazisiber.org/assets/images/ekip/muhammed-berat-yuzer.webp",
+      "linkedin": "https://www.linkedin.com/in/muhammed-berat-y%C3%BCzer-039113388/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Tasarım ve Sosyal Medya",
+            "en": "Design & Social Media"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "muhammed-emin-korkut",
+      "slug": "muhammed-emin-korkut",
+      "name": "Muhammed Emin Korkut",
+      "image": "https://test.gazisiber.org/assets/images/ekip/emin-korkut.webp",
+      "linkedin": "https://www.linkedin.com/in/muhammedeminkorkut",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "management",
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Yönetimi",
+            "en": "Crew Management"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [
+        "yz-101-egitimi",
+        "dataforge-26-birincilik",
+        "yz-sohbetleri-1"
+      ],
+      "activityDetails": [
+        {
+          "id": "yz-101-egitimi",
+          "slug": "yz-101-egitimi",
+          "title": {
+            "tr": "Yapay Zeka 101 Eğitimi",
+            "en": "AI 101 Training"
+          },
+          "dateLabel": {
+            "tr": "15 EKİM 2026",
+            "en": "OCTOBER 15, 2026"
+          },
+          "year": "2026",
+          "category": "egitim",
+          "categoryLabel": {
+            "tr": "EĞİTİM",
+            "en": "TRAINING"
+          },
+          "cover": "",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=yz-101-egitimi"
+        },
+        {
+          "id": "dataforge-26-birincilik",
+          "slug": "dataforge-26-birincilik",
+          "title": {
+            "tr": "DataForge'26'da Birincilik",
+            "en": "DataForge'26'da Birincilik"
+          },
+          "dateLabel": {
+            "tr": "DATAFORGE'26",
+            "en": "DATAFORGE'26"
+          },
+          "year": "",
+          "category": "odul",
+          "categoryLabel": {
+            "tr": "DERECE",
+            "en": "DERECE"
+          },
+          "cover": "https://test.gazisiber.org/assets/images/events/dataforce1.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=dataforge-26-birincilik"
+        },
+        {
+          "id": "yz-sohbetleri-1",
+          "slug": "yz-sohbetleri-1",
+          "title": {
+            "tr": "Yapay Zeka Sohbetleri – 1",
+            "en": "AI Talks – 1"
+          },
+          "dateLabel": {
+            "tr": "YAKINDA",
+            "en": "COMING SOON"
+          },
+          "year": "",
+          "category": "duyuru",
+          "categoryLabel": {
+            "tr": "SÖYLEŞİ",
+            "en": "TALK"
+          },
+          "cover": "",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=yz-sohbetleri-1"
+        }
+      ]
+    },
+    {
+      "id": "muhammed-kurhan",
+      "slug": "muhammed-kurhan",
+      "name": "Muhammed Kurhan",
+      "image": "https://test.gazisiber.org/assets/images/ekip/muhammed-kurhan.webp",
+      "linkedin": "https://www.linkedin.com/in/muhammed-kurhan-b55927350?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Özgür Yazılım ve Linux",
+            "en": "Libre Software & Linux"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "murat-yalcin",
+      "slug": "murat-yalcin",
+      "name": "Murat Yalçın",
+      "image": "https://test.gazisiber.org/assets/images/ekip/murat-yalcin.webp",
+      "linkedin": "https://www.linkedin.com/in/murat-yalçın-a294ba32b",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "competition",
+        "management",
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Özgür Yazılım ve Linux",
+            "en": "Libre Software & Linux"
+          },
+          "title": {
+            "tr": "Ekip Yönetimi",
+            "en": "Crew Management"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "competition",
+          "org": {
+            "tr": "Anadolu Penguenleri",
+            "en": "Anadolu Penguenleri"
+          },
+          "title": {
+            "tr": "Takım Üyesi",
+            "en": "Team Member"
+          },
+          "period": "2025-2026",
+          "current": false
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [
+        "teknofest-26-pardus-birincilik"
+      ],
+      "activityDetails": [
+        {
+          "id": "teknofest-26-pardus-birincilik",
+          "slug": "teknofest-26-pardus-birincilik",
+          "title": {
+            "tr": "TEKNOFEST 2026 Pardus Hata Yakalama ve Öneri Yarışması'nda Birincilik",
+            "en": "1st Place at TEKNOFEST 2026 Pardus Bug Hunting and Suggestion Competition"
+          },
+          "dateLabel": {
+            "tr": "TEKNOFEST 2026",
+            "en": "TEKNOFEST 2026"
+          },
+          "year": "2026",
+          "category": "odul",
+          "categoryLabel": {
+            "tr": "BİRİNCİLİK",
+            "en": "1ST PLACE"
+          },
+          "cover": "https://test.gazisiber.org/assets/images/events/anadolu-penguenleri-2.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=teknofest-26-pardus-birincilik"
+        }
+      ]
+    },
+    {
+      "id": "mustafa-cevik",
+      "slug": "mustafa-cevik",
+      "name": "Mustafa Çevik",
+      "image": "https://test.gazisiber.org/assets/images/ekip/mustafa-cevik.webp",
+      "linkedin": "https://www.linkedin.com/in/mustafa-mert-cevik-23902b363/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Özgür Yazılım ve Linux",
+            "en": "Libre Software & Linux"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "nehir-darici",
+      "slug": "nehir-darici",
+      "name": "Nehir Darıcı",
+      "image": "https://test.gazisiber.org/assets/images/ekip/nehir-darici.webp",
+      "linkedin": "https://www.linkedin.com/in/nehir-dar%C4%B1c%C4%B1-636483331?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+      "status": "active",
+      "modalRole": {
+        "tr": "Evrak ve Raporlama Birim Başkanı",
+        "en": "Head of Documentation & Reporting"
+      },
+      "visible": true,
+      "groups": [
+        "leadership",
+        "management",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Evrak ve Raporlama",
+            "en": "Documentation & Reporting"
+          },
+          "title": {
+            "tr": "Birim Başkanı",
+            "en": "Unit Head"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "nisa-avsar",
+      "slug": "nisa-avsar",
+      "name": "Nisa Avşar",
+      "image": "https://test.gazisiber.org/assets/images/ekip/nisa-avsar.webp",
+      "linkedin": "https://www.linkedin.com/in/nisa-av%C5%9Far-609a8a340?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "nurefsan-gormez",
+      "slug": "nurefsan-gormez",
+      "name": "Nurefşan Görmez",
+      "image": "https://test.gazisiber.org/assets/images/ekip/nurefsan-gormez.webp",
+      "linkedin": "https://www.linkedin.com/in/nuref%C5%9Fan-g%C3%B6rmez-31188533b/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "oguz-gulec",
+      "slug": "oguz-gulec",
+      "name": "Oğuz Güleç",
+      "image": "https://test.gazisiber.org/assets/images/ekip/oguz-gulec.webp",
+      "linkedin": "https://www.linkedin.com/in/oğuz-güleç-a21805355/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "ozkan-simsek",
+      "slug": "ozkan-simsek",
+      "name": "Özkan Şimşek",
+      "image": "https://test.gazisiber.org/assets/images/ekip/ozkan-simsek.webp",
+      "linkedin": "https://www.linkedin.com/in/ozkan-simsek?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "ibrahim-alper-dogru",
+      "slug": "ibrahim-alper-dogru",
+      "name": "Prof. Dr. İbrahim Alper Doğru",
+      "image": "https://test.gazisiber.org/assets/images/ekip/ibrahim-alper-dogru.webp",
+      "linkedin": "https://www.linkedin.com/in/ibrahim-alper-do%C4%9Fru-96871560/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "community",
+        "leadership",
+        "management"
+      ],
+      "positions": [
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "Topluluk Danışmanı",
+            "en": "Community Advisor"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [
+        "seconf-26"
+      ],
+      "activityDetails": [
+        {
+          "id": "seconf-26",
+          "slug": "seconf-26",
+          "title": {
+            "tr": "SECONF'26",
+            "en": "SECONF'26"
+          },
+          "dateLabel": {
+            "tr": "2-4 MAYIS 2026",
+            "en": "2-4 MAYIS 2026"
+          },
+          "year": "2026",
+          "category": "konferans",
+          "categoryLabel": {
+            "tr": "ZİRVE",
+            "en": "ZİRVE"
+          },
+          "cover": "https://test.gazisiber.org/assets/images/seconf26/seconf7.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=seconf-26"
+        }
+      ]
+    },
+    {
+      "id": "recep-karabulut",
+      "slug": "recep-karabulut",
+      "name": "Recep Karabulut",
+      "image": "https://test.gazisiber.org/assets/images/ekip/recep-karabulut.webp",
+      "linkedin": "https://www.linkedin.com/in/recep-karabulut-29b49932b/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "resul-kekis",
+      "slug": "resul-kekis",
+      "name": "Resul Kekiş",
+      "image": "https://test.gazisiber.org/assets/images/ekip/resul-kekis.webp",
+      "linkedin": "https://www.linkedin.com/in/resul-kekil-bb15a63a0?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "ruveyda-mumcu",
+      "slug": "ruveyda-mumcu",
+      "name": "Rüveyda Mumcu",
+      "image": "https://test.gazisiber.org/assets/images/ekip/ruveyda-mumcu.webp",
+      "linkedin": "https://www.linkedin.com/in/rüveyda-m-013793378?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Evrak ve Raporlama",
+            "en": "Documentation & Reporting"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Özgür Yazılım ve Linux",
+            "en": "Libre Software & Linux"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "salih-yigit-olmez",
+      "slug": "salih-yigit-olmez",
+      "name": "Salih Yiğit Ölmez",
+      "image": "https://test.gazisiber.org/assets/images/ekip/salih-yigit-olmez.webp",
+      "linkedin": "https://www.linkedin.com/in/salih-yi%C4%9Fit-%C3%B6lmez-815333322/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [
+        "c-egitimleri-2026"
+      ],
+      "activityDetails": [
+        {
+          "id": "c-egitimleri-2026",
+          "slug": "c-egitimleri-2026",
+          "title": {
+            "tr": "C Eğitimleri",
+            "en": "C Trainings"
+          },
+          "dateLabel": {
+            "tr": "6, 13, 20, 27 EKİM 2026",
+            "en": "OCTOBER 6, 13, 20, 27, 2026"
+          },
+          "year": "2026",
+          "category": "egitim",
+          "categoryLabel": {
+            "tr": "EĞİTİM",
+            "en": "TRAINING"
+          },
+          "cover": "https://test.gazisiber.org/assets/images/events/c-egitimleri-2026.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=c-egitimleri-2026"
+        }
+      ]
+    },
+    {
+      "id": "selma-nur-sabirlar",
+      "slug": "selma-nur-sabirlar",
+      "name": "Selma Nur Sabırlar",
+      "image": "https://test.gazisiber.org/assets/images/ekip/selma-nur-sabirlar.webp",
+      "linkedin": "https://www.linkedin.com/in/selma-nur-sab%C4%B1rlar-1b9b3b41a/?lipi=urn%3Ali%3Apage%3Ap_mwlite_feed%3B1EyWLFe4SCyktmUlurOJxg%3D%3D",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "serhat-sezgin",
+      "slug": "serhat-sezgin",
+      "name": "Serhat Sezgin",
+      "image": "https://test.gazisiber.org/assets/images/ekip/serhat-sezgin.webp",
+      "linkedin": "https://www.linkedin.com/in/serhat-sezgin-853b93387",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "seyda-nur-karabayir",
+      "slug": "seyda-nur-karabayir",
+      "name": "Seyda Nur Karabayır",
+      "image": "https://test.gazisiber.org/assets/images/ekip/seyda-nur-karabayir.webp",
+      "linkedin": "https://www.linkedin.com/in/seyda-nur-karabay%C4%B1r-7758743b6/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Tanıtım ve Etkinlik",
+            "en": "Promotion & Events"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "talha-avci",
+      "slug": "talha-avci",
+      "name": "Talha Avcı",
+      "image": "https://test.gazisiber.org/assets/images/ekip/talha-avci.webp",
+      "linkedin": "https://www.linkedin.com/in/talha-avc%C4%B1-b46265434/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Özgür Yazılım ve Linux",
+            "en": "Libre Software & Linux"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "tuana-naz-isik",
+      "slug": "tuana-naz-isik",
+      "name": "Tuana Naz Işık",
+      "image": "https://test.gazisiber.org/assets/images/ekip/tuana-naz-isik.webp",
+      "linkedin": "https://www.linkedin.com/in/tuana-naz-i%C5%9F%C4%B1k-92177b388?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Tasarım ve Sosyal Medya",
+            "en": "Design & Social Media"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "umit-dogan",
+      "slug": "umit-dogan",
+      "name": "Ümit Doğan",
+      "image": "https://test.gazisiber.org/assets/images/ekip/umit-dogan.webp",
+      "linkedin": "https://www.linkedin.com/in/umitdogan33",
+      "status": "active",
+      "modalRole": {
+        "tr": "Birim işlerinden sorumlu Birim Başkan Yardımcısı",
+        "en": "Deputy Unit Head for Unit Affairs"
+      },
+      "visible": true,
+      "groups": [
+        "management",
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim İşlerinden Sorumlu Birim Başkan Yardımcısı",
+            "en": "Deputy Unit Head for Unit Affairs"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Özgür Yazılım ve Linux",
+            "en": "Libre Software & Linux"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "veysel-kayra-kurnaz",
+      "slug": "veysel-kayra-kurnaz",
+      "name": "Veysel Kayra Kurnaz",
+      "image": "https://test.gazisiber.org/assets/images/ekip/veysel-kayra-kurnaz.webp",
+      "linkedin": "https://www.linkedin.com/in/veysel-kayra-kurnaz-531467443?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "yagiz-alp-durur",
+      "slug": "yagiz-alp-durur",
+      "name": "Yağız Alp Durur",
+      "image": "https://test.gazisiber.org/assets/images/ekip/yagiz-alp-durur.webp",
+      "linkedin": "https://www.linkedin.com/in/yağız-alp-durur-634977289/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "management",
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Kaptanı",
+            "en": "Crew Captain"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [
+        "mekanik-ilk-egitim",
+        "mekanik-temel-araclar-egitimi"
+      ],
+      "activityDetails": [
+        {
+          "id": "mekanik-ilk-egitim",
+          "slug": "mekanik-ilk-egitim",
+          "title": {
+            "tr": "Mekanik İlk Eğitim (Tanışma)",
+            "en": "Mechanics First Training (Introduction)"
+          },
+          "dateLabel": {
+            "tr": "22 EKİM 2026",
+            "en": "OCTOBER 22, 2026"
+          },
+          "year": "2026",
+          "category": "egitim",
+          "categoryLabel": {
+            "tr": "EĞİTİM",
+            "en": "TRAINING"
+          },
+          "cover": "",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mekanik-ilk-egitim"
+        },
+        {
+          "id": "mekanik-temel-araclar-egitimi",
+          "slug": "mekanik-temel-araclar-egitimi",
+          "title": {
+            "tr": "Mekanik Temel Araçlar ve Uygulama İndirme Eğitimi",
+            "en": "Mechanics Basic Tools and Application Installation Training"
+          },
+          "dateLabel": {
+            "tr": "30 EKİM 2026",
+            "en": "OCTOBER 30, 2026"
+          },
+          "year": "2026",
+          "category": "egitim",
+          "categoryLabel": {
+            "tr": "EĞİTİM",
+            "en": "TRAINING"
+          },
+          "cover": "",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mekanik-temel-araclar-egitimi"
+        }
+      ]
+    },
+    {
+      "id": "yigit-efe-bulut",
+      "slug": "yigit-efe-bulut",
+      "name": "Yiğit Efe Bulut",
+      "image": "https://test.gazisiber.org/assets/images/ekip/yigit-efe-bulut.webp",
+      "linkedin": "https://www.linkedin.com/in/yi%C4%9Fit-efe-bulut-b01841317",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "yigit-kaya",
+      "slug": "yigit-kaya",
+      "name": "Yiğit Kaya",
+      "image": "https://test.gazisiber.org/assets/images/ekip/yigit-kaya.webp",
+      "linkedin": "https://www.linkedin.com/in/yi%C4%9Fit-kaya-544183311",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Tanıtım ve Etkinlik",
+            "en": "Promotion & Events"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "yunus-emre-sofuoglu",
+      "slug": "yunus-emre-sofuoglu",
+      "name": "Yunus Emre Sofuoğlu",
+      "image": "https://test.gazisiber.org/assets/images/ekip/yunus-emre-sofuoglu.webp",
+      "linkedin": "https://www.linkedin.com/in/yunus-emre-sofuo%C4%9Flu-a724871a2/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "yunus-erdem-ergul",
+      "slug": "yunus-erdem-ergul",
+      "name": "Yunus Erdem Ergül",
+      "image": "https://test.gazisiber.org/assets/images/ekip/yunus-erdem-ergul.webp",
+      "linkedin": "https://www.linkedin.com/in/yunus-erdem-erg%C3%BCl-8b20b4331/",
+      "status": "active",
+      "modalRole": {
+        "tr": "Yönetim Adam",
+        "en": "Yönetim Adam"
+      },
+      "visible": true,
+      "groups": [
+        "competition",
+        "management",
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Özgür Yazılım ve Linux",
+            "en": "Libre Software & Linux"
+          },
+          "title": {
+            "tr": "Ekip Yönetimi",
+            "en": "Crew Management"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Yönetimi",
+            "en": "Crew Management"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "competition",
+          "org": {
+            "tr": "Anadolu Penguenleri",
+            "en": "Anadolu Penguenleri"
+          },
+          "title": {
+            "tr": "Takım Kaptanı",
+            "en": "Team Captain"
+          },
+          "period": "2025-2026",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [
+        "teknofest-26-pardus-birincilik",
+        "hackmetu-26-ikincilik"
+      ],
+      "activityDetails": [
+        {
+          "id": "teknofest-26-pardus-birincilik",
+          "slug": "teknofest-26-pardus-birincilik",
+          "title": {
+            "tr": "TEKNOFEST 2026 Pardus Hata Yakalama ve Öneri Yarışması'nda Birincilik",
+            "en": "1st Place at TEKNOFEST 2026 Pardus Bug Hunting and Suggestion Competition"
+          },
+          "dateLabel": {
+            "tr": "TEKNOFEST 2026",
+            "en": "TEKNOFEST 2026"
+          },
+          "year": "2026",
+          "category": "odul",
+          "categoryLabel": {
+            "tr": "BİRİNCİLİK",
+            "en": "1ST PLACE"
+          },
+          "cover": "https://test.gazisiber.org/assets/images/events/anadolu-penguenleri-2.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=teknofest-26-pardus-birincilik"
+        },
+        {
+          "id": "hackmetu-26-ikincilik",
+          "slug": "hackmetu-26-ikincilik",
+          "title": {
+            "tr": "HACKMETU'26'da İkincilik",
+            "en": "HACKMETU'26'da İkincilik"
+          },
+          "dateLabel": {
+            "tr": "HACKMETU'26",
+            "en": "HACKMETU'26"
+          },
+          "year": "",
+          "category": "odul",
+          "categoryLabel": {
+            "tr": "DERECE",
+            "en": "DERECE"
+          },
+          "cover": "https://test.gazisiber.org/data/trophies/hackmetu26/1772207544306.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=hackmetu-26-ikincilik"
+        }
+      ]
+    },
+    {
+      "id": "zehra-zeren-bekci",
+      "slug": "zehra-zeren-bekci",
+      "name": "Zehra Zeren Bekci",
+      "image": "https://test.gazisiber.org/assets/images/ekip/zehra-zeren-bekci.webp",
+      "linkedin": "https://www.linkedin.com/in/zehra-zeren-bekci-1288a0426",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "zeren-sisman",
+      "slug": "zeren-sisman",
+      "name": "Zeren Şişman",
+      "image": "",
+      "linkedin": "https://www.linkedin.com/in/zeren-sisman-b1634b444",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "zeynep-karatug",
+      "slug": "zeynep-karatug",
+      "name": "Zeynep Karatuğ",
+      "image": "",
+      "linkedin": "https://www.linkedin.com/in/zeynep-karatuğ",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "zeynep-morgil",
+      "slug": "zeynep-morgil",
+      "name": "Zeynep Morgil",
+      "image": "https://test.gazisiber.org/assets/images/ekip/zeynep-morgil.webp",
+      "linkedin": "https://www.linkedin.com/in/zeynep-morgil-65a516389",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "zeynep-nisa-zaim",
+      "slug": "zeynep-nisa-zaim",
+      "name": "Zeynep Nisa Zaim",
+      "image": "https://test.gazisiber.org/assets/images/ekip/zeynep-nisa-zaim.webp",
+      "linkedin": "https://www.linkedin.com/in/zeynep-nisa-z-81b863362?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "zeynep-saltik",
+      "slug": "zeynep-saltik",
+      "name": "Zeynep Saltık",
+      "image": "https://test.gazisiber.org/assets/images/ekip/zeynep-saltik.webp",
+      "linkedin": "https://www.linkedin.com/in/zeynepsalt%C4%B1k?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": {
+        "tr": "Tanıtım ve Etkinlik Birim Başkanı",
+        "en": "Head of Promotion & Events"
+      },
+      "visible": true,
+      "groups": [
+        "leadership",
+        "management",
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Tanıtım ve Etkinlik",
+            "en": "Promotion & Events"
+          },
+          "title": {
+            "tr": "Birim Başkanı",
+            "en": "Unit Head"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "zuleyha-kucuktoka",
+      "slug": "zuleyha-kucuktoka",
+      "name": "Züleyha Küçüktoka",
+      "image": "https://test.gazisiber.org/assets/images/ekip/zuleyha-kucuktoka.webp",
+      "linkedin": "https://www.linkedin.com/in/züleyha-küçüktoka-92522b389?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "ahmet-kilic",
+      "slug": "ahmet-kilic",
+      "name": "Ahmet Kılıç",
+      "image": "https://test.gazisiber.org/assets/images/ekip/ahmet-kilic.webp",
+      "linkedin": "https://www.linkedin.com/in/ahmet-kili%C3%A7-962431321/",
+      "status": "alumni",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community"
+      ],
+      "positions": [
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "Emektar",
+            "en": "Veteran"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [
+        "e-safe-11-ikincilik"
+      ],
+      "activityDetails": [
+        {
+          "id": "e-safe-11-ikincilik",
+          "slug": "e-safe-11-ikincilik",
+          "title": {
+            "tr": "E-Safe 11. Siber Güvenlik Zirvesi'nde İkincilik",
+            "en": "2nd Place at E-Safe 11th Cybersecurity Summit"
+          },
+          "dateLabel": {
+            "tr": "4 KASIM 2026",
+            "en": "NOVEMBER 4, 2026"
+          },
+          "year": "2026",
+          "category": "odul",
+          "categoryLabel": {
+            "tr": "İKİNCİLİK",
+            "en": "2ND PLACE"
+          },
+          "cover": "https://test.gazisiber.org/assets/images/events/e-safe-11-4.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=e-safe-11-ikincilik"
+        }
+      ]
+    },
+    {
+      "id": "anil-eray-kocabiyik",
+      "slug": "anil-eray-kocabiyik",
+      "name": "Anıl Eray KOCABIYIK",
+      "image": "https://test.gazisiber.org/assets/images/izbirakanlar/anil-eray-kocabiyik.webp",
+      "linkedin": "https://www.linkedin.com/in/an%C4%B1l-eray-kocab%C4%B1y%C4%B1k/",
+      "status": "alumni",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community"
+      ],
+      "positions": [
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "İz Bırakan",
+            "en": "Alumnus"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "atakan-erdogan",
+      "slug": "atakan-erdogan",
+      "name": "Atakan Erdoğan",
+      "image": "https://test.gazisiber.org/assets/images/ekip/atakan-erdogan.webp",
+      "linkedin": "https://www.linkedin.com/in/atakanerdognn/",
+      "status": "alumni",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community"
+      ],
+      "positions": [
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "Emektar",
+            "en": "Veteran"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [
+        "udham-mansiyon-odulu"
+      ],
+      "activityDetails": [
+        {
+          "id": "udham-mansiyon-odulu",
+          "slug": "udham-mansiyon-odulu",
+          "title": {
+            "tr": "UDHAM Haberleşme Mansiyon Ödülü",
+            "en": "UDHAM Haberleşme Mansiyon Ödülü"
+          },
+          "dateLabel": {
+            "tr": "UDHAM 2053",
+            "en": "UDHAM 2053"
+          },
+          "year": "2053",
+          "category": "odul",
+          "categoryLabel": {
+            "tr": "MANSİYON",
+            "en": "MANSİYON"
+          },
+          "cover": "https://test.gazisiber.org/data/trophies/UDHAM/UDHAM_odul.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=udham-mansiyon-odulu"
+        }
+      ]
+    },
+    {
+      "id": "betul-doruk",
+      "slug": "betul-doruk",
+      "name": "Betül Doruk",
+      "image": "https://test.gazisiber.org/assets/images/ekip/betul-doruk.webp",
+      "linkedin": "https://www.linkedin.com/in/bet%C3%BCl-doruk-59828529a/",
+      "status": "alumni",
+      "modalRole": {
+        "tr": "Evrak ve Raporlama Birim Başkanı",
+        "en": "Head of Documentation & Reporting"
+      },
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community",
+        "management",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Evrak ve Raporlama",
+            "en": "Documentation & Reporting"
+          },
+          "title": {
+            "tr": "Birim Başkanı",
+            "en": "Unit Head"
+          },
+          "period": "2025-2026",
+          "current": false
+        },
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "Emektar",
+            "en": "Veteran"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "burak-cayir",
+      "slug": "burak-cayir",
+      "name": "Burak ÇAYIR",
+      "image": "https://test.gazisiber.org/assets/images/izbirakanlar/burak-cayir.webp",
+      "linkedin": "https://www.linkedin.com/in/burakcayir18/",
+      "status": "alumni",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community"
+      ],
+      "positions": [
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "İz Bırakan",
+            "en": "Alumnus"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "burcum-eken",
+      "slug": "burcum-eken",
+      "name": "Burcum EKEN",
+      "image": "https://test.gazisiber.org/assets/images/izbirakanlar/burcum-eken.webp",
+      "linkedin": "https://www.linkedin.com/in/burcumeken/",
+      "status": "alumni",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community"
+      ],
+      "positions": [
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "İz Bırakan",
+            "en": "Alumnus"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "cem-civelek",
+      "slug": "cem-civelek",
+      "name": "Cem Civelek",
+      "image": "https://test.gazisiber.org/assets/images/ekip/cem-civelek.webp",
+      "linkedin": "https://www.linkedin.com/pub/dir/Cem/Civelek",
+      "status": "alumni",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community"
+      ],
+      "positions": [
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "Emektar",
+            "en": "Veteran"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "cinar-genc",
+      "slug": "cinar-genc",
+      "name": "Çınar Genç",
+      "image": "https://test.gazisiber.org/assets/images/ekip/cinar-genc.webp",
+      "linkedin": "",
+      "status": "alumni",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community"
+      ],
+      "positions": [
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "Emektar",
+            "en": "Veteran"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "dogukan-baysal",
+      "slug": "dogukan-baysal",
+      "name": "Doğukan BAYSAL",
+      "image": "https://test.gazisiber.org/assets/images/izbirakanlar/dogukan-baysal.webp",
+      "linkedin": "https://www.linkedin.com/in/do%C4%9Fukan-baysal-467603220/",
+      "status": "alumni",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community"
+      ],
+      "positions": [
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "İz Bırakan",
+            "en": "Alumnus"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "gulfem-erva-altun",
+      "slug": "gulfem-erva-altun",
+      "name": "Gülfem Erva Altun",
+      "image": "https://test.gazisiber.org/assets/images/ekip/gulfem-erva-altun.webp",
+      "linkedin": "https://www.linkedin.com/in/g%C3%BClfem-erva-altun-239b49294/",
+      "status": "alumni",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community"
+      ],
+      "positions": [
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "Emektar",
+            "en": "Veteran"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "hilal-tat",
+      "slug": "hilal-tat",
+      "name": "Hilal Tat",
+      "image": "https://test.gazisiber.org/assets/images/ekip/hilal-tat.webp",
+      "linkedin": "https://www.linkedin.com/in/hilaltat/",
+      "status": "alumni",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community"
+      ],
+      "positions": [
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "Emektar",
+            "en": "Veteran"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "ilayda-cati",
+      "slug": "ilayda-cati",
+      "name": "İlayda Çatı",
+      "image": "https://test.gazisiber.org/assets/images/izbirakanlar/ilayda-cati.webp",
+      "linkedin": "https://www.linkedin.com/in/ilayda-cati/",
+      "status": "alumni",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community"
+      ],
+      "positions": [
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "Mezun",
+            "en": "Alumna"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [
+        "udham-mansiyon-odulu"
+      ],
+      "activityDetails": [
+        {
+          "id": "udham-mansiyon-odulu",
+          "slug": "udham-mansiyon-odulu",
+          "title": {
+            "tr": "UDHAM Haberleşme Mansiyon Ödülü",
+            "en": "UDHAM Haberleşme Mansiyon Ödülü"
+          },
+          "dateLabel": {
+            "tr": "UDHAM 2053",
+            "en": "UDHAM 2053"
+          },
+          "year": "2053",
+          "category": "odul",
+          "categoryLabel": {
+            "tr": "MANSİYON",
+            "en": "MANSİYON"
+          },
+          "cover": "https://test.gazisiber.org/data/trophies/UDHAM/UDHAM_odul.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=udham-mansiyon-odulu"
+        }
+      ]
+    },
+    {
+      "id": "mert-colak",
+      "slug": "mert-colak",
+      "name": "Mert Çolak",
+      "image": "https://test.gazisiber.org/assets/images/ekip/mert-colak.webp",
+      "linkedin": "https://www.linkedin.com/in/mert-%C3%A7olak-25135b287/",
+      "status": "alumni",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community"
+      ],
+      "positions": [
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "Emektar",
+            "en": "Veteran"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "muhammed-emin-ergin",
+      "slug": "muhammed-emin-ergin",
+      "name": "Muhammed Emin Ergin",
+      "image": "https://test.gazisiber.org/assets/images/izbirakanlar/muhammed-emin-ergin.webp",
+      "linkedin": "https://www.linkedin.com/in/muhammed-emin-ergin-b7705a34b/",
+      "status": "alumni",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community"
+      ],
+      "positions": [
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "Emektar",
+            "en": "Veteran"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "murat-yildiz",
+      "slug": "murat-yildiz",
+      "name": "Murat YILDIZ",
+      "image": "https://test.gazisiber.org/assets/images/izbirakanlar/murat-yildiz.webp",
+      "linkedin": "https://www.linkedin.com/in/murat-y%C4%B1ld%C4%B1z-3a258513a/",
+      "status": "alumni",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community"
+      ],
+      "positions": [
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "İz Bırakan",
+            "en": "Alumnus"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "muberra-bozkurt",
+      "slug": "muberra-bozkurt",
+      "name": "Müberra Bozkurt",
+      "image": "https://test.gazisiber.org/assets/images/ekip/muberra-bozkurt.webp",
+      "linkedin": "https://www.linkedin.com/in/muberra-bozkurt/",
+      "status": "alumni",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community",
+        "leadership",
+        "management"
+      ],
+      "positions": [
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "Topluluk Başkanı",
+            "en": "Community President"
+          },
+          "period": "2025-2026",
+          "current": false
+        },
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "Emektar",
+            "en": "Veteran"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "ramin-karimkhani",
+      "slug": "ramin-karimkhani",
+      "name": "Ramin KARİMKHANİ",
+      "image": "https://test.gazisiber.org/assets/images/izbirakanlar/ramin-karimkhani.webp",
+      "linkedin": "https://www.linkedin.com/in/ramin-karimkhani-b1902513a/",
+      "status": "alumni",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community"
+      ],
+      "positions": [
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "İz Bırakan",
+            "en": "Alumnus"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "sahra-dede",
+      "slug": "sahra-dede",
+      "name": "Sahra Dede",
+      "image": "https://test.gazisiber.org/assets/images/ekip/sahra-dede.webp",
+      "linkedin": "https://www.linkedin.com/in/sahradede/",
+      "status": "alumni",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community"
+      ],
+      "positions": [
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "Emektar",
+            "en": "Veteran"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "sedat-kizilcinar",
+      "slug": "sedat-kizilcinar",
+      "name": "Sedat KIZILÇINAR",
+      "image": "https://test.gazisiber.org/assets/images/izbirakanlar/sedat-kizilcinar.webp",
+      "linkedin": "https://www.linkedin.com/in/sedatkizilcinar/",
+      "status": "alumni",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community"
+      ],
+      "positions": [
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "İz Bırakan",
+            "en": "Alumnus"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "turkan-karabulut",
+      "slug": "turkan-karabulut",
+      "name": "Türkan Karabulut",
+      "image": "https://test.gazisiber.org/assets/images/ekip/turkan-karabulut.webp",
+      "linkedin": "https://www.linkedin.com/in/turkankarabulut/",
+      "status": "alumni",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community"
+      ],
+      "positions": [
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "Emektar",
+            "en": "Veteran"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "yigit-demirbag",
+      "slug": "yigit-demirbag",
+      "name": "Yiğit Demirbağ",
+      "image": "https://test.gazisiber.org/assets/images/ekip/yigit-demirbag.webp",
+      "linkedin": "https://www.linkedin.com/in/yigit-demirbag/",
+      "status": "alumni",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community"
+      ],
+      "positions": [
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "Emektar",
+            "en": "Veteran"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [
+        "udham-mansiyon-odulu"
+      ],
+      "activityDetails": [
+        {
+          "id": "udham-mansiyon-odulu",
+          "slug": "udham-mansiyon-odulu",
+          "title": {
+            "tr": "UDHAM Haberleşme Mansiyon Ödülü",
+            "en": "UDHAM Haberleşme Mansiyon Ödülü"
+          },
+          "dateLabel": {
+            "tr": "UDHAM 2053",
+            "en": "UDHAM 2053"
+          },
+          "year": "2053",
+          "category": "odul",
+          "categoryLabel": {
+            "tr": "MANSİYON",
+            "en": "MANSİYON"
+          },
+          "cover": "https://test.gazisiber.org/data/trophies/UDHAM/UDHAM_odul.webp",
+          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=udham-mansiyon-odulu"
+        }
+      ]
+    },
+    {
+      "id": "yusuf-kuru",
+      "slug": "yusuf-kuru",
+      "name": "Yusuf Kuru",
+      "image": "https://test.gazisiber.org/assets/images/ekip/yusuf-kuru.webp",
+      "linkedin": "https://www.linkedin.com/in/yusufkuru4206?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+      "status": "alumni",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2025-2026",
+          "current": false
+        },
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "Emektar",
+            "en": "Veteran"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "zeren-kavaz",
+      "slug": "zeren-kavaz",
+      "name": "Zeren Kavaz",
+      "image": "https://test.gazisiber.org/assets/images/ekip/zeren-kavaz.webp",
+      "linkedin": "https://tr.linkedin.com/in/zerenkavaz",
+      "status": "alumni",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community"
+      ],
+      "positions": [
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "Emektar",
+            "en": "Veteran"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    }
+  ],
+  "events": [
+    {
+      "id": "ekip-odevlendirme-mulakat-2026",
+      "slug": "ekip-odevlendirme-mulakat-2026",
+      "title": {
+        "tr": "Ekip Ödevlendirme ve Mülakat Süreçleri",
+        "en": "Crew Assignment and Interview Processes"
+      },
+      "dateLabel": {
+        "tr": "EKİM 2026",
+        "en": "OCTOBER 2026"
+      },
+      "year": "2026",
+      "category": "duyuru",
+      "categoryLabel": {
+        "tr": "DUYURU",
+        "en": "ANNOUNCEMENT"
+      },
+      "cover": "",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=ekip-odevlendirme-mulakat-2026",
+      "categoryColor": "rgb(0, 103, 194)"
+    },
+    {
+      "id": "mekanik-temel-araclar-egitimi",
+      "slug": "mekanik-temel-araclar-egitimi",
+      "title": {
+        "tr": "Mekanik Temel Araçlar ve Uygulama İndirme Eğitimi",
+        "en": "Mechanics Basic Tools and Application Installation Training"
+      },
+      "dateLabel": {
+        "tr": "30 EKİM 2026",
+        "en": "OCTOBER 30, 2026"
+      },
+      "year": "2026",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "TRAINING"
+      },
+      "cover": "",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mekanik-temel-araclar-egitimi",
+      "categoryColor": "rgb(144, 92, 6)"
+    },
+    {
+      "id": "mekanik-ilk-egitim",
+      "slug": "mekanik-ilk-egitim",
+      "title": {
+        "tr": "Mekanik İlk Eğitim (Tanışma)",
+        "en": "Mechanics First Training (Introduction)"
+      },
+      "dateLabel": {
+        "tr": "22 EKİM 2026",
+        "en": "OCTOBER 22, 2026"
+      },
+      "year": "2026",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "TRAINING"
+      },
+      "cover": "",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mekanik-ilk-egitim",
+      "categoryColor": "rgb(144, 92, 6)"
+    },
+    {
+      "id": "siber-egitimleri-2026",
+      "slug": "siber-egitimleri-2026",
+      "title": {
+        "tr": "Siber 101 Eğitimi",
+        "en": "Cybersecurity 101 Training"
+      },
+      "dateLabel": {
+        "tr": "16 EKİM 2026",
+        "en": "OCTOBER 16, 2026"
+      },
+      "year": "2026",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "TRAINING"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/siber-egitimleri-2026.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=siber-egitimleri-2026",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    {
+      "id": "yz-101-egitimi",
+      "slug": "yz-101-egitimi",
+      "title": {
+        "tr": "Yapay Zeka 101 Eğitimi",
+        "en": "AI 101 Training"
+      },
+      "dateLabel": {
+        "tr": "15 EKİM 2026",
+        "en": "OCTOBER 15, 2026"
+      },
+      "year": "2026",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "TRAINING"
+      },
+      "cover": "",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=yz-101-egitimi",
+      "categoryColor": "rgb(175, 17, 199)"
+    },
+    {
+      "id": "kde-dogum-gunu-partisi-2026",
+      "slug": "kde-dogum-gunu-partisi-2026",
+      "title": {
+        "tr": "KDE 30. Doğum Günü Kutlaması",
+        "en": "KDE 30th Birthday Celebration"
+      },
+      "dateLabel": {
+        "tr": "14 EKİM 2026 · 17.00",
+        "en": "OCTOBER 14, 2026 · 5 PM"
+      },
+      "year": "2026",
+      "category": "duyuru",
+      "categoryLabel": {
+        "tr": "KUTLAMA",
+        "en": "CELEBRATION"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/kde-30-dogum-gunu.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=kde-dogum-gunu-partisi-2026",
+      "categoryColor": "rgb(0, 103, 194)"
+    },
+    {
+      "id": "linux-egitimleri-2026",
+      "slug": "linux-egitimleri-2026",
+      "title": {
+        "tr": "GNU/Linux Eğitimi",
+        "en": "GNU/Linux Training"
+      },
+      "dateLabel": {
+        "tr": "12 EKİM 2026",
+        "en": "OCTOBER 12, 2026"
+      },
+      "year": "2026",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "TRAINING"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/linux-egitimleri-2026.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=linux-egitimleri-2026",
+      "categoryColor": "rgb(173, 73, 4)"
+    },
+    {
+      "id": "c-egitimleri-2026",
+      "slug": "c-egitimleri-2026",
+      "title": {
+        "tr": "C Eğitimleri",
+        "en": "C Trainings"
+      },
+      "dateLabel": {
+        "tr": "6, 13, 20, 27 EKİM 2026",
+        "en": "OCTOBER 6, 13, 20, 27, 2026"
+      },
+      "year": "2026",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "TRAINING"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/c-egitimleri-2026.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=c-egitimleri-2026",
+      "categoryColor": "rgb(4, 114, 132)"
+    },
+    {
+      "id": "stand-tanisma-gunleri-2026",
+      "slug": "stand-tanisma-gunleri-2026",
+      "title": {
+        "tr": "Stand Tanışma Günleri",
+        "en": "Stand Tanışma Günleri"
+      },
+      "dateLabel": {
+        "tr": "21 EYLÜL 2026",
+        "en": "21 EYLÜL 2026"
+      },
+      "year": "2026",
+      "category": "duyuru",
+      "categoryLabel": {
+        "tr": "TANIŞMA",
+        "en": "TANIŞMA"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/stand-tanisma-gunleri-2026.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=stand-tanisma-gunleri-2026",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    {
+      "id": "tanisma-toplantisi-2026",
+      "slug": "tanisma-toplantisi-2026",
+      "title": {
+        "tr": "Tanışma Toplantısı",
+        "en": "Tanışma Toplantısı"
+      },
+      "dateLabel": {
+        "tr": "28 EYLÜL 2026",
+        "en": "28 EYLÜL 2026"
+      },
+      "year": "2026",
+      "category": "duyuru",
+      "categoryLabel": {
+        "tr": "TANIŞMA",
+        "en": "TANIŞMA"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/tanisma-toplantisi-2026.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=tanisma-toplantisi-2026",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    {
+      "id": "ozgur-yazilim-kampi-2026",
+      "slug": "ozgur-yazilim-kampi-2026",
+      "title": {
+        "tr": "Mustafa Akgül Özgür Yazılım Kampı",
+        "en": "Mustafa Akgül Özgür Yazılım Kampı"
+      },
+      "dateLabel": {
+        "tr": "21-30 AĞUSTOS 2026",
+        "en": "21-30 AĞUSTOS 2026"
+      },
+      "year": "2026",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "KAMP",
+        "en": "KAMP"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/ozgur-yazilim-kampi-2026-1.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=ozgur-yazilim-kampi-2026",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    {
+      "id": "seconf-26",
+      "slug": "seconf-26",
+      "title": {
+        "tr": "SECONF'26",
+        "en": "SECONF'26"
+      },
+      "dateLabel": {
+        "tr": "2-4 MAYIS 2026",
+        "en": "2-4 MAYIS 2026"
+      },
+      "year": "2026",
+      "category": "konferans",
+      "categoryLabel": {
+        "tr": "ZİRVE",
+        "en": "ZİRVE"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/seconf26/seconf7.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=seconf-26",
+      "categoryColor": "rgb(0, 103, 194)"
+    },
+    {
+      "id": "ankara-diplomasi-simulasyonu-2026",
+      "slug": "ankara-diplomasi-simulasyonu-2026",
+      "title": {
+        "tr": "Ankara Diplomasi Simülasyonu 2026",
+        "en": "Ankara Diplomasi Simülasyonu 2026"
+      },
+      "dateLabel": {
+        "tr": "16-18 MAYIS 2026",
+        "en": "16-18 MAYIS 2026"
+      },
+      "year": "2026",
+      "category": "konferans",
+      "categoryLabel": {
+        "tr": "SİMÜLASYON",
+        "en": "SİMÜLASYON"
+      },
+      "cover": "",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=ankara-diplomasi-simulasyonu-2026",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    {
+      "id": "cyberrise-women-2026",
+      "slug": "cyberrise-women-2026",
+      "title": {
+        "tr": "CyberRise Women 2026",
+        "en": "CyberRise Women 2026"
+      },
+      "dateLabel": {
+        "tr": "27 MART 2026",
+        "en": "27 MART 2026"
+      },
+      "year": "2026",
+      "category": "konferans",
+      "categoryLabel": {
+        "tr": "ZİRVE",
+        "en": "ZİRVE"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/cyberrise-women-26.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=cyberrise-women-2026",
+      "categoryColor": "rgb(175, 17, 199)"
+    },
+    {
+      "id": "guvenli-internet-egitimi",
+      "slug": "guvenli-internet-egitimi",
+      "title": {
+        "tr": "Güvenli İnternet Eğitimi",
+        "en": "Güvenli İnternet Eğitimi"
+      },
+      "dateLabel": {
+        "tr": "26 ŞUBAT 2026",
+        "en": "26 ŞUBAT 2026"
+      },
+      "year": "2026",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "EĞİTİM"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/guvenli-internet-egitimi.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=guvenli-internet-egitimi",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    {
+      "id": "btk-iftar-programi",
+      "slug": "btk-iftar-programi",
+      "title": {
+        "tr": "BTK Ramazan İftar Programı",
+        "en": "BTK Ramazan İftar Programı"
+      },
+      "dateLabel": {
+        "tr": "25 ŞUBAT 2026",
+        "en": "25 ŞUBAT 2026"
+      },
+      "year": "2026",
+      "category": "duyuru",
+      "categoryLabel": {
+        "tr": "DUYURU",
+        "en": "DUYURU"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/btk-iftar.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=btk-iftar-programi",
+      "categoryColor": "rgb(11, 94, 229)"
+    },
+    {
+      "id": "llm-101-webinar",
+      "slug": "llm-101-webinar",
+      "title": {
+        "tr": "LLM 101 Eğitimi Webinar",
+        "en": "LLM 101 Eğitimi Webinar"
+      },
+      "dateLabel": {
+        "tr": "4 ŞUBAT 2026",
+        "en": "4 ŞUBAT 2026"
+      },
+      "year": "2026",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "EĞİTİM"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/llm-101.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=llm-101-webinar",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    {
+      "id": "data-league-datathon",
+      "slug": "data-league-datathon",
+      "title": {
+        "tr": "Inter-University Data Summit & Datathon",
+        "en": "Inter-University Data Summit & Datathon"
+      },
+      "dateLabel": {
+        "tr": "20 ŞUBAT 2026",
+        "en": "20 ŞUBAT 2026"
+      },
+      "year": "2026",
+      "category": "duyuru",
+      "categoryLabel": {
+        "tr": "DATATHON",
+        "en": "DATATHON"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/data-league.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=data-league-datathon",
+      "categoryColor": "rgb(11, 94, 229)"
+    },
+    {
+      "id": "siber-vatan-2026",
+      "slug": "siber-vatan-2026",
+      "title": {
+        "tr": "Siber Vatan 2026",
+        "en": "Siber Vatan 2026"
+      },
+      "dateLabel": {
+        "tr": "KASIM 2025 – 2026",
+        "en": "KASIM 2025 – 2026"
+      },
+      "year": "2025",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "PROGRAM",
+        "en": "PROGRAM"
+      },
+      "cover": "",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=siber-vatan-2026",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    {
+      "id": "ozgur-yazilim-konferansi",
+      "slug": "ozgur-yazilim-konferansi",
+      "title": {
+        "tr": "Özgür Yazılım Konferansı",
+        "en": "Özgür Yazılım Konferansı"
+      },
+      "dateLabel": {
+        "tr": "22 ARALIK 2025",
+        "en": "22 ARALIK 2025"
+      },
+      "year": "2025",
+      "category": "konferans",
+      "categoryLabel": {
+        "tr": "KONFERANS",
+        "en": "KONFERANS"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/ozgur-yazilim-konferansi.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=ozgur-yazilim-konferansi",
+      "categoryColor": "rgb(175, 17, 199)"
+    },
+    {
+      "id": "tea-talk-battal-koc",
+      "slug": "tea-talk-battal-koc",
+      "title": {
+        "tr": "Tea & Talk: Battal Koç",
+        "en": "Tea & Talk: Battal Koç"
+      },
+      "dateLabel": {
+        "tr": "3 ARALIK 2025",
+        "en": "3 ARALIK 2025"
+      },
+      "year": "2025",
+      "category": "konferans",
+      "categoryLabel": {
+        "tr": "SÖYLEŞİ",
+        "en": "SÖYLEŞİ"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/tea-talk-battal-koc.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=tea-talk-battal-koc",
+      "categoryColor": "rgb(0, 103, 194)"
+    },
+    {
+      "id": "tea-talk-kaan-can-yilmaz",
+      "slug": "tea-talk-kaan-can-yilmaz",
+      "title": {
+        "tr": "Tea & Talk: Kaan Can Yılmaz",
+        "en": "Tea & Talk: Kaan Can Yılmaz"
+      },
+      "dateLabel": {
+        "tr": "19 KASIM 2025",
+        "en": "19 KASIM 2025"
+      },
+      "year": "2025",
+      "category": "konferans",
+      "categoryLabel": {
+        "tr": "SÖYLEŞİ",
+        "en": "SÖYLEŞİ"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/tea-talk-kaan-can-yilmaz.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=tea-talk-kaan-can-yilmaz",
+      "categoryColor": "rgb(0, 103, 194)"
+    },
+    {
+      "id": "c-programlama-egitimi",
+      "slug": "c-programlama-egitimi",
+      "title": {
+        "tr": "C Programlama Eğitimi",
+        "en": "C Programlama Eğitimi"
+      },
+      "dateLabel": {
+        "tr": "7, 14, 21 EKİM 2025",
+        "en": "7, 14, 21 EKİM 2025"
+      },
+      "year": "2025",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "EĞİTİM"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/c-programlama-egitimi.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=c-programlama-egitimi",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    {
+      "id": "java-programlama-egitimi",
+      "slug": "java-programlama-egitimi",
+      "title": {
+        "tr": "Java Programlama Eğitimi",
+        "en": "Java Programlama Eğitimi"
+      },
+      "dateLabel": {
+        "tr": "9, 16, 23 EKİM 2025",
+        "en": "9, 16, 23 EKİM 2025"
+      },
+      "year": "2025",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "EĞİTİM"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/java-programlama-egitimi.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=java-programlama-egitimi",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    {
+      "id": "sui-move-workshop",
+      "slug": "sui-move-workshop",
+      "title": {
+        "tr": "Sui Move Workshop",
+        "en": "Sui Move Workshop"
+      },
+      "dateLabel": {
+        "tr": "1-2 ARALIK 2025",
+        "en": "1-2 ARALIK 2025"
+      },
+      "year": "2025",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "EĞİTİM"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/sui-move-workshop.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=sui-move-workshop",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    {
+      "id": "solidworks-egitimi",
+      "slug": "solidworks-egitimi",
+      "title": {
+        "tr": "SolidWorks Eğitimi",
+        "en": "SolidWorks Eğitimi"
+      },
+      "dateLabel": {
+        "tr": "26 KASIM - 18 ARALIK 2025",
+        "en": "26 KASIM - 18 ARALIK 2025"
+      },
+      "year": "2025",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "EĞİTİM"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/solidworks-egitimi.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=solidworks-egitimi",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    {
+      "id": "yazilim-ve-regulasyonlar",
+      "slug": "yazilim-ve-regulasyonlar",
+      "title": {
+        "tr": "Yazılım ve Regülasyonlar",
+        "en": "Yazılım ve Regülasyonlar"
+      },
+      "dateLabel": {
+        "tr": "10 EKİM 2025",
+        "en": "10 EKİM 2025"
+      },
+      "year": "2025",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "EĞİTİM"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/yazilim-ve-regulasyonlar.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=yazilim-ve-regulasyonlar",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    {
+      "id": "mobil-101-egitimi",
+      "slug": "mobil-101-egitimi",
+      "title": {
+        "tr": "Mobil 101 Eğitimi",
+        "en": "Mobil 101 Eğitimi"
+      },
+      "dateLabel": {
+        "tr": "27 NİSAN 2026",
+        "en": "27 NİSAN 2026"
+      },
+      "year": "2026",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "EĞİTİM"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/mobil-101-egitimi.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mobil-101-egitimi",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    {
+      "id": "defensive-security-workshop",
+      "slug": "defensive-security-workshop",
+      "title": {
+        "tr": "Defensive Security Workshop",
+        "en": "Defensive Security Workshop"
+      },
+      "dateLabel": {
+        "tr": "16-23 ARALIK 2025",
+        "en": "16-23 ARALIK 2025"
+      },
+      "year": "2025",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "EĞİTİM"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/defensive-security-workshop.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=defensive-security-workshop",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    {
+      "id": "tech-security-summit-25",
+      "slug": "tech-security-summit-25",
+      "title": {
+        "tr": "Tech & Security Summit'25",
+        "en": "Tech & Security Summit'25"
+      },
+      "dateLabel": {
+        "tr": "14 ARALIK 2025",
+        "en": "14 ARALIK 2025"
+      },
+      "year": "2025",
+      "category": "konferans",
+      "categoryLabel": {
+        "tr": "ZİRVE",
+        "en": "ZİRVE"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/tech-security-summit-25.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=tech-security-summit-25",
+      "categoryColor": "rgb(175, 17, 199)"
+    },
+    {
+      "id": "mobil-yazilim-gelistirme-sempozyumu",
+      "slug": "mobil-yazilim-gelistirme-sempozyumu",
+      "title": {
+        "tr": "Mobil Yazılım Geliştirme Sempozyumu",
+        "en": "Mobil Yazılım Geliştirme Sempozyumu"
+      },
+      "dateLabel": {
+        "tr": "19 ARALIK 2025",
+        "en": "19 ARALIK 2025"
+      },
+      "year": "2025",
+      "category": "konferans",
+      "categoryLabel": {
+        "tr": "SEMPOZYUM",
+        "en": "SEMPOZYUM"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/mobil-yazilim-gelistirme-sempozyumu.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mobil-yazilim-gelistirme-sempozyumu",
+      "categoryColor": "rgb(175, 17, 199)"
+    },
+    {
+      "id": "data-league-summit-2",
+      "slug": "data-league-summit-2",
+      "title": {
+        "tr": "Data League Summit",
+        "en": "Data League Summit"
+      },
+      "dateLabel": {
+        "tr": "26 MART 2026",
+        "en": "26 MART 2026"
+      },
+      "year": "2026",
+      "category": "konferans",
+      "categoryLabel": {
+        "tr": "ZİRVE",
+        "en": "ZİRVE"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/data-league-summit-2.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=data-league-summit-2",
+      "categoryColor": "rgb(175, 17, 199)"
+    },
+    {
+      "id": "veri-odakli-psikiyatrik-degerlendirme",
+      "slug": "veri-odakli-psikiyatrik-degerlendirme",
+      "title": {
+        "tr": "Veri Odaklı Psikiyatrik Değerlendirme'de Yeni Yaklaşımlar",
+        "en": "Veri Odaklı Psikiyatrik Değerlendirme'de Yeni Yaklaşımlar"
+      },
+      "dateLabel": {
+        "tr": "4 ARALIK 2025",
+        "en": "4 ARALIK 2025"
+      },
+      "year": "2025",
+      "category": "konferans",
+      "categoryLabel": {
+        "tr": "KONFERANS",
+        "en": "KONFERANS"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/veri-odakli-psikiyatrik-degerlendirme.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=veri-odakli-psikiyatrik-degerlendirme",
+      "categoryColor": "rgb(175, 17, 199)"
+    },
+    {
+      "id": "kicad-egitimi",
+      "slug": "kicad-egitimi",
+      "title": {
+        "tr": "KiCAD Eğitimi",
+        "en": "KiCAD Training"
+      },
+      "dateLabel": {
+        "tr": "YAKINDA",
+        "en": "COMING SOON"
+      },
+      "year": "",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "TRAINING"
+      },
+      "cover": "",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=kicad-egitimi",
+      "categoryColor": "rgb(4, 114, 132)"
+    },
+    {
+      "id": "ctf-aksami-2026",
+      "slug": "ctf-aksami-2026",
+      "title": {
+        "tr": "CTF Akşamı",
+        "en": "CTF Night"
+      },
+      "dateLabel": {
+        "tr": "YAKINDA",
+        "en": "COMING SOON"
+      },
+      "year": "",
+      "category": "duyuru",
+      "categoryLabel": {
+        "tr": "DUYURU",
+        "en": "ANNOUNCEMENT"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/ctf-aksami-2026.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=ctf-aksami-2026",
+      "categoryColor": "rgb(207, 18, 18)"
+    },
+    {
+      "id": "yz-sohbetleri-1",
+      "slug": "yz-sohbetleri-1",
+      "title": {
+        "tr": "Yapay Zeka Sohbetleri – 1",
+        "en": "AI Talks – 1"
+      },
+      "dateLabel": {
+        "tr": "YAKINDA",
+        "en": "COMING SOON"
+      },
+      "year": "",
+      "category": "duyuru",
+      "categoryLabel": {
+        "tr": "SÖYLEŞİ",
+        "en": "TALK"
+      },
+      "cover": "",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=yz-sohbetleri-1",
+      "categoryColor": "rgb(175, 17, 199)"
+    },
+    {
+      "id": "mekanik-egitimleri",
+      "slug": "mekanik-egitimleri",
+      "title": {
+        "tr": "Mekanik Eğitimleri",
+        "en": "Mechanics Trainings"
+      },
+      "dateLabel": {
+        "tr": "YAKINDA",
+        "en": "COMING SOON"
+      },
+      "year": "",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "TRAINING"
+      },
+      "cover": "",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mekanik-egitimleri",
+      "categoryColor": "rgb(144, 92, 6)"
+    },
+    {
+      "id": "e-safe-11-ikincilik",
+      "slug": "e-safe-11-ikincilik",
+      "title": {
+        "tr": "E-Safe 11. Siber Güvenlik Zirvesi'nde İkincilik",
+        "en": "2nd Place at E-Safe 11th Cybersecurity Summit"
+      },
+      "dateLabel": {
+        "tr": "4 KASIM 2026",
+        "en": "NOVEMBER 4, 2026"
+      },
+      "year": "2026",
+      "category": "odul",
+      "categoryLabel": {
+        "tr": "İKİNCİLİK",
+        "en": "2ND PLACE"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/e-safe-11-4.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=e-safe-11-ikincilik",
+      "categoryColor": "rgb(82, 104, 143)"
+    },
+    {
+      "id": "teknofest-26-pardus-birincilik",
+      "slug": "teknofest-26-pardus-birincilik",
+      "title": {
+        "tr": "TEKNOFEST 2026 Pardus Hata Yakalama ve Öneri Yarışması'nda Birincilik",
+        "en": "1st Place at TEKNOFEST 2026 Pardus Bug Hunting and Suggestion Competition"
+      },
+      "dateLabel": {
+        "tr": "TEKNOFEST 2026",
+        "en": "TEKNOFEST 2026"
+      },
+      "year": "2026",
+      "category": "odul",
+      "categoryLabel": {
+        "tr": "BİRİNCİLİK",
+        "en": "1ST PLACE"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/anadolu-penguenleri-2.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=teknofest-26-pardus-birincilik",
+      "categoryColor": "rgb(207, 18, 18)"
+    },
+    {
+      "id": "dataforge-26-birincilik",
+      "slug": "dataforge-26-birincilik",
+      "title": {
+        "tr": "DataForge'26'da Birincilik",
+        "en": "DataForge'26'da Birincilik"
+      },
+      "dateLabel": {
+        "tr": "DATAFORGE'26",
+        "en": "DATAFORGE'26"
+      },
+      "year": "",
+      "category": "odul",
+      "categoryLabel": {
+        "tr": "DERECE",
+        "en": "DERECE"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/dataforce1.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=dataforge-26-birincilik",
+      "categoryColor": "rgb(207, 18, 18)"
+    },
+    {
+      "id": "hackmetu-26-ikincilik",
+      "slug": "hackmetu-26-ikincilik",
+      "title": {
+        "tr": "HACKMETU'26'da İkincilik",
+        "en": "HACKMETU'26'da İkincilik"
+      },
+      "dateLabel": {
+        "tr": "HACKMETU'26",
+        "en": "HACKMETU'26"
+      },
+      "year": "",
+      "category": "odul",
+      "categoryLabel": {
+        "tr": "DERECE",
+        "en": "DERECE"
+      },
+      "cover": "https://test.gazisiber.org/data/trophies/hackmetu26/1772207544306.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=hackmetu-26-ikincilik",
+      "categoryColor": "rgb(207, 18, 18)"
+    },
+    {
+      "id": "udham-mansiyon-odulu",
+      "slug": "udham-mansiyon-odulu",
+      "title": {
+        "tr": "UDHAM Haberleşme Mansiyon Ödülü",
+        "en": "UDHAM Haberleşme Mansiyon Ödülü"
+      },
+      "dateLabel": {
+        "tr": "UDHAM 2053",
+        "en": "UDHAM 2053"
+      },
+      "year": "2053",
+      "category": "odul",
+      "categoryLabel": {
+        "tr": "MANSİYON",
+        "en": "MANSİYON"
+      },
+      "cover": "https://test.gazisiber.org/data/trophies/UDHAM/UDHAM_odul.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=udham-mansiyon-odulu",
+      "categoryColor": "rgb(144, 92, 6)"
+    },
+    {
+      "id": "e-safe-zirve-destegi",
+      "slug": "e-safe-zirve-destegi",
+      "title": {
+        "tr": "E-Safe Siber Güvenlik Zirvesi",
+        "en": "E-Safe Siber Güvenlik Zirvesi"
+      },
+      "dateLabel": {
+        "tr": "10. E-SAFE ZİRVESİ",
+        "en": "10. E-SAFE ZİRVESİ"
+      },
+      "year": "",
+      "category": "odul",
+      "categoryLabel": {
+        "tr": "DESTEK",
+        "en": "DESTEK"
+      },
+      "cover": "https://test.gazisiber.org/data/trophies/E-Safe/1771263595605.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=e-safe-zirve-destegi",
+      "categoryColor": "rgb(9, 110, 156)"
+    },
+    {
+      "id": "5g-konumlandirma-ozgun-yazilim-odulu",
+      "slug": "5g-konumlandirma-ozgun-yazilim-odulu",
+      "title": {
+        "tr": "5G Konumlandırma Yarışması",
+        "en": "5G Konumlandırma Yarışması"
+      },
+      "dateLabel": {
+        "tr": "9-10 AĞUSTOS 2025",
+        "en": "9-10 AĞUSTOS 2025"
+      },
+      "year": "2025",
+      "category": "odul",
+      "categoryLabel": {
+        "tr": "ÖDÜL",
+        "en": "ÖDÜL"
+      },
+      "cover": "https://test.gazisiber.org/data/trophies/5g-konumlandirma-yarismasi/5g_odul.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=5g-konumlandirma-ozgun-yazilim-odulu",
+      "categoryColor": "rgb(207, 18, 18)"
+    }
+  ],
+  "activityMap": {
+    "ekip-odevlendirme-mulakat-2026": {
+      "id": "ekip-odevlendirme-mulakat-2026",
+      "slug": "ekip-odevlendirme-mulakat-2026",
+      "title": {
+        "tr": "Ekip Ödevlendirme ve Mülakat Süreçleri",
+        "en": "Crew Assignment and Interview Processes"
+      },
+      "dateLabel": {
+        "tr": "EKİM 2026",
+        "en": "OCTOBER 2026"
+      },
+      "year": "2026",
+      "category": "duyuru",
+      "categoryLabel": {
+        "tr": "DUYURU",
+        "en": "ANNOUNCEMENT"
+      },
+      "cover": "",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=ekip-odevlendirme-mulakat-2026",
+      "categoryColor": "rgb(0, 103, 194)"
+    },
+    "mekanik-temel-araclar-egitimi": {
+      "id": "mekanik-temel-araclar-egitimi",
+      "slug": "mekanik-temel-araclar-egitimi",
+      "title": {
+        "tr": "Mekanik Temel Araçlar ve Uygulama İndirme Eğitimi",
+        "en": "Mechanics Basic Tools and Application Installation Training"
+      },
+      "dateLabel": {
+        "tr": "30 EKİM 2026",
+        "en": "OCTOBER 30, 2026"
+      },
+      "year": "2026",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "TRAINING"
+      },
+      "cover": "",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mekanik-temel-araclar-egitimi",
+      "categoryColor": "rgb(144, 92, 6)"
+    },
+    "mekanik-ilk-egitim": {
+      "id": "mekanik-ilk-egitim",
+      "slug": "mekanik-ilk-egitim",
+      "title": {
+        "tr": "Mekanik İlk Eğitim (Tanışma)",
+        "en": "Mechanics First Training (Introduction)"
+      },
+      "dateLabel": {
+        "tr": "22 EKİM 2026",
+        "en": "OCTOBER 22, 2026"
+      },
+      "year": "2026",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "TRAINING"
+      },
+      "cover": "",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mekanik-ilk-egitim",
+      "categoryColor": "rgb(144, 92, 6)"
+    },
+    "siber-egitimleri-2026": {
+      "id": "siber-egitimleri-2026",
+      "slug": "siber-egitimleri-2026",
+      "title": {
+        "tr": "Siber 101 Eğitimi",
+        "en": "Cybersecurity 101 Training"
+      },
+      "dateLabel": {
+        "tr": "16 EKİM 2026",
+        "en": "OCTOBER 16, 2026"
+      },
+      "year": "2026",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "TRAINING"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/siber-egitimleri-2026.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=siber-egitimleri-2026",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    "yz-101-egitimi": {
+      "id": "yz-101-egitimi",
+      "slug": "yz-101-egitimi",
+      "title": {
+        "tr": "Yapay Zeka 101 Eğitimi",
+        "en": "AI 101 Training"
+      },
+      "dateLabel": {
+        "tr": "15 EKİM 2026",
+        "en": "OCTOBER 15, 2026"
+      },
+      "year": "2026",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "TRAINING"
+      },
+      "cover": "",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=yz-101-egitimi",
+      "categoryColor": "rgb(175, 17, 199)"
+    },
+    "kde-dogum-gunu-partisi-2026": {
+      "id": "kde-dogum-gunu-partisi-2026",
+      "slug": "kde-dogum-gunu-partisi-2026",
+      "title": {
+        "tr": "KDE 30. Doğum Günü Kutlaması",
+        "en": "KDE 30th Birthday Celebration"
+      },
+      "dateLabel": {
+        "tr": "14 EKİM 2026 · 17.00",
+        "en": "OCTOBER 14, 2026 · 5 PM"
+      },
+      "year": "2026",
+      "category": "duyuru",
+      "categoryLabel": {
+        "tr": "KUTLAMA",
+        "en": "CELEBRATION"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/kde-30-dogum-gunu.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=kde-dogum-gunu-partisi-2026",
+      "categoryColor": "rgb(0, 103, 194)"
+    },
+    "linux-egitimleri-2026": {
+      "id": "linux-egitimleri-2026",
+      "slug": "linux-egitimleri-2026",
+      "title": {
+        "tr": "GNU/Linux Eğitimi",
+        "en": "GNU/Linux Training"
+      },
+      "dateLabel": {
+        "tr": "12 EKİM 2026",
+        "en": "OCTOBER 12, 2026"
+      },
+      "year": "2026",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "TRAINING"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/linux-egitimleri-2026.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=linux-egitimleri-2026",
+      "categoryColor": "rgb(173, 73, 4)"
+    },
+    "c-egitimleri-2026": {
+      "id": "c-egitimleri-2026",
+      "slug": "c-egitimleri-2026",
+      "title": {
+        "tr": "C Eğitimleri",
+        "en": "C Trainings"
+      },
+      "dateLabel": {
+        "tr": "6, 13, 20, 27 EKİM 2026",
+        "en": "OCTOBER 6, 13, 20, 27, 2026"
+      },
+      "year": "2026",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "TRAINING"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/c-egitimleri-2026.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=c-egitimleri-2026",
+      "categoryColor": "rgb(4, 114, 132)"
+    },
+    "stand-tanisma-gunleri-2026": {
+      "id": "stand-tanisma-gunleri-2026",
+      "slug": "stand-tanisma-gunleri-2026",
+      "title": {
+        "tr": "Stand Tanışma Günleri",
+        "en": "Stand Tanışma Günleri"
+      },
+      "dateLabel": {
+        "tr": "21 EYLÜL 2026",
+        "en": "21 EYLÜL 2026"
+      },
+      "year": "2026",
+      "category": "duyuru",
+      "categoryLabel": {
+        "tr": "TANIŞMA",
+        "en": "TANIŞMA"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/stand-tanisma-gunleri-2026.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=stand-tanisma-gunleri-2026",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    "tanisma-toplantisi-2026": {
+      "id": "tanisma-toplantisi-2026",
+      "slug": "tanisma-toplantisi-2026",
+      "title": {
+        "tr": "Tanışma Toplantısı",
+        "en": "Tanışma Toplantısı"
+      },
+      "dateLabel": {
+        "tr": "28 EYLÜL 2026",
+        "en": "28 EYLÜL 2026"
+      },
+      "year": "2026",
+      "category": "duyuru",
+      "categoryLabel": {
+        "tr": "TANIŞMA",
+        "en": "TANIŞMA"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/tanisma-toplantisi-2026.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=tanisma-toplantisi-2026",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    "ozgur-yazilim-kampi-2026": {
+      "id": "ozgur-yazilim-kampi-2026",
+      "slug": "ozgur-yazilim-kampi-2026",
+      "title": {
+        "tr": "Mustafa Akgül Özgür Yazılım Kampı",
+        "en": "Mustafa Akgül Özgür Yazılım Kampı"
+      },
+      "dateLabel": {
+        "tr": "21-30 AĞUSTOS 2026",
+        "en": "21-30 AĞUSTOS 2026"
+      },
+      "year": "2026",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "KAMP",
+        "en": "KAMP"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/ozgur-yazilim-kampi-2026-1.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=ozgur-yazilim-kampi-2026",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    "seconf-26": {
+      "id": "seconf-26",
+      "slug": "seconf-26",
+      "title": {
+        "tr": "SECONF'26",
+        "en": "SECONF'26"
+      },
+      "dateLabel": {
+        "tr": "2-4 MAYIS 2026",
+        "en": "2-4 MAYIS 2026"
+      },
+      "year": "2026",
+      "category": "konferans",
+      "categoryLabel": {
+        "tr": "ZİRVE",
+        "en": "ZİRVE"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/seconf26/seconf7.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=seconf-26",
+      "categoryColor": "rgb(0, 103, 194)"
+    },
+    "ankara-diplomasi-simulasyonu-2026": {
+      "id": "ankara-diplomasi-simulasyonu-2026",
+      "slug": "ankara-diplomasi-simulasyonu-2026",
+      "title": {
+        "tr": "Ankara Diplomasi Simülasyonu 2026",
+        "en": "Ankara Diplomasi Simülasyonu 2026"
+      },
+      "dateLabel": {
+        "tr": "16-18 MAYIS 2026",
+        "en": "16-18 MAYIS 2026"
+      },
+      "year": "2026",
+      "category": "konferans",
+      "categoryLabel": {
+        "tr": "SİMÜLASYON",
+        "en": "SİMÜLASYON"
+      },
+      "cover": "",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=ankara-diplomasi-simulasyonu-2026",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    "cyberrise-women-2026": {
+      "id": "cyberrise-women-2026",
+      "slug": "cyberrise-women-2026",
+      "title": {
+        "tr": "CyberRise Women 2026",
+        "en": "CyberRise Women 2026"
+      },
+      "dateLabel": {
+        "tr": "27 MART 2026",
+        "en": "27 MART 2026"
+      },
+      "year": "2026",
+      "category": "konferans",
+      "categoryLabel": {
+        "tr": "ZİRVE",
+        "en": "ZİRVE"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/cyberrise-women-26.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=cyberrise-women-2026",
+      "categoryColor": "rgb(175, 17, 199)"
+    },
+    "guvenli-internet-egitimi": {
+      "id": "guvenli-internet-egitimi",
+      "slug": "guvenli-internet-egitimi",
+      "title": {
+        "tr": "Güvenli İnternet Eğitimi",
+        "en": "Güvenli İnternet Eğitimi"
+      },
+      "dateLabel": {
+        "tr": "26 ŞUBAT 2026",
+        "en": "26 ŞUBAT 2026"
+      },
+      "year": "2026",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "EĞİTİM"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/guvenli-internet-egitimi.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=guvenli-internet-egitimi",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    "btk-iftar-programi": {
+      "id": "btk-iftar-programi",
+      "slug": "btk-iftar-programi",
+      "title": {
+        "tr": "BTK Ramazan İftar Programı",
+        "en": "BTK Ramazan İftar Programı"
+      },
+      "dateLabel": {
+        "tr": "25 ŞUBAT 2026",
+        "en": "25 ŞUBAT 2026"
+      },
+      "year": "2026",
+      "category": "duyuru",
+      "categoryLabel": {
+        "tr": "DUYURU",
+        "en": "DUYURU"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/btk-iftar.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=btk-iftar-programi",
+      "categoryColor": "rgb(11, 94, 229)"
+    },
+    "llm-101-webinar": {
+      "id": "llm-101-webinar",
+      "slug": "llm-101-webinar",
+      "title": {
+        "tr": "LLM 101 Eğitimi Webinar",
+        "en": "LLM 101 Eğitimi Webinar"
+      },
+      "dateLabel": {
+        "tr": "4 ŞUBAT 2026",
+        "en": "4 ŞUBAT 2026"
+      },
+      "year": "2026",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "EĞİTİM"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/llm-101.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=llm-101-webinar",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    "data-league-datathon": {
+      "id": "data-league-datathon",
+      "slug": "data-league-datathon",
+      "title": {
+        "tr": "Inter-University Data Summit & Datathon",
+        "en": "Inter-University Data Summit & Datathon"
+      },
+      "dateLabel": {
+        "tr": "20 ŞUBAT 2026",
+        "en": "20 ŞUBAT 2026"
+      },
+      "year": "2026",
+      "category": "duyuru",
+      "categoryLabel": {
+        "tr": "DATATHON",
+        "en": "DATATHON"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/data-league.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=data-league-datathon",
+      "categoryColor": "rgb(11, 94, 229)"
+    },
+    "siber-vatan-2026": {
+      "id": "siber-vatan-2026",
+      "slug": "siber-vatan-2026",
+      "title": {
+        "tr": "Siber Vatan 2026",
+        "en": "Siber Vatan 2026"
+      },
+      "dateLabel": {
+        "tr": "KASIM 2025 – 2026",
+        "en": "KASIM 2025 – 2026"
+      },
+      "year": "2025",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "PROGRAM",
+        "en": "PROGRAM"
+      },
+      "cover": "",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=siber-vatan-2026",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    "ozgur-yazilim-konferansi": {
+      "id": "ozgur-yazilim-konferansi",
+      "slug": "ozgur-yazilim-konferansi",
+      "title": {
+        "tr": "Özgür Yazılım Konferansı",
+        "en": "Özgür Yazılım Konferansı"
+      },
+      "dateLabel": {
+        "tr": "22 ARALIK 2025",
+        "en": "22 ARALIK 2025"
+      },
+      "year": "2025",
+      "category": "konferans",
+      "categoryLabel": {
+        "tr": "KONFERANS",
+        "en": "KONFERANS"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/ozgur-yazilim-konferansi.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=ozgur-yazilim-konferansi",
+      "categoryColor": "rgb(175, 17, 199)"
+    },
+    "tea-talk-battal-koc": {
+      "id": "tea-talk-battal-koc",
+      "slug": "tea-talk-battal-koc",
+      "title": {
+        "tr": "Tea & Talk: Battal Koç",
+        "en": "Tea & Talk: Battal Koç"
+      },
+      "dateLabel": {
+        "tr": "3 ARALIK 2025",
+        "en": "3 ARALIK 2025"
+      },
+      "year": "2025",
+      "category": "konferans",
+      "categoryLabel": {
+        "tr": "SÖYLEŞİ",
+        "en": "SÖYLEŞİ"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/tea-talk-battal-koc.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=tea-talk-battal-koc",
+      "categoryColor": "rgb(0, 103, 194)"
+    },
+    "tea-talk-kaan-can-yilmaz": {
+      "id": "tea-talk-kaan-can-yilmaz",
+      "slug": "tea-talk-kaan-can-yilmaz",
+      "title": {
+        "tr": "Tea & Talk: Kaan Can Yılmaz",
+        "en": "Tea & Talk: Kaan Can Yılmaz"
+      },
+      "dateLabel": {
+        "tr": "19 KASIM 2025",
+        "en": "19 KASIM 2025"
+      },
+      "year": "2025",
+      "category": "konferans",
+      "categoryLabel": {
+        "tr": "SÖYLEŞİ",
+        "en": "SÖYLEŞİ"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/tea-talk-kaan-can-yilmaz.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=tea-talk-kaan-can-yilmaz",
+      "categoryColor": "rgb(0, 103, 194)"
+    },
+    "c-programlama-egitimi": {
+      "id": "c-programlama-egitimi",
+      "slug": "c-programlama-egitimi",
+      "title": {
+        "tr": "C Programlama Eğitimi",
+        "en": "C Programlama Eğitimi"
+      },
+      "dateLabel": {
+        "tr": "7, 14, 21 EKİM 2025",
+        "en": "7, 14, 21 EKİM 2025"
+      },
+      "year": "2025",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "EĞİTİM"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/c-programlama-egitimi.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=c-programlama-egitimi",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    "java-programlama-egitimi": {
+      "id": "java-programlama-egitimi",
+      "slug": "java-programlama-egitimi",
+      "title": {
+        "tr": "Java Programlama Eğitimi",
+        "en": "Java Programlama Eğitimi"
+      },
+      "dateLabel": {
+        "tr": "9, 16, 23 EKİM 2025",
+        "en": "9, 16, 23 EKİM 2025"
+      },
+      "year": "2025",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "EĞİTİM"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/java-programlama-egitimi.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=java-programlama-egitimi",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    "sui-move-workshop": {
+      "id": "sui-move-workshop",
+      "slug": "sui-move-workshop",
+      "title": {
+        "tr": "Sui Move Workshop",
+        "en": "Sui Move Workshop"
+      },
+      "dateLabel": {
+        "tr": "1-2 ARALIK 2025",
+        "en": "1-2 ARALIK 2025"
+      },
+      "year": "2025",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "EĞİTİM"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/sui-move-workshop.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=sui-move-workshop",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    "solidworks-egitimi": {
+      "id": "solidworks-egitimi",
+      "slug": "solidworks-egitimi",
+      "title": {
+        "tr": "SolidWorks Eğitimi",
+        "en": "SolidWorks Eğitimi"
+      },
+      "dateLabel": {
+        "tr": "26 KASIM - 18 ARALIK 2025",
+        "en": "26 KASIM - 18 ARALIK 2025"
+      },
+      "year": "2025",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "EĞİTİM"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/solidworks-egitimi.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=solidworks-egitimi",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    "yazilim-ve-regulasyonlar": {
+      "id": "yazilim-ve-regulasyonlar",
+      "slug": "yazilim-ve-regulasyonlar",
+      "title": {
+        "tr": "Yazılım ve Regülasyonlar",
+        "en": "Yazılım ve Regülasyonlar"
+      },
+      "dateLabel": {
+        "tr": "10 EKİM 2025",
+        "en": "10 EKİM 2025"
+      },
+      "year": "2025",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "EĞİTİM"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/yazilim-ve-regulasyonlar.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=yazilim-ve-regulasyonlar",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    "mobil-101-egitimi": {
+      "id": "mobil-101-egitimi",
+      "slug": "mobil-101-egitimi",
+      "title": {
+        "tr": "Mobil 101 Eğitimi",
+        "en": "Mobil 101 Eğitimi"
+      },
+      "dateLabel": {
+        "tr": "27 NİSAN 2026",
+        "en": "27 NİSAN 2026"
+      },
+      "year": "2026",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "EĞİTİM"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/mobil-101-egitimi.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mobil-101-egitimi",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    "defensive-security-workshop": {
+      "id": "defensive-security-workshop",
+      "slug": "defensive-security-workshop",
+      "title": {
+        "tr": "Defensive Security Workshop",
+        "en": "Defensive Security Workshop"
+      },
+      "dateLabel": {
+        "tr": "16-23 ARALIK 2025",
+        "en": "16-23 ARALIK 2025"
+      },
+      "year": "2025",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "EĞİTİM"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/defensive-security-workshop.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=defensive-security-workshop",
+      "categoryColor": "rgb(10, 118, 83)"
+    },
+    "tech-security-summit-25": {
+      "id": "tech-security-summit-25",
+      "slug": "tech-security-summit-25",
+      "title": {
+        "tr": "Tech & Security Summit'25",
+        "en": "Tech & Security Summit'25"
+      },
+      "dateLabel": {
+        "tr": "14 ARALIK 2025",
+        "en": "14 ARALIK 2025"
+      },
+      "year": "2025",
+      "category": "konferans",
+      "categoryLabel": {
+        "tr": "ZİRVE",
+        "en": "ZİRVE"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/tech-security-summit-25.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=tech-security-summit-25",
+      "categoryColor": "rgb(175, 17, 199)"
+    },
+    "mobil-yazilim-gelistirme-sempozyumu": {
+      "id": "mobil-yazilim-gelistirme-sempozyumu",
+      "slug": "mobil-yazilim-gelistirme-sempozyumu",
+      "title": {
+        "tr": "Mobil Yazılım Geliştirme Sempozyumu",
+        "en": "Mobil Yazılım Geliştirme Sempozyumu"
+      },
+      "dateLabel": {
+        "tr": "19 ARALIK 2025",
+        "en": "19 ARALIK 2025"
+      },
+      "year": "2025",
+      "category": "konferans",
+      "categoryLabel": {
+        "tr": "SEMPOZYUM",
+        "en": "SEMPOZYUM"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/mobil-yazilim-gelistirme-sempozyumu.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mobil-yazilim-gelistirme-sempozyumu",
+      "categoryColor": "rgb(175, 17, 199)"
+    },
+    "data-league-summit-2": {
+      "id": "data-league-summit-2",
+      "slug": "data-league-summit-2",
+      "title": {
+        "tr": "Data League Summit",
+        "en": "Data League Summit"
+      },
+      "dateLabel": {
+        "tr": "26 MART 2026",
+        "en": "26 MART 2026"
+      },
+      "year": "2026",
+      "category": "konferans",
+      "categoryLabel": {
+        "tr": "ZİRVE",
+        "en": "ZİRVE"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/data-league-summit-2.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=data-league-summit-2",
+      "categoryColor": "rgb(175, 17, 199)"
+    },
+    "veri-odakli-psikiyatrik-degerlendirme": {
+      "id": "veri-odakli-psikiyatrik-degerlendirme",
+      "slug": "veri-odakli-psikiyatrik-degerlendirme",
+      "title": {
+        "tr": "Veri Odaklı Psikiyatrik Değerlendirme'de Yeni Yaklaşımlar",
+        "en": "Veri Odaklı Psikiyatrik Değerlendirme'de Yeni Yaklaşımlar"
+      },
+      "dateLabel": {
+        "tr": "4 ARALIK 2025",
+        "en": "4 ARALIK 2025"
+      },
+      "year": "2025",
+      "category": "konferans",
+      "categoryLabel": {
+        "tr": "KONFERANS",
+        "en": "KONFERANS"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/veri-odakli-psikiyatrik-degerlendirme.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=veri-odakli-psikiyatrik-degerlendirme",
+      "categoryColor": "rgb(175, 17, 199)"
+    },
+    "kicad-egitimi": {
+      "id": "kicad-egitimi",
+      "slug": "kicad-egitimi",
+      "title": {
+        "tr": "KiCAD Eğitimi",
+        "en": "KiCAD Training"
+      },
+      "dateLabel": {
+        "tr": "YAKINDA",
+        "en": "COMING SOON"
+      },
+      "year": "",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "TRAINING"
+      },
+      "cover": "",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=kicad-egitimi",
+      "categoryColor": "rgb(4, 114, 132)"
+    },
+    "ctf-aksami-2026": {
+      "id": "ctf-aksami-2026",
+      "slug": "ctf-aksami-2026",
+      "title": {
+        "tr": "CTF Akşamı",
+        "en": "CTF Night"
+      },
+      "dateLabel": {
+        "tr": "YAKINDA",
+        "en": "COMING SOON"
+      },
+      "year": "",
+      "category": "duyuru",
+      "categoryLabel": {
+        "tr": "DUYURU",
+        "en": "ANNOUNCEMENT"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/ctf-aksami-2026.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=ctf-aksami-2026",
+      "categoryColor": "rgb(207, 18, 18)"
+    },
+    "yz-sohbetleri-1": {
+      "id": "yz-sohbetleri-1",
+      "slug": "yz-sohbetleri-1",
+      "title": {
+        "tr": "Yapay Zeka Sohbetleri – 1",
+        "en": "AI Talks – 1"
+      },
+      "dateLabel": {
+        "tr": "YAKINDA",
+        "en": "COMING SOON"
+      },
+      "year": "",
+      "category": "duyuru",
+      "categoryLabel": {
+        "tr": "SÖYLEŞİ",
+        "en": "TALK"
+      },
+      "cover": "",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=yz-sohbetleri-1",
+      "categoryColor": "rgb(175, 17, 199)"
+    },
+    "mekanik-egitimleri": {
+      "id": "mekanik-egitimleri",
+      "slug": "mekanik-egitimleri",
+      "title": {
+        "tr": "Mekanik Eğitimleri",
+        "en": "Mechanics Trainings"
+      },
+      "dateLabel": {
+        "tr": "YAKINDA",
+        "en": "COMING SOON"
+      },
+      "year": "",
+      "category": "egitim",
+      "categoryLabel": {
+        "tr": "EĞİTİM",
+        "en": "TRAINING"
+      },
+      "cover": "",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mekanik-egitimleri",
+      "categoryColor": "rgb(144, 92, 6)"
+    },
+    "e-safe-11-ikincilik": {
+      "id": "e-safe-11-ikincilik",
+      "slug": "e-safe-11-ikincilik",
+      "title": {
+        "tr": "E-Safe 11. Siber Güvenlik Zirvesi'nde İkincilik",
+        "en": "2nd Place at E-Safe 11th Cybersecurity Summit"
+      },
+      "dateLabel": {
+        "tr": "4 KASIM 2026",
+        "en": "NOVEMBER 4, 2026"
+      },
+      "year": "2026",
+      "category": "odul",
+      "categoryLabel": {
+        "tr": "İKİNCİLİK",
+        "en": "2ND PLACE"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/e-safe-11-4.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=e-safe-11-ikincilik",
+      "categoryColor": "rgb(82, 104, 143)"
+    },
+    "teknofest-26-pardus-birincilik": {
+      "id": "teknofest-26-pardus-birincilik",
+      "slug": "teknofest-26-pardus-birincilik",
+      "title": {
+        "tr": "TEKNOFEST 2026 Pardus Hata Yakalama ve Öneri Yarışması'nda Birincilik",
+        "en": "1st Place at TEKNOFEST 2026 Pardus Bug Hunting and Suggestion Competition"
+      },
+      "dateLabel": {
+        "tr": "TEKNOFEST 2026",
+        "en": "TEKNOFEST 2026"
+      },
+      "year": "2026",
+      "category": "odul",
+      "categoryLabel": {
+        "tr": "BİRİNCİLİK",
+        "en": "1ST PLACE"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/anadolu-penguenleri-2.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=teknofest-26-pardus-birincilik",
+      "categoryColor": "rgb(207, 18, 18)"
+    },
+    "dataforge-26-birincilik": {
+      "id": "dataforge-26-birincilik",
+      "slug": "dataforge-26-birincilik",
+      "title": {
+        "tr": "DataForge'26'da Birincilik",
+        "en": "DataForge'26'da Birincilik"
+      },
+      "dateLabel": {
+        "tr": "DATAFORGE'26",
+        "en": "DATAFORGE'26"
+      },
+      "year": "",
+      "category": "odul",
+      "categoryLabel": {
+        "tr": "DERECE",
+        "en": "DERECE"
+      },
+      "cover": "https://test.gazisiber.org/assets/images/events/dataforce1.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=dataforge-26-birincilik",
+      "categoryColor": "rgb(207, 18, 18)"
+    },
+    "hackmetu-26-ikincilik": {
+      "id": "hackmetu-26-ikincilik",
+      "slug": "hackmetu-26-ikincilik",
+      "title": {
+        "tr": "HACKMETU'26'da İkincilik",
+        "en": "HACKMETU'26'da İkincilik"
+      },
+      "dateLabel": {
+        "tr": "HACKMETU'26",
+        "en": "HACKMETU'26"
+      },
+      "year": "",
+      "category": "odul",
+      "categoryLabel": {
+        "tr": "DERECE",
+        "en": "DERECE"
+      },
+      "cover": "https://test.gazisiber.org/data/trophies/hackmetu26/1772207544306.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=hackmetu-26-ikincilik",
+      "categoryColor": "rgb(207, 18, 18)"
+    },
+    "udham-mansiyon-odulu": {
+      "id": "udham-mansiyon-odulu",
+      "slug": "udham-mansiyon-odulu",
+      "title": {
+        "tr": "UDHAM Haberleşme Mansiyon Ödülü",
+        "en": "UDHAM Haberleşme Mansiyon Ödülü"
+      },
+      "dateLabel": {
+        "tr": "UDHAM 2053",
+        "en": "UDHAM 2053"
+      },
+      "year": "2053",
+      "category": "odul",
+      "categoryLabel": {
+        "tr": "MANSİYON",
+        "en": "MANSİYON"
+      },
+      "cover": "https://test.gazisiber.org/data/trophies/UDHAM/UDHAM_odul.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=udham-mansiyon-odulu",
+      "categoryColor": "rgb(144, 92, 6)"
+    },
+    "e-safe-zirve-destegi": {
+      "id": "e-safe-zirve-destegi",
+      "slug": "e-safe-zirve-destegi",
+      "title": {
+        "tr": "E-Safe Siber Güvenlik Zirvesi",
+        "en": "E-Safe Siber Güvenlik Zirvesi"
+      },
+      "dateLabel": {
+        "tr": "10. E-SAFE ZİRVESİ",
+        "en": "10. E-SAFE ZİRVESİ"
+      },
+      "year": "",
+      "category": "odul",
+      "categoryLabel": {
+        "tr": "DESTEK",
+        "en": "DESTEK"
+      },
+      "cover": "https://test.gazisiber.org/data/trophies/E-Safe/1771263595605.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=e-safe-zirve-destegi",
+      "categoryColor": "rgb(9, 110, 156)"
+    },
+    "5g-konumlandirma-ozgun-yazilim-odulu": {
+      "id": "5g-konumlandirma-ozgun-yazilim-odulu",
+      "slug": "5g-konumlandirma-ozgun-yazilim-odulu",
+      "title": {
+        "tr": "5G Konumlandırma Yarışması",
+        "en": "5G Konumlandırma Yarışması"
+      },
+      "dateLabel": {
+        "tr": "9-10 AĞUSTOS 2025",
+        "en": "9-10 AĞUSTOS 2025"
+      },
+      "year": "2025",
+      "category": "odul",
+      "categoryLabel": {
+        "tr": "ÖDÜL",
+        "en": "ÖDÜL"
+      },
+      "cover": "https://test.gazisiber.org/data/trophies/5g-konumlandirma-yarismasi/5g_odul.webp",
+      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=5g-konumlandirma-ozgun-yazilim-odulu",
+      "categoryColor": "rgb(207, 18, 18)"
+    }
+  }
+}

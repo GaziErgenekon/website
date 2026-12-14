@@ -1,10 +1,30 @@
-@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+@import "./fonts.css";
 @import "tailwindcss";
 
 /* @custom-variant dark (&:where(.dark, .dark *)); */
 
 @theme {
+  @keyframes custom-enter {
+    0% {
+      opacity: 0;
+      transform: translateY(-20px) scale(0.9);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  @keyframes custom-leave {
+    0% {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+    100% {
+      opacity: 0;
+      transform: translateY(-20px) scale(0.9);
+    }
+  }
   @keyframes nav-start {
     0% {
       transform: translateY(-100%);
@@ -51,6 +71,8 @@
   --animate-nav-animate: nav-start 0.4s ease ;
   --animate-text-shadow: text-shadow 0.4s ease ;
   --animate-nav-exit: nav-exit 0.4s ease ;
+  --animate-custom-enter: custom-enter 0.4s cubic-bezier(0.21, 1.02, 0.73, 1) forwards ;
+  --animate-custom-leave: custom-leave 0.4s cubic-bezier(0.06, 0.71, 0.55, 1) forwards ;
 
   --breakpoint-xs: 400px;
   --breakpoint-xls: 550px;
@@ -88,14 +110,14 @@
   }
 
   body {
-    @apply bg-background font-exo text-foreground transition-colors;
+    @apply bg-background font-exo text-foreground transition-colors overflow-x-hidden;
   }
 
   html{
     scroll-behavior: smooth;
   }
   .container {
-    @apply max-sm:px-[var(--container-padding)] mx-auto max-sm:!max-w-full
+    @apply mx-auto w-full px-[var(--container-padding)] sm:px-6 lg:px-8 max-sm:!max-w-full;
   }
 }
 
@@ -203,4 +225,9 @@
   .text-gradient-br {
     @apply bg-gradient-to-br text-transparent bg-clip-text;
   }
+}
+
+/* Harita iframe'lerini koyu temaya yaklaştırır. */
+.dark-map-filter {
+  filter: invert(0.92) hue-rotate(180deg) saturate(0.75) brightness(0.92);
 }
