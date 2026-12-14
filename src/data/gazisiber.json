@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-13T22:53:48.377Z",
+  "generatedAt": "2026-12-14T20:27:02.156Z",
   "source": "https://test.gazisiber.org",
-  "hash": "556fd182ee35",
-  "count": 65,
+  "hash": "f90f432023e6",
+  "count": 113,
   "origins": {
     "people": "remote",
     "events": "remote"
@@ -160,15 +160,16 @@
       ]
     },
     {
-      "id": "ahmet-turan-tasdelen",
-      "slug": "ahmet-turan-tasdelen",
-      "name": "Ahmet Turan Taşdelen",
-      "image": "https://test.gazisiber.org/assets/images/ekip/ahmet-turan-tasdelen.webp",
-      "linkedin": "",
+      "id": "ahmet-eren-kaplan",
+      "slug": "ahmet-eren-kaplan",
+      "name": "Ahmet Eren Kaplan",
+      "image": "https://test.gazisiber.org/assets/images/ekip/ahmet-eren-kaplan.webp",
+      "linkedin": "https://www.linkedin.com/in/eren-kaplan-978510372",
       "status": "active",
       "modalRole": null,
       "visible": true,
       "groups": [
+        "team",
         "unit"
       ],
       "positions": [
@@ -181,6 +182,109 @@
           "title": {
             "tr": "Birim Üyesi",
             "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "ahmet-turan-tasdelen",
+      "slug": "ahmet-turan-tasdelen",
+      "name": "Ahmet Turan Taşdelen",
+      "image": "https://test.gazisiber.org/assets/images/ekip/ahmet-turan-tasdelen.webp",
+      "linkedin": "https://www.linkedin.com/in/ahmet-turan-ta%C5%9Fdelen-a6b96a383?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "ahmet-yasin-aktas",
+      "slug": "ahmet-yasin-aktas",
+      "name": "Ahmet Yasin Aktaş",
+      "image": "https://test.gazisiber.org/assets/images/ekip/ahmet-yasin-aktas.webp",
+      "linkedin": "https://www.linkedin.com/in/ahmet-yasin-akta%C5%9F-696a953b5/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
           },
           "period": "2026-2027",
           "current": true
@@ -200,18 +304,32 @@
       "modalRole": null,
       "visible": true,
       "groups": [
+        "team",
         "unit"
       ],
       "positions": [
         {
           "orgType": "unit",
           "org": {
-            "tr": "Sponsorluk ve Finans",
-            "en": "Sponsorship & Finance"
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
           },
           "title": {
             "tr": "Birim Üyesi",
             "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
           },
           "period": "2026-2027",
           "current": true
@@ -338,23 +456,37 @@
       "slug": "alperen-mert-can",
       "name": "Alperen Mert Can",
       "image": "https://test.gazisiber.org/assets/images/ekip/alperen-mert-can.webp",
-      "linkedin": "https://linkedin.com/in/alperenmertcan/",
+      "linkedin": "https://www.linkedin.com/in/alperenmertcan?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       "status": "active",
       "modalRole": null,
       "visible": true,
       "groups": [
+        "team",
         "unit"
       ],
       "positions": [
         {
           "orgType": "unit",
           "org": {
-            "tr": "Evrak ve Raporlama",
-            "en": "Documentation & Reporting"
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
           },
           "title": {
             "tr": "Birim Üyesi",
             "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
           },
           "period": "2026-2027",
           "current": true
@@ -365,8 +497,98 @@
       "activityDetails": []
     },
     {
-      "id": "ayse-naz-unver",
-      "slug": "ayse-naz-unver",
+      "id": "arda-tonka",
+      "slug": "arda-tonka",
+      "name": "Arda Tonka",
+      "image": "https://test.gazisiber.org/assets/images/ekip/arda-tonka.webp",
+      "linkedin": "https://www.linkedin.com/in/arda-yiğit-tonka-38aba2395?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "aslihan-elif-akturan",
+      "slug": "aslihan-elif-akturan",
+      "name": "Aslıhan Elif Akturan",
+      "image": "https://test.gazisiber.org/assets/images/ekip/aslihan-elif-akturan.webp",
+      "linkedin": "https://www.linkedin.com/in/aslıhan-elif-akturan-0b19a6389?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "ayse-unver",
+      "slug": "ayse-unver",
       "name": "Ayşe Naz Ünver",
       "image": "https://test.gazisiber.org/assets/images/ekip/ayse-unver.webp",
       "linkedin": "https://www.linkedin.com/in/ay%C5%9Fe-%C3%BCnver-530596378?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
@@ -374,34 +596,33 @@
       "modalRole": null,
       "visible": true,
       "groups": [
-        "community",
         "leadership",
-        "management",
+        "team",
         "unit"
       ],
       "positions": [
         {
-          "orgType": "community",
+          "orgType": "unit",
           "org": {
-            "tr": "Topluluk Yönetimi",
-            "en": "Community Leadership"
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
           },
           "title": {
-            "tr": "Tasarım ve Sosyal Medya Birim Başkanı",
-            "en": "Tasarım ve Sosyal Medya Unit Head"
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
           },
           "period": "2026-2027",
           "current": true
         },
         {
-          "orgType": "unit",
+          "orgType": "team",
           "org": {
-            "tr": "Tasarım ve Sosyal Medya",
-            "en": "Design & Social Media"
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
           },
           "title": {
-            "tr": "Birim Başkanı",
-            "en": "Unit Head"
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
           },
           "period": "2026-2027",
           "current": true
@@ -421,7 +642,8 @@
       "modalRole": null,
       "visible": true,
       "groups": [
-        "team"
+        "team",
+        "unit"
       ],
       "positions": [
         {
@@ -433,6 +655,19 @@
           "title": {
             "tr": "Ekip Üyesi",
             "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
           },
           "period": "2026-2027",
           "current": true
@@ -483,18 +718,32 @@
       "modalRole": null,
       "visible": true,
       "groups": [
+        "team",
         "unit"
       ],
       "positions": [
         {
           "orgType": "unit",
           "org": {
-            "tr": "Tanıtım ve Etkinlik",
-            "en": "Promotion & Events"
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
           },
           "title": {
             "tr": "Birim Üyesi",
             "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
           },
           "period": "2026-2027",
           "current": true
@@ -509,23 +758,37 @@
       "slug": "batincan-yurtoglu",
       "name": "Batıncan Yurtoğlu",
       "image": "https://test.gazisiber.org/assets/images/ekip/batincan-yurtoglu.webp",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/batincanyurtoglu",
       "status": "active",
       "modalRole": null,
       "visible": true,
       "groups": [
+        "team",
         "unit"
       ],
       "positions": [
         {
           "orgType": "unit",
           "org": {
-            "tr": "Tasarım ve Sosyal Medya",
-            "en": "Design & Social Media"
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
           },
           "title": {
             "tr": "Birim Üyesi",
             "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
           },
           "period": "2026-2027",
           "current": true
@@ -716,46 +979,16 @@
       ]
     },
     {
-      "id": "bensu-ogut",
-      "slug": "bensu-ogut",
-      "name": "Bensu Öğüt",
-      "image": "https://test.gazisiber.org/assets/images/ekip/bensu-ogut.webp",
-      "linkedin": "https://www.linkedin.com/in/bensu-%C3%B6%C4%9F%C3%BCt-177424369/",
+      "id": "begum-sezgin",
+      "slug": "begum-sezgin",
+      "name": "Begüm Sezgin",
+      "image": "https://test.gazisiber.org/assets/images/ekip/begum-sezgin.webp",
+      "linkedin": "https://www.linkedin.com/in/beg%C3%BCm-sezgin-000ba5439?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
       "status": "active",
       "modalRole": null,
       "visible": true,
       "groups": [
-        "unit"
-      ],
-      "positions": [
-        {
-          "orgType": "unit",
-          "org": {
-            "tr": "Sponsorluk ve Finans",
-            "en": "Sponsorship & Finance"
-          },
-          "title": {
-            "tr": "Birim Üyesi",
-            "en": "Unit Member"
-          },
-          "period": "2026-2027",
-          "current": true
-        }
-      ],
-      "projects": [],
-      "activities": [],
-      "activityDetails": []
-    },
-    {
-      "id": "bilal-ayas",
-      "slug": "bilal-ayas",
-      "name": "Bilal Ayaş",
-      "image": "https://test.gazisiber.org/assets/images/ekip/bilal-ayas.webp",
-      "linkedin": "",
-      "status": "active",
-      "modalRole": null,
-      "visible": true,
-      "groups": [
+        "team",
         "unit"
       ],
       "positions": [
@@ -771,6 +1004,392 @@
           },
           "period": "2026-2027",
           "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Özgür Yazılım ve Linux",
+            "en": "Libre Software & Linux"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "bensu-ogut",
+      "slug": "bensu-ogut",
+      "name": "Bensu Öğüt",
+      "image": "https://test.gazisiber.org/assets/images/ekip/bensu-ogut.webp",
+      "linkedin": "https://www.linkedin.com/in/bensu-öğüt-177424369",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "berat-kartal",
+      "slug": "berat-kartal",
+      "name": "Berat Kartal",
+      "image": "https://test.gazisiber.org/assets/images/ekip/berat-kartal.webp",
+      "linkedin": "https://www.linkedin.com/in/berat-kartal-809231389?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "bilal-ayas",
+      "slug": "bilal-ayas",
+      "name": "Bilal Ayaş",
+      "image": "https://test.gazisiber.org/assets/images/ekip/bilal-ayas.webp",
+      "linkedin": "https://www.linkedin.com/in/bilal-ayas/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "bilge-kagan-arifogullari",
+      "slug": "bilge-kagan-arifogullari",
+      "name": "Bilge Kağan Arifoğulları",
+      "image": "https://test.gazisiber.org/assets/images/ekip/bilge-kagan-arifogullari.webp",
+      "linkedin": "https://www.linkedin.com/in/bilge-kagan-arifogullari/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "cemal-tarik-tekin",
+      "slug": "cemal-tarik-tekin",
+      "name": "Cemal Tarık Tekin",
+      "image": "https://test.gazisiber.org/assets/images/ekip/cemal-tarik-tekin.webp",
+      "linkedin": "https://www.linkedin.com/in/cemal-tarık-tekin-53543b398",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Özgür Yazılım ve Linux",
+            "en": "Libre Software & Linux"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "cemil-karaca",
+      "slug": "cemil-karaca",
+      "name": "Cemil Karaca",
+      "image": "https://test.gazisiber.org/assets/images/ekip/cemil-karaca.webp",
+      "linkedin": "https://www.linkedin.com/in/cemil-karaca-b83215324",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "davut-sipahi",
+      "slug": "davut-sipahi",
+      "name": "Davut Sipahi",
+      "image": "https://test.gazisiber.org/assets/images/ekip/davut-sipahi.webp",
+      "linkedin": "https://www.linkedin.com/in/davut-sipahi-3b4711419?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "defne-denizoglu",
+      "slug": "defne-denizoglu",
+      "name": "Defne Denizoğlu",
+      "image": "https://test.gazisiber.org/assets/images/ekip/defne-denizoglu.webp",
+      "linkedin": "https://www.linkedin.com/in/defne-denizo%C4%9Flu-196ba0378?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
         }
       ],
       "projects": [],
@@ -782,7 +1401,7 @@
       "slug": "deniz-topcuoglu",
       "name": "Deniz Topçuoğlu",
       "image": "https://test.gazisiber.org/assets/images/ekip/deniz-topcuoglu.webp",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/topcuogly",
       "status": "active",
       "modalRole": null,
       "visible": true,
@@ -817,6 +1436,19 @@
           },
           "period": "2026-2027",
           "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
         }
       ],
       "projects": [],
@@ -845,6 +1477,186 @@
           "url": "https://test.gazisiber.org/etkinlik-detay.html?id=linux-egitimleri-2026"
         }
       ]
+    },
+    {
+      "id": "dilanur-sinem-karagoz",
+      "slug": "dilanur-sinem-karagoz",
+      "name": "Dilanur Sinem Karagöz",
+      "image": "https://test.gazisiber.org/assets/images/ekip/dilanur-sinem-karagoz.webp",
+      "linkedin": "https://www.linkedin.com/in/dilanur-sinem-karagöz-98b951388?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "dorukhan-cirakman",
+      "slug": "dorukhan-cirakman",
+      "name": "Dorukhan Çırakman",
+      "image": "https://test.gazisiber.org/assets/images/ekip/dorukhan-cirakman.webp",
+      "linkedin": "https://www.linkedin.com/in/dorukhan-%C3%A7%C4%B1rakman-07b602301?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "duriye-ikbal-yasar",
+      "slug": "duriye-ikbal-yasar",
+      "name": "Düriye İkbal Yaşar",
+      "image": "https://test.gazisiber.org/assets/images/ekip/duriye-ikbal-yasar.webp",
+      "linkedin": "https://www.linkedin.com/in/düriye-ikbal-yaşar-7bb150416?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "ebrar-bozkurt",
+      "slug": "ebrar-bozkurt",
+      "name": "Ebrar Bozkurt",
+      "image": "https://test.gazisiber.org/assets/images/ekip/ebrar-bozkurt.webp",
+      "linkedin": "https://www.linkedin.com/in/ebrar-bozkurt-15974843b",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Özgür Yazılım ve Linux",
+            "en": "Libre Software & Linux"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
     },
     {
       "id": "edip-hazuri",
@@ -937,6 +1749,51 @@
       ]
     },
     {
+      "id": "efe-turkut",
+      "slug": "efe-turkut",
+      "name": "Efe Turkut",
+      "image": "https://test.gazisiber.org/assets/images/ekip/efe-turkut.webp",
+      "linkedin": "https://www.linkedin.com/in/efe-turkut-927233366?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
       "id": "elif-berra-baylar",
       "slug": "elif-berra-baylar",
       "name": "Elif Berra Baylar",
@@ -946,18 +1803,212 @@
       "modalRole": null,
       "visible": true,
       "groups": [
+        "team",
         "unit"
       ],
       "positions": [
         {
           "orgType": "unit",
           "org": {
-            "tr": "Tanıtım ve Etkinlik",
-            "en": "Promotion & Events"
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
           },
           "title": {
             "tr": "Birim Üyesi",
             "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "elif-nisa-yagmur",
+      "slug": "elif-nisa-yagmur",
+      "name": "Elif Nisa Yağmur",
+      "image": "https://test.gazisiber.org/assets/images/ekip/elif-nisa-yagmur.webp",
+      "linkedin": "",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "emir-duman",
+      "slug": "emir-duman",
+      "name": "Emir Duman",
+      "image": "https://test.gazisiber.org/assets/images/ekip/emir-duman.webp",
+      "linkedin": "https://www.linkedin.com/in/emir-duman-b36532456",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "emirhan-senturk",
+      "slug": "emirhan-senturk",
+      "name": "Emirhan Şentürk",
+      "image": "https://test.gazisiber.org/assets/images/ekip/emirhan-senturk.webp",
+      "linkedin": "https://www.linkedin.com/in/emirhan-şentürk-0246133b4?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "enes-bunsuz",
+      "slug": "enes-bunsuz",
+      "name": "Enes Bunsuz",
+      "image": "https://test.gazisiber.org/assets/images/ekip/enes-bunsuz.webp",
+      "linkedin": "https://www.linkedin.com/in/enes-bunsuz-37aabb2a4?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
           },
           "period": "2026-2027",
           "current": true
@@ -989,6 +2040,51 @@
           "title": {
             "tr": "Birim Üyesi",
             "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "esra-erkan",
+      "slug": "esra-erkan",
+      "name": "Esra Erkan",
+      "image": "https://test.gazisiber.org/assets/images/ekip/esra-erkan.webp",
+      "linkedin": "https://www.linkedin.com/in/esra-erkan-288345399?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
           },
           "period": "2026-2027",
           "current": true
@@ -1091,7 +2187,8 @@
       "modalRole": null,
       "visible": true,
       "groups": [
-        "team"
+        "team",
+        "unit"
       ],
       "positions": [
         {
@@ -1099,6 +2196,109 @@
           "org": {
             "tr": "Yapay Zeka",
             "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "furkan-camcioglu",
+      "slug": "furkan-camcioglu",
+      "name": "Furkan Camcıoğlu",
+      "image": "https://test.gazisiber.org/assets/images/ekip/furkan-camcioglu.webp",
+      "linkedin": "https://www.linkedin.com/in/furkan-camcioglu/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "furkan-ferdi-isman",
+      "slug": "furkan-ferdi-isman",
+      "name": "Furkan Ferdi İşman",
+      "image": "https://test.gazisiber.org/assets/images/ekip/furkan-ferdi-isman.webp",
+      "linkedin": "https://www.linkedin.com/in/furkan-ferdi-işman-b45878428?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
           },
           "title": {
             "tr": "Ekip Üyesi",
@@ -1190,27 +2390,266 @@
       ]
     },
     {
-      "id": "havva-betul-barut",
-      "slug": "havva-betul-barut",
-      "name": "Havva Betül Barut",
-      "image": "https://test.gazisiber.org/assets/images/ekip/havva-betul-barut.webp",
-      "linkedin": "",
+      "id": "hamdi-kucuk",
+      "slug": "hamdi-kucuk",
+      "name": "Hamdi Küçük",
+      "image": "https://test.gazisiber.org/assets/images/ekip/hamdi-kucuk.webp",
+      "linkedin": "https://www.linkedin.com/in/hamdi-küçük-01a988380?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       "status": "active",
       "modalRole": null,
       "visible": true,
       "groups": [
+        "team",
         "unit"
       ],
       "positions": [
         {
           "orgType": "unit",
           "org": {
-            "tr": "Tasarım ve Sosyal Medya",
-            "en": "Design & Social Media"
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
           },
           "title": {
             "tr": "Birim Üyesi",
             "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "harun-rasit-mertoglu",
+      "slug": "harun-rasit-mertoglu",
+      "name": "Harun Raşit Mertoğlu",
+      "image": "https://test.gazisiber.org/assets/images/ekip/harun-rasit-mertoglu.webp",
+      "linkedin": "https://www.linkedin.com/in/harunrasitmertoglu/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "havva-betul-barut",
+      "slug": "havva-betul-barut",
+      "name": "Havva Betül Barut",
+      "image": "https://test.gazisiber.org/assets/images/ekip/havva-betul-barut.webp",
+      "linkedin": "https://www.linkedin.com/in/havva-betül-barut-11254a444?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "huseyin-sonmez",
+      "slug": "huseyin-sonmez",
+      "name": "Hüseyin Sönmez",
+      "image": "https://test.gazisiber.org/assets/images/ekip/huseyin-sonmez.webp",
+      "linkedin": "https://www.linkedin.com/in/h%C3%BCseyin-s%C3%B6nmez-139a61434?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "irem-onder",
+      "slug": "irem-onder",
+      "name": "İrem Önder",
+      "image": "https://test.gazisiber.org/assets/images/ekip/irem-onder.webp",
+      "linkedin": "https://www.linkedin.com/in/irem-%C3%B6nder-960a52293/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "ismail-ustunol",
+      "slug": "ismail-ustunol",
+      "name": "İsmail Üstünol",
+      "image": "https://test.gazisiber.org/assets/images/ekip/ismail-ustunol.webp",
+      "linkedin": "https://www.linkedin.com/in/ismail-%C3%BCst%C3%BCnol-17a630295?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
           },
           "period": "2026-2027",
           "current": true
@@ -1383,6 +2822,64 @@
       ]
     },
     {
+      "id": "mehmet-emir-yilmaz",
+      "slug": "mehmet-emir-yilmaz",
+      "name": "Mehmet Emir Yılmaz",
+      "image": "https://test.gazisiber.org/assets/images/ekip/mehmet-emir-yilmaz.webp",
+      "linkedin": "https://www.linkedin.com/in/mehmet-emir-yılmaz-609bba373",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
       "id": "mehmet-eren-iskender",
       "slug": "mehmet-eren-iskender",
       "name": "Mehmet Eren İskender",
@@ -1445,6 +2942,51 @@
       "activityDetails": []
     },
     {
+      "id": "melike-erkocoglu",
+      "slug": "melike-erkocoglu",
+      "name": "Melike Erkoçoğlu",
+      "image": "https://test.gazisiber.org/assets/images/ekip/melike-erkocoglu.webp",
+      "linkedin": "https://www.linkedin.com/in/melike-erko%C3%A7o%C4%9Flu-8609643a6?trk=contact-info",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
       "id": "mert-yigit",
       "slug": "mert-yigit",
       "name": "Mert Yiğit",
@@ -1482,6 +3024,51 @@
           "title": {
             "tr": "Birim Başkanı",
             "en": "Unit Head"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "merve-han",
+      "slug": "merve-han",
+      "name": "Merve Han",
+      "image": "https://test.gazisiber.org/assets/images/ekip/merve-han.webp",
+      "linkedin": "https://www.linkedin.com/in/merve-han-a99258304/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
           },
           "period": "2026-2027",
           "current": true
@@ -1634,11 +3221,56 @@
       ]
     },
     {
+      "id": "muhammed-kurhan",
+      "slug": "muhammed-kurhan",
+      "name": "Muhammed Kurhan",
+      "image": "https://test.gazisiber.org/assets/images/ekip/muhammed-kurhan.webp",
+      "linkedin": "https://www.linkedin.com/in/muhammed-kurhan-b55927350?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Özgür Yazılım ve Linux",
+            "en": "Libre Software & Linux"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
       "id": "murat-yalcin",
       "slug": "murat-yalcin",
       "name": "Murat Yalçın",
       "image": "https://test.gazisiber.org/assets/images/ekip/murat-yalcin.webp",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/murat-yalçın-a294ba32b",
       "status": "active",
       "modalRole": null,
       "visible": true,
@@ -1687,6 +3319,19 @@
           },
           "period": "2025-2026",
           "current": false
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
         }
       ],
       "projects": [],
@@ -1715,6 +3360,51 @@
           "url": "https://test.gazisiber.org/etkinlik-detay.html?id=teknofest-26-pardus-birincilik"
         }
       ]
+    },
+    {
+      "id": "mustafa-cevik",
+      "slug": "mustafa-cevik",
+      "name": "Mustafa Çevik",
+      "image": "https://test.gazisiber.org/assets/images/ekip/mustafa-cevik.webp",
+      "linkedin": "https://www.linkedin.com/in/mustafa-mert-cevik-23902b363/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Özgür Yazılım ve Linux",
+            "en": "Libre Software & Linux"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
     },
     {
       "id": "nehir-darici",
@@ -1754,6 +3444,186 @@
           "title": {
             "tr": "Birim Başkanı",
             "en": "Unit Head"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "nisa-avsar",
+      "slug": "nisa-avsar",
+      "name": "Nisa Avşar",
+      "image": "https://test.gazisiber.org/assets/images/ekip/nisa-avsar.webp",
+      "linkedin": "https://www.linkedin.com/in/nisa-av%C5%9Far-609a8a340?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "nurefsan-gormez",
+      "slug": "nurefsan-gormez",
+      "name": "Nurefşan Görmez",
+      "image": "https://test.gazisiber.org/assets/images/ekip/nurefsan-gormez.webp",
+      "linkedin": "https://www.linkedin.com/in/nuref%C5%9Fan-g%C3%B6rmez-31188533b/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "oguz-gulec",
+      "slug": "oguz-gulec",
+      "name": "Oğuz Güleç",
+      "image": "https://test.gazisiber.org/assets/images/ekip/oguz-gulec.webp",
+      "linkedin": "https://www.linkedin.com/in/oğuz-güleç-a21805355/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "ozkan-simsek",
+      "slug": "ozkan-simsek",
+      "name": "Özkan Şimşek",
+      "image": "https://test.gazisiber.org/assets/images/ekip/ozkan-simsek.webp",
+      "linkedin": "https://www.linkedin.com/in/ozkan-simsek?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
           },
           "period": "2026-2027",
           "current": true
@@ -1851,27 +3721,86 @@
       "activityDetails": []
     },
     {
-      "id": "ruveyda-mumcu",
-      "slug": "ruveyda-mumcu",
-      "name": "Rüveyda Mumcu",
-      "image": "https://test.gazisiber.org/assets/images/ekip/ruveyda-mumcu.webp",
-      "linkedin": "",
+      "id": "resul-kekis",
+      "slug": "resul-kekis",
+      "name": "Resul Kekiş",
+      "image": "https://test.gazisiber.org/assets/images/ekip/resul-kekis.webp",
+      "linkedin": "https://www.linkedin.com/in/resul-kekil-bb15a63a0?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
       "status": "active",
       "modalRole": null,
       "visible": true,
       "groups": [
+        "team",
         "unit"
       ],
       "positions": [
         {
           "orgType": "unit",
           "org": {
-            "tr": "Evrak ve Raporlama",
-            "en": "Documentation & Reporting"
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
           },
           "title": {
             "tr": "Birim Üyesi",
             "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "ruveyda-mumcu",
+      "slug": "ruveyda-mumcu",
+      "name": "Rüveyda Mumcu",
+      "image": "https://test.gazisiber.org/assets/images/ekip/ruveyda-mumcu.webp",
+      "linkedin": "https://www.linkedin.com/in/rüveyda-m-013793378?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Özgür Yazılım ve Linux",
+            "en": "Libre Software & Linux"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
           },
           "period": "2026-2027",
           "current": true
@@ -1886,11 +3815,12 @@
       "slug": "salih-yigit-olmez",
       "name": "Salih Yiğit Ölmez",
       "image": "https://test.gazisiber.org/assets/images/ekip/salih-yigit-olmez.webp",
-      "linkedin": "https://www.linkedin.com/in/salih-yi%C4%9Fit-%C3%B6lmez-815333322",
+      "linkedin": "https://www.linkedin.com/in/salih-yi%C4%9Fit-%C3%B6lmez-815333322/",
       "status": "active",
       "modalRole": null,
       "visible": true,
       "groups": [
+        "team",
         "unit"
       ],
       "positions": [
@@ -1903,6 +3833,19 @@
           "title": {
             "tr": "Birim Üyesi",
             "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
           },
           "period": "2026-2027",
           "current": true
@@ -1936,46 +3879,16 @@
       ]
     },
     {
-      "id": "seyda-nur-karabayir",
-      "slug": "seyda-nur-karabayir",
-      "name": "Seyda Nur Karabayır",
-      "image": "https://test.gazisiber.org/assets/images/ekip/seyda-nur-karabayir.webp",
-      "linkedin": "https://www.linkedin.com/in/seyda-nur-karabay%C4%B1r-7758743b6/",
+      "id": "selma-nur-sabirlar",
+      "slug": "selma-nur-sabirlar",
+      "name": "Selma Nur Sabırlar",
+      "image": "https://test.gazisiber.org/assets/images/ekip/selma-nur-sabirlar.webp",
+      "linkedin": "https://www.linkedin.com/in/selma-nur-sab%C4%B1rlar-1b9b3b41a/?lipi=urn%3Ali%3Apage%3Ap_mwlite_feed%3B1EyWLFe4SCyktmUlurOJxg%3D%3D",
       "status": "active",
       "modalRole": null,
       "visible": true,
       "groups": [
-        "unit"
-      ],
-      "positions": [
-        {
-          "orgType": "unit",
-          "org": {
-            "tr": "Tanıtım ve Etkinlik",
-            "en": "Promotion & Events"
-          },
-          "title": {
-            "tr": "Birim Üyesi",
-            "en": "Unit Member"
-          },
-          "period": "2026-2027",
-          "current": true
-        }
-      ],
-      "projects": [],
-      "activities": [],
-      "activityDetails": []
-    },
-    {
-      "id": "talha-avci",
-      "slug": "talha-avci",
-      "name": "Talha Avcı",
-      "image": "https://test.gazisiber.org/assets/images/ekip/talha-avci.webp",
-      "linkedin": "",
-      "status": "active",
-      "modalRole": null,
-      "visible": true,
-      "groups": [
+        "team",
         "unit"
       ],
       "positions": [
@@ -1991,6 +3904,154 @@
           },
           "period": "2026-2027",
           "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "serhat-sezgin",
+      "slug": "serhat-sezgin",
+      "name": "Serhat Sezgin",
+      "image": "https://test.gazisiber.org/assets/images/ekip/serhat-sezgin.webp",
+      "linkedin": "https://www.linkedin.com/in/serhat-sezgin-853b93387",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "seyda-nur-karabayir",
+      "slug": "seyda-nur-karabayir",
+      "name": "Seyda Nur Karabayır",
+      "image": "https://test.gazisiber.org/assets/images/ekip/seyda-nur-karabayir.webp",
+      "linkedin": "https://www.linkedin.com/in/seyda-nur-karabay%C4%B1r-7758743b6/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "talha-avci",
+      "slug": "talha-avci",
+      "name": "Talha Avcı",
+      "image": "https://test.gazisiber.org/assets/images/ekip/talha-avci.webp",
+      "linkedin": "https://www.linkedin.com/in/talha-avc%C4%B1-b46265434/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Özgür Yazılım ve Linux",
+            "en": "Libre Software & Linux"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
         }
       ],
       "projects": [],
@@ -2002,23 +4063,37 @@
       "slug": "tuana-naz-isik",
       "name": "Tuana Naz Işık",
       "image": "https://test.gazisiber.org/assets/images/ekip/tuana-naz-isik.webp",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/tuana-naz-i%C5%9F%C4%B1k-92177b388?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
       "status": "active",
       "modalRole": null,
       "visible": true,
       "groups": [
+        "team",
         "unit"
       ],
       "positions": [
         {
           "orgType": "unit",
           "org": {
-            "tr": "Tasarım ve Sosyal Medya",
-            "en": "Design & Social Media"
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
           },
           "title": {
             "tr": "Birim Üyesi",
             "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
           },
           "period": "2026-2027",
           "current": true
@@ -2033,7 +4108,7 @@
       "slug": "umit-dogan",
       "name": "Ümit Doğan",
       "image": "https://test.gazisiber.org/assets/images/ekip/umit-dogan.webp",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/umitdogan33",
       "status": "active",
       "modalRole": {
         "tr": "Birim işlerinden sorumlu Birim Başkan Yardımcısı",
@@ -2042,6 +4117,7 @@
       "visible": true,
       "groups": [
         "management",
+        "team",
         "unit"
       ],
       "positions": [
@@ -2057,6 +4133,77 @@
           },
           "period": "2026-2027",
           "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Özgür Yazılım ve Linux",
+            "en": "Libre Software & Linux"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "veysel-kayra-kurnaz",
+      "slug": "veysel-kayra-kurnaz",
+      "name": "Veysel Kayra Kurnaz",
+      "image": "https://test.gazisiber.org/assets/images/ekip/veysel-kayra-kurnaz.webp",
+      "linkedin": "https://www.linkedin.com/in/veysel-kayra-kurnaz-531467443?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
         }
       ],
       "projects": [],
@@ -2068,7 +4215,7 @@
       "slug": "yagiz-alp-durur",
       "name": "Yağız Alp Durur",
       "image": "https://test.gazisiber.org/assets/images/ekip/yagiz-alp-durur.webp",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/yağız-alp-durur-634977289/",
       "status": "active",
       "modalRole": null,
       "visible": true,
@@ -2154,6 +4301,51 @@
       ]
     },
     {
+      "id": "yigit-efe-bulut",
+      "slug": "yigit-efe-bulut",
+      "name": "Yiğit Efe Bulut",
+      "image": "https://test.gazisiber.org/assets/images/ekip/yigit-efe-bulut.webp",
+      "linkedin": "https://www.linkedin.com/in/yi%C4%9Fit-efe-bulut-b01841317",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
       "id": "yigit-kaya",
       "slug": "yigit-kaya",
       "name": "Yiğit Kaya",
@@ -2175,6 +4367,51 @@
           "title": {
             "tr": "Birim Üyesi",
             "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "yunus-emre-sofuoglu",
+      "slug": "yunus-emre-sofuoglu",
+      "name": "Yunus Emre Sofuoğlu",
+      "image": "https://test.gazisiber.org/assets/images/ekip/yunus-emre-sofuoglu.webp",
+      "linkedin": "https://www.linkedin.com/in/yunus-emre-sofuo%C4%9Flu-a724871a2/",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
           },
           "period": "2026-2027",
           "current": true
@@ -2302,43 +4539,267 @@
       ]
     },
     {
-      "id": "zeynep-saltik",
-      "slug": "zeynep-saltik",
-      "name": "Zeynep Saltık",
-      "image": "https://test.gazisiber.org/assets/images/ekip/zeynep-saltik.webp",
-      "linkedin": "https://www.linkedin.com/in/zeynepsalt%C4%B1k",
+      "id": "zehra-zeren-bekci",
+      "slug": "zehra-zeren-bekci",
+      "name": "Zehra Zeren Bekci",
+      "image": "https://test.gazisiber.org/assets/images/ekip/zehra-zeren-bekci.webp",
+      "linkedin": "https://www.linkedin.com/in/zehra-zeren-bekci-1288a0426",
       "status": "active",
       "modalRole": null,
       "visible": true,
       "groups": [
-        "community",
-        "leadership",
-        "management",
+        "team",
         "unit"
       ],
       "positions": [
         {
-          "orgType": "community",
+          "orgType": "unit",
           "org": {
-            "tr": "Topluluk Yönetimi",
-            "en": "Community Leadership"
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
           },
           "title": {
-            "tr": "Tanıtım ve Etkinlik Birim Başkanı",
-            "en": "Tanıtım ve Etkinlik Unit Head"
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
           },
           "period": "2026-2027",
           "current": true
         },
         {
-          "orgType": "unit",
+          "orgType": "team",
           "org": {
-            "tr": "Tanıtım ve Etkinlik",
-            "en": "Promotion & Events"
+            "tr": "Mekanik",
+            "en": "Mechanical"
           },
           "title": {
-            "tr": "Birim Başkanı",
-            "en": "Unit Head"
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "zeren-sisman",
+      "slug": "zeren-sisman",
+      "name": "Zeren Şişman",
+      "image": "",
+      "linkedin": "https://www.linkedin.com/in/zeren-sisman-b1634b444",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "zeynep-karatug",
+      "slug": "zeynep-karatug",
+      "name": "Zeynep Karatuğ",
+      "image": "",
+      "linkedin": "https://www.linkedin.com/in/zeynep-karatuğ",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Mekanik",
+            "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "zeynep-nisa-zaim",
+      "slug": "zeynep-nisa-zaim",
+      "name": "Zeynep Nisa Zaim",
+      "image": "https://test.gazisiber.org/assets/images/ekip/zeynep-nisa-zaim.webp",
+      "linkedin": "https://www.linkedin.com/in/zeynep-nisa-z-81b863362?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "zeynep-saltik",
+      "slug": "zeynep-saltik",
+      "name": "Zeynep Saltık",
+      "image": "https://test.gazisiber.org/assets/images/ekip/zeynep-saltik.webp",
+      "linkedin": "https://www.linkedin.com/in/zeynepsalt%C4%B1k?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "leadership",
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Yapay Zeka",
+            "en": "Artificial Intelligence"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "zuleyha-kucuktoka",
+      "slug": "zuleyha-kucuktoka",
+      "name": "Züleyha Küçüktoka",
+      "image": "https://test.gazisiber.org/assets/images/ekip/zuleyha-kucuktoka.webp",
+      "linkedin": "https://www.linkedin.com/in/züleyha-küçüktoka-92522b389?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Eğitim ve AR-GE",
+            "en": "Education & R&D"
+          },
+          "title": {
+            "tr": "Birim Üyesi",
+            "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
           },
           "period": "2026-2027",
           "current": true
