@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T22:14:47.725Z",
+  "generatedAt": "2026-12-14T23:12:06.613Z",
   "source": "https://test.gazisiber.org",
-  "hash": "7dd88ce744f8",
-  "count": 114,
+  "hash": "8404fa599771",
+  "count": 115,
   "origins": {
     "people": "remote",
     "events": "remote"
@@ -4287,6 +4287,56 @@
           "url": "https://test.gazisiber.org/etkinlik-detay.html?id=udham-mansiyon-odulu"
         }
       ]
+    },
+    {
+      "id": "betul-doruk",
+      "slug": "betul-doruk",
+      "name": "Betül Doruk",
+      "image": "https://test.gazisiber.org/assets/images/ekip/betul-doruk.webp",
+      "linkedin": "https://www.linkedin.com/in/bet%C3%BCl-doruk-59828529a/",
+      "status": "alumni",
+      "modalRole": {
+        "tr": "Evrak ve Raporlama Birim Başkanı",
+        "en": "Head of Documentation & Reporting"
+      },
+      "visible": true,
+      "groups": [
+        "alumni",
+        "community",
+        "management",
+        "unit"
+      ],
+      "positions": [
+        {
+          "orgType": "unit",
+          "org": {
+            "tr": "Evrak ve Raporlama",
+            "en": "Documentation & Reporting"
+          },
+          "title": {
+            "tr": "Birim Başkanı",
+            "en": "Unit Head"
+          },
+          "period": "2025-2026",
+          "current": false
+        },
+        {
+          "orgType": "community",
+          "org": {
+            "tr": "GaziSiber",
+            "en": "GaziSiber"
+          },
+          "title": {
+            "tr": "Emektar",
+            "en": "Veteran"
+          },
+          "period": "",
+          "current": false
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
     },
     {
       "id": "burak-cayir",
