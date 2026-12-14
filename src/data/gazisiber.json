@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T20:46:49.260Z",
+  "generatedAt": "2026-12-14T21:05:24.344Z",
   "source": "https://test.gazisiber.org",
-  "hash": "c89a6f16eb9a",
+  "hash": "a63a67eafe58",
   "count": 113,
   "origins": {
     "people": "remote",
@@ -59,19 +59,6 @@
           "title": {
             "tr": "Proje Yürütücüsü",
             "en": "Project Lead"
-          },
-          "period": "2026-2027",
-          "current": true
-        },
-        {
-          "orgType": "team",
-          "org": {
-            "tr": "Özgür Yazılım ve Linux",
-            "en": "Libre Software & Linux"
-          },
-          "title": {
-            "tr": "Ekip Yönetimi",
-            "en": "Crew Management"
           },
           "period": "2026-2027",
           "current": true
@@ -336,8 +323,8 @@
             "en": "Libre Software & Linux"
           },
           "title": {
-            "tr": "Ekip Üyesi",
-            "en": "Crew Member"
+            "tr": "Ekip Yönetimi",
+            "en": "Crew Management"
           },
           "period": "2026-2027",
           "current": true
