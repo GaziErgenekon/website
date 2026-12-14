@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T21:05:24.344Z",
+  "generatedAt": "2026-12-14T21:10:18.551Z",
   "source": "https://test.gazisiber.org",
-  "hash": "a63a67eafe58",
+  "hash": "7945008599b7",
   "count": 113,
   "origins": {
     "people": "remote",
@@ -3756,7 +3756,10 @@
       "image": "https://test.gazisiber.org/assets/images/ekip/yunus-erdem-ergul.webp",
       "linkedin": "https://www.linkedin.com/in/yunus-erdem-erg%C3%BCl-8b20b4331/",
       "status": "active",
-      "modalRole": null,
+      "modalRole": {
+        "tr": "Yönetim Adam",
+        "en": "Yönetim Adam"
+      },
       "visible": true,
       "groups": [
         "competition",
