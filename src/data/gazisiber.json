@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T21:57:24.211Z",
+  "generatedAt": "2026-12-14T22:14:47.725Z",
   "source": "https://test.gazisiber.org",
-  "hash": "f49b5bdc15bb",
-  "count": 113,
+  "hash": "7dd88ce744f8",
+  "count": 114,
   "origins": {
     "people": "remote",
     "events": "remote"
@@ -3990,6 +3990,37 @@
           "org": {
             "tr": "Mekanik",
             "en": "Mechanical"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        }
+      ],
+      "projects": [],
+      "activities": [],
+      "activityDetails": []
+    },
+    {
+      "id": "zeynep-morgil",
+      "slug": "zeynep-morgil",
+      "name": "Zeynep Morgil",
+      "image": "https://test.gazisiber.org/assets/images/ekip/zeynep-morgil.webp",
+      "linkedin": "https://www.linkedin.com/in/zeynep-morgil-65a516389",
+      "status": "active",
+      "modalRole": null,
+      "visible": true,
+      "groups": [
+        "team"
+      ],
+      "positions": [
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Elektronik ve Gömülü",
+            "en": "Electronics & Embedded"
           },
           "title": {
             "tr": "Ekip Üyesi",
