@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T21:10:18.551Z",
+  "generatedAt": "2026-12-14T21:57:24.211Z",
   "source": "https://test.gazisiber.org",
-  "hash": "7945008599b7",
+  "hash": "f49b5bdc15bb",
   "count": 113,
   "origins": {
     "people": "remote",
@@ -1820,6 +1820,19 @@
           },
           "period": "2025-2026",
           "current": false
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
+          },
+          "period": "2026-2027",
+          "current": true
         }
       ],
       "projects": [],
@@ -2466,6 +2479,7 @@
       "modalRole": null,
       "visible": true,
       "groups": [
+        "team",
         "unit"
       ],
       "positions": [
@@ -2478,6 +2492,19 @@
           "title": {
             "tr": "Birim Üyesi",
             "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
           },
           "period": "2026-2027",
           "current": true
@@ -3111,6 +3138,7 @@
       "modalRole": null,
       "visible": true,
       "groups": [
+        "team",
         "unit"
       ],
       "positions": [
@@ -3123,6 +3151,19 @@
           "title": {
             "tr": "Birim Üyesi",
             "en": "Unit Member"
+          },
+          "period": "2026-2027",
+          "current": true
+        },
+        {
+          "orgType": "team",
+          "org": {
+            "tr": "Siber Güvenlik",
+            "en": "Cybersecurity"
+          },
+          "title": {
+            "tr": "Ekip Üyesi",
+            "en": "Crew Member"
           },
           "period": "2026-2027",
           "current": true
