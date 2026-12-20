@@ -104,7 +104,7 @@ const Ekibimiz = () => {
           >
             {t("team.captains")}
           </h2>
-          <div className="mx-auto grid max-w-2xl grid-cols-1 gap-4 sm:gap-6 md:grid-cols-2">
+          <div className="mx-auto grid max-w-5xl grid-cols-1 gap-4 sm:gap-6 md:grid-cols-3">
             {teamStructure.leadership.map((person) => (
               <PersonCard
                 key={person.id}

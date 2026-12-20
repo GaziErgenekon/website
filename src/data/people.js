@@ -9,6 +9,10 @@ export const ROLES = {
   mechanical: { tr: "Mekanik Mühendisi", en: "Mechanical Engineer" },
   electronics: { tr: "Elektronik Mühendisi", en: "Electronics Engineer" },
   hssCaptain: { tr: "HSS Takım Kaptanı", en: "HSS Team Captain" },
+  modelUyduCaptain: {
+    tr: "Model Uydu Kaptanı",
+    en: "Model Satellite Captain",
+  },
   hssCoordinator: { tr: "HSS Koordinatörü", en: "HSS Coordinator" },
   hssSoftwareCaptain: {
     tr: "HSS Yazılım Takımı Kaptanı",
@@ -67,6 +71,19 @@ export const people = [
       position(HSS, ROLES.electronicsEmbedded),
     ],
     projects: [{ slug: "burkay", role: ROLES.electronicsEmbedded }],
+    activities: [],
+  },
+  {
+    id: "deniz-topcuoglu",
+    slug: "deniz-topcuoglu",
+    name: "Deniz TOPÇUOĞLU",
+    image: asset("/uyeler_images/deniz_topcuoglu.webp"),
+    linkedin: "https://www.linkedin.com/in/topcuogly",
+    status: "active",
+    visible: true,
+    groups: ["leadership"],
+    positions: [position(ERGENEKON, ROLES.modelUyduCaptain)],
+    projects: [],
     activities: [],
   },
   {
@@ -412,7 +429,11 @@ export const peopleBySlug = Object.fromEntries(
 const pick = (ids) => ids.map((id) => peopleById[id]).filter(Boolean);
 
 export const teamStructure = {
-  leadership: pick(["aliperk-sandikci", "mehmet-asaf-akdogan"]),
+  leadership: pick([
+    "aliperk-sandikci",
+    "mehmet-asaf-akdogan",
+    "deniz-topcuoglu",
+  ]),
   managementBoard: pick([
     "abdullah-zeynel",
     "edip-hazuri",
