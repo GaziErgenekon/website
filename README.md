@@ -50,7 +50,7 @@ npm run preview  # build önizleme
 ### Gazisiber kişi verisi
 
 Kişi modalları, Ergenekon ekibinin yanı sıra Gazisiber'deki görevleri ve
-faaliyetleri de gösterir. Veri, `test.gazisiber.org` üzerinden çekilip
+faaliyetleri de gösterir. Veri, `gazisiber.org` üzerinden çekilip
 `src/data/gazisiber.json` içine snapshot olarak alınır; site çalışma anında
 harici JavaScript çalıştırmaz.
 
@@ -58,7 +58,7 @@ harici JavaScript çalıştırmaz.
 npm run sync:gazisiber   # /api/people.json -> snapshot
 ```
 
-- `src/data/gazisiber.json` — üretilen veri (şu an 66 kişi, 44 faaliyet)
+- `src/data/gazisiber.json` — üretilen veri (şu an 115 kişi, 44 faaliyet)
 - `src/data/gazisiber.js` — eşleştirme/API katmanı
 - `scripts/sync-gazisiber-people.mjs` — API'den snapshot üreten sync script'i
 
