@@ -81,7 +81,7 @@ export const people = [
     linkedin: "https://www.linkedin.com/in/topcuogly",
     status: "active",
     visible: true,
-    groups: ["leadership"],
+    groups: ["model-uydu"],
     positions: [position(ERGENEKON, ROLES.modelUyduCaptain)],
     projects: [],
     activities: [],
@@ -429,11 +429,7 @@ export const peopleBySlug = Object.fromEntries(
 const pick = (ids) => ids.map((id) => peopleById[id]).filter(Boolean);
 
 export const teamStructure = {
-  leadership: pick([
-    "aliperk-sandikci",
-    "mehmet-asaf-akdogan",
-    "deniz-topcuoglu",
-  ]),
+  leadership: pick(["aliperk-sandikci", "mehmet-asaf-akdogan"]),
   managementBoard: pick([
     "abdullah-zeynel",
     "edip-hazuri",
@@ -449,6 +445,7 @@ export const teamStructure = {
     "mehmet-asaf-akdogan",
     "yagiz-alp-durur",
   ]),
+  modelUyduTeam: pick(["deniz-topcuoglu"]),
   alumniBoard: pick([
     "yigit-demirbag",
     "tolga-demirel",
@@ -491,8 +488,7 @@ export const competitionTeams = [
     id: "model-uydu",
     name: "Model Uydu",
     fullName: { tr: "Model Uydu", en: "Model Satellite" },
-    active: false,
-    comingSoon: true,
+    active: true,
   },
   {
     id: "elektronik-harp",

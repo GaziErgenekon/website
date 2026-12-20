@@ -8,10 +8,14 @@ import {
 import PersonCard from "../components/team/PersonCard";
 import PersonModal from "../components/team/PersonModal";
 import CompetitionTeams from "../components/team/CompetitionTeams";
-import HssSection from "../components/team/HssSection";
+import CompetitionTeamSection from "../components/team/CompetitionTeamSection";
 import useDocumentMeta from "../hooks/useDocumentMeta";
 import { useLanguage } from "../i18n/LanguageContext";
-import { peopleBySlug, teamStructure } from "../constants";
+import {
+  competitionTeams,
+  peopleBySlug,
+  teamStructure,
+} from "../constants";
 import { getGazisiberStats } from "../data/gazisiber";
 
 const getPersonFromSlug = (slug) =>
@@ -30,16 +34,27 @@ const Ekibimiz = () => {
   const [selected, setSelected] = useState(() =>
     getPersonFromSlug(personSlug),
   );
-  const [hssOpen, setHssOpen] = useState(
-    () => hash === "#celikkubbe-hss",
-  );
+  const [openTeamId, setOpenTeamId] = useState(() => {
+    const hashId = hash.replace(/^#/, "");
+    return competitionTeams.some(
+      (team) => team.active && team.id === hashId,
+    )
+      ? hashId
+      : null;
+  });
 
   useEffect(() => {
     setSelected(getPersonFromSlug(personSlug));
   }, [personSlug]);
 
   useEffect(() => {
-    if (hash === "#celikkubbe-hss") setHssOpen(true);
+    const hashId = hash.replace(/^#/, "");
+    if (
+      hashId &&
+      competitionTeams.some((team) => team.active && team.id === hashId)
+    ) {
+      setOpenTeamId(hashId);
+    }
   }, [hash]);
 
   const updateUyeParam = (slug) => {
@@ -65,18 +80,18 @@ const Ekibimiz = () => {
     updateUyeParam(null);
   };
 
-  const handleCloseHss = () => {
-    setHssOpen(false);
+  const handleCloseTeam = () => {
+    setOpenTeamId(null);
   };
 
-  const handleToggleHss = () => {
-    const next = !hssOpen;
-    setHssOpen(next);
+  const handleToggleTeam = (teamId) => {
+    const next = openTeamId === teamId ? null : teamId;
+    setOpenTeamId(next);
 
     if (next) {
       window.setTimeout(() => {
         document
-          .getElementById("celikkubbe-hss")
+          .getElementById(teamId)
           ?.scrollIntoView({ behavior: "smooth", block: "start" });
       }, 80);
     }
@@ -104,7 +119,7 @@ const Ekibimiz = () => {
           >
             {t("team.captains")}
           </h2>
-          <div className="mx-auto grid max-w-5xl grid-cols-1 gap-4 sm:gap-6 md:grid-cols-3">
+          <div className="mx-auto grid max-w-2xl grid-cols-1 gap-4 sm:gap-6 md:grid-cols-2">
             {teamStructure.leadership.map((person) => (
               <PersonCard
                 key={person.id}
@@ -157,13 +172,22 @@ const Ekibimiz = () => {
           </div>
         </section>
 
-        <CompetitionTeams hssOpen={hssOpen} onToggleHss={handleToggleHss} />
-
-        <HssSection
-          open={hssOpen}
-          onClose={handleCloseHss}
-          onOpenPerson={handleOpenPerson}
+        <CompetitionTeams
+          openTeamId={openTeamId}
+          onToggleTeam={handleToggleTeam}
         />
+
+        {competitionTeams
+          .filter((team) => team.active)
+          .map((team) => (
+            <CompetitionTeamSection
+              key={team.id}
+              team={team}
+              open={openTeamId === team.id}
+              onClose={handleCloseTeam}
+              onOpenPerson={handleOpenPerson}
+            />
+          ))}
 
         <section className="mt-12 grid gap-4 sm:mt-20 sm:grid-cols-2">
           <Link

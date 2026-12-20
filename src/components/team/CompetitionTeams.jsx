@@ -4,8 +4,8 @@ import { competitionTeams } from "../../constants";
 import { useLanguage } from "../../i18n/LanguageContext";
 import { cn } from "../../libs/utils";
 
-const CompetitionTeams = ({ hssOpen, onToggleHss }) => {
-  const { t } = useLanguage();
+const CompetitionTeams = ({ openTeamId, onToggleTeam }) => {
+  const { t, tx } = useLanguage();
 
   return (
     <section
@@ -28,28 +28,28 @@ const CompetitionTeams = ({ hssOpen, onToggleHss }) => {
             <button
               key={team.id}
               type="button"
-              onClick={onToggleHss}
-              aria-expanded={hssOpen}
-              aria-controls="celikkubbe-hss"
-              aria-describedby="hss-fullname-tooltip"
+              onClick={() => onToggleTeam(team.id)}
+              aria-expanded={openTeamId === team.id}
+              aria-controls={team.id}
+              aria-describedby={`${team.id}-fullname-tooltip`}
               className={cn(
                 "group relative w-full rounded-xl border bg-radial-[at_50%_0%] p-4 text-left transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50",
-                hssOpen
+                openTeamId === team.id
                   ? "border-primary/60 from-primary/20 via-primary/5 to-transparent inset-shadow-sm inset-shadow-primary/20"
                   : "border-primary/25 from-primary/10 via-primary/5 to-transparent hover:border-primary/60",
               )}
             >
               <span
-                id="hss-fullname-tooltip"
+                id={`${team.id}-fullname-tooltip`}
                 role="tooltip"
                 className="pointer-events-none absolute bottom-full left-1/2 z-20 mb-2 hidden w-max max-w-[240px] -translate-x-1/2 rounded-lg border border-secondary/20 bg-background px-3 py-2 text-center text-xs font-medium text-foreground/80 opacity-0 shadow-xl transition-opacity duration-200 group-hover:opacity-100 group-focus-visible:opacity-100 sm:block"
               >
-                {t("team.hssFullName")}
+                {tx(team.fullName)}
               </span>
 
               <div className="flex items-start justify-between gap-2">
                 <h3 className="text-base font-bold text-foreground sm:text-lg">
-                  Çelikkubbe HSS
+                  {team.name}
                 </h3>
                 <span className="shrink-0 rounded-full border border-success/30 bg-success/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-success">
                   {t("team.active")}
@@ -57,7 +57,7 @@ const CompetitionTeams = ({ hssOpen, onToggleHss }) => {
               </div>
 
               <p className="mt-1.5 text-[11px] leading-snug text-foreground/50 sm:hidden">
-                {t("team.hssFullName")}
+                {tx(team.fullName)}
               </p>
 
               <div className="mt-3 flex justify-end">
@@ -66,7 +66,7 @@ const CompetitionTeams = ({ hssOpen, onToggleHss }) => {
                   aria-hidden="true"
                   className={cn(
                     "text-primary/70 transition-transform duration-300",
-                    hssOpen && "rotate-180",
+                    openTeamId === team.id && "rotate-180",
                   )}
                 />
               </div>
@@ -94,8 +94,8 @@ const CompetitionTeams = ({ hssOpen, onToggleHss }) => {
 };
 
 CompetitionTeams.propTypes = {
-  hssOpen: PropTypes.bool,
-  onToggleHss: PropTypes.func.isRequired,
+  openTeamId: PropTypes.string,
+  onToggleTeam: PropTypes.func.isRequired,
 };
 
 export default CompetitionTeams;
