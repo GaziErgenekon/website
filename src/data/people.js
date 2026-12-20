@@ -9,6 +9,10 @@ export const ROLES = {
   mechanical: { tr: "Mekanik Mühendisi", en: "Mechanical Engineer" },
   electronics: { tr: "Elektronik Mühendisi", en: "Electronics Engineer" },
   hssCaptain: { tr: "HSS Takım Kaptanı", en: "HSS Team Captain" },
+  modelUyduCaptain: {
+    tr: "Model Uydu Kaptanı",
+    en: "Model Satellite Captain",
+  },
   hssCoordinator: { tr: "HSS Koordinatörü", en: "HSS Coordinator" },
   hssSoftwareCaptain: {
     tr: "HSS Yazılım Takımı Kaptanı",
@@ -67,6 +71,19 @@ export const people = [
       position(HSS, ROLES.electronicsEmbedded),
     ],
     projects: [{ slug: "burkay", role: ROLES.electronicsEmbedded }],
+    activities: [],
+  },
+  {
+    id: "deniz-topcuoglu",
+    slug: "deniz-topcuoglu",
+    name: "Deniz TOPÇUOĞLU",
+    image: asset("/uyeler_images/deniz_topcuoglu.webp"),
+    linkedin: "https://www.linkedin.com/in/topcuogly",
+    status: "active",
+    visible: true,
+    groups: ["model-uydu"],
+    positions: [position(ERGENEKON, ROLES.modelUyduCaptain)],
+    projects: [],
     activities: [],
   },
   {
@@ -428,6 +445,7 @@ export const teamStructure = {
     "mehmet-asaf-akdogan",
     "yagiz-alp-durur",
   ]),
+  modelUyduTeam: pick(["deniz-topcuoglu"]),
   alumniBoard: pick([
     "yigit-demirbag",
     "tolga-demirel",
@@ -470,8 +488,7 @@ export const competitionTeams = [
     id: "model-uydu",
     name: "Model Uydu",
     fullName: { tr: "Model Uydu", en: "Model Satellite" },
-    active: false,
-    comingSoon: true,
+    active: true,
   },
   {
     id: "elektronik-harp",
