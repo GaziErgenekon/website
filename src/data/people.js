@@ -13,6 +13,10 @@ export const ROLES = {
     tr: "Model Uydu Kaptanı",
     en: "Model Satellite Captain",
   },
+  elektronikHarpCaptain: {
+    tr: "Elektronik Harp Kaptanı",
+    en: "Electronic Warfare Captain",
+  },
   hssCoordinator: { tr: "HSS Koordinatörü", en: "HSS Coordinator" },
   hssSoftwareCaptain: {
     tr: "HSS Yazılım Takımı Kaptanı",
@@ -83,6 +87,20 @@ export const people = [
     visible: true,
     groups: ["model-uydu"],
     positions: [position(ERGENEKON, ROLES.modelUyduCaptain)],
+    projects: [],
+    activities: [],
+  },
+  {
+    id: "salih-yigit-olmez",
+    slug: "salih-yigit-olmez",
+    name: "Salih Yiğit ÖLMEZ",
+    image: asset("/uyeler_images/salih_yigit_olmez.webp"),
+    linkedin:
+      "https://www.linkedin.com/in/salih-yi%C4%9Fit-%C3%B6lmez-815333322/",
+    status: "active",
+    visible: true,
+    groups: ["elektronik-harp"],
+    positions: [position(ERGENEKON, ROLES.elektronikHarpCaptain)],
     projects: [],
     activities: [],
   },
@@ -446,6 +464,7 @@ export const teamStructure = {
     "yagiz-alp-durur",
   ]),
   modelUyduTeam: pick(["deniz-topcuoglu"]),
+  elektronikHarpTeam: pick(["salih-yigit-olmez"]),
   alumniBoard: pick([
     "yigit-demirbag",
     "tolga-demirel",
@@ -494,8 +513,7 @@ export const competitionTeams = [
     id: "elektronik-harp",
     name: "Elektronik Harp",
     fullName: { tr: "Elektronik Harp", en: "Electronic Warfare" },
-    active: false,
-    comingSoon: true,
+    active: true,
   },
   {
     id: "dikey-inisli-roket",
