@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, "..");
-const base = "https://test.gazisiber.org";
+const base = "https://gazisiber.org";
 const localBase = path.resolve(root, "..", "gazisiber.org");
 
 const sources = {
@@ -29,7 +29,10 @@ const readJson = async (source) => {
 
 const rewriteUrls = (value) => {
   if (typeof value === "string") {
-    return value.replace(/^https:\/\/gazisiber\.org\//, `${base}/`);
+    return value.replace(
+      /^https:\/\/(?:test\.)?gazisiber\.org\//,
+      `${base}/`,
+    );
   }
   if (Array.isArray(value)) return value.map(rewriteUrls);
   if (value && typeof value === "object") {

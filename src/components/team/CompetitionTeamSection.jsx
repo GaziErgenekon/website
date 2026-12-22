@@ -29,14 +29,23 @@ const getModelUyduRole = (person) =>
   )?.title ??
   person?.positions?.find((position) => position.current)?.title;
 
+const getElektronikHarpRole = (person) =>
+  person?.positions?.find(
+    (position) =>
+      position.current && position.title === ROLES.elektronikHarpCaptain,
+  )?.title ??
+  person?.positions?.find((position) => position.current)?.title;
+
 const ROSTER_BY_TEAM = {
   "celikkubbe-hss": teamStructure.hssTeam,
   "model-uydu": teamStructure.modelUyduTeam,
+  "elektronik-harp": teamStructure.elektronikHarpTeam,
 };
 
 const ROLE_BY_TEAM = {
   "celikkubbe-hss": getHssRole,
   "model-uydu": getModelUyduRole,
+  "elektronik-harp": getElektronikHarpRole,
 };
 
 const RosterPlaceholder = ({ label }) => (

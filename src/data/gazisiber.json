@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T23:12:06.613Z",
-  "source": "https://test.gazisiber.org",
+  "generatedAt": "2026-12-20T12:49:53.635Z",
+  "source": "https://gazisiber.org",
   "hash": "8404fa599771",
   "count": 115,
   "origins": {
@@ -12,7 +12,7 @@
       "id": "abdullah-zeynel",
       "slug": "abdullah-zeynel",
       "name": "Abdullah Zeynel",
-      "image": "https://test.gazisiber.org/assets/images/ekip/abdullah-zeynel.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/abdullah-zeynel.webp",
       "linkedin": "https://www.linkedin.com/in/abdullah-zeynel/",
       "status": "active",
       "modalRole": null,
@@ -101,8 +101,8 @@
             "tr": "MANSİYON",
             "en": "MANSİYON"
           },
-          "cover": "https://test.gazisiber.org/data/trophies/UDHAM/UDHAM_odul.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=udham-mansiyon-odulu"
+          "cover": "https://gazisiber.org/data/trophies/UDHAM/UDHAM_odul.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=udham-mansiyon-odulu"
         },
         {
           "id": "5g-konumlandirma-ozgun-yazilim-odulu",
@@ -121,8 +121,8 @@
             "tr": "ÖDÜL",
             "en": "ÖDÜL"
           },
-          "cover": "https://test.gazisiber.org/data/trophies/5g-konumlandirma-yarismasi/5g_odul.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=5g-konumlandirma-ozgun-yazilim-odulu"
+          "cover": "https://gazisiber.org/data/trophies/5g-konumlandirma-yarismasi/5g_odul.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=5g-konumlandirma-ozgun-yazilim-odulu"
         },
         {
           "id": "e-safe-11-ikincilik",
@@ -141,8 +141,8 @@
             "tr": "İKİNCİLİK",
             "en": "2ND PLACE"
           },
-          "cover": "https://test.gazisiber.org/assets/images/events/e-safe-11-4.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=e-safe-11-ikincilik"
+          "cover": "https://gazisiber.org/assets/images/events/e-safe-11-4.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=e-safe-11-ikincilik"
         }
       ]
     },
@@ -150,7 +150,7 @@
       "id": "ahmet-eren-kaplan",
       "slug": "ahmet-eren-kaplan",
       "name": "Ahmet Eren Kaplan",
-      "image": "https://test.gazisiber.org/assets/images/ekip/ahmet-eren-kaplan.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/ahmet-eren-kaplan.webp",
       "linkedin": "https://www.linkedin.com/in/eren-kaplan-978510372",
       "status": "active",
       "modalRole": null,
@@ -181,7 +181,7 @@
       "id": "ahmet-turan-tasdelen",
       "slug": "ahmet-turan-tasdelen",
       "name": "Ahmet Turan Taşdelen",
-      "image": "https://test.gazisiber.org/assets/images/ekip/ahmet-turan-tasdelen.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/ahmet-turan-tasdelen.webp",
       "linkedin": "https://www.linkedin.com/in/ahmet-turan-ta%C5%9Fdelen-a6b96a383?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
       "status": "active",
       "modalRole": null,
@@ -212,7 +212,7 @@
       "id": "ahmet-yasin-aktas",
       "slug": "ahmet-yasin-aktas",
       "name": "Ahmet Yasin Aktaş",
-      "image": "https://test.gazisiber.org/assets/images/ekip/ahmet-yasin-aktas.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/ahmet-yasin-aktas.webp",
       "linkedin": "https://www.linkedin.com/in/ahmet-yasin-akta%C5%9F-696a953b5/",
       "status": "active",
       "modalRole": null,
@@ -243,7 +243,7 @@
       "id": "akin-arda-ozdas",
       "slug": "akin-arda-ozdas",
       "name": "Akın Arda Özdaş",
-      "image": "https://test.gazisiber.org/assets/images/ekip/akin-arda-ozdas.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/akin-arda-ozdas.webp",
       "linkedin": "https://www.linkedin.com/in/akinardaozdas",
       "status": "active",
       "modalRole": null,
@@ -288,7 +288,7 @@
       "id": "aliberk-sandikci",
       "slug": "aliberk-sandikci",
       "name": "Aliberk Sandıkçı",
-      "image": "https://test.gazisiber.org/assets/images/ekip/aliberk-sandikci.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/aliberk-sandikci.webp",
       "linkedin": "https://www.linkedin.com/in/asandikci/",
       "status": "active",
       "modalRole": {
@@ -354,8 +354,8 @@
             "tr": "BİRİNCİLİK",
             "en": "1ST PLACE"
           },
-          "cover": "https://test.gazisiber.org/assets/images/events/anadolu-penguenleri-2.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=teknofest-26-pardus-birincilik"
+          "cover": "https://gazisiber.org/assets/images/events/anadolu-penguenleri-2.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=teknofest-26-pardus-birincilik"
         },
         {
           "id": "e-safe-11-ikincilik",
@@ -374,8 +374,8 @@
             "tr": "İKİNCİLİK",
             "en": "2ND PLACE"
           },
-          "cover": "https://test.gazisiber.org/assets/images/events/e-safe-11-4.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=e-safe-11-ikincilik"
+          "cover": "https://gazisiber.org/assets/images/events/e-safe-11-4.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=e-safe-11-ikincilik"
         },
         {
           "id": "hackmetu-26-ikincilik",
@@ -394,8 +394,8 @@
             "tr": "DERECE",
             "en": "DERECE"
           },
-          "cover": "https://test.gazisiber.org/data/trophies/hackmetu26/1772207544306.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=hackmetu-26-ikincilik"
+          "cover": "https://gazisiber.org/data/trophies/hackmetu26/1772207544306.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=hackmetu-26-ikincilik"
         }
       ]
     },
@@ -403,7 +403,7 @@
       "id": "alperen-mert-can",
       "slug": "alperen-mert-can",
       "name": "Alperen Mert Can",
-      "image": "https://test.gazisiber.org/assets/images/ekip/alperen-mert-can.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/alperen-mert-can.webp",
       "linkedin": "https://www.linkedin.com/in/alperenmertcan?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       "status": "active",
       "modalRole": null,
@@ -448,7 +448,7 @@
       "id": "arda-tonka",
       "slug": "arda-tonka",
       "name": "Arda Tonka",
-      "image": "https://test.gazisiber.org/assets/images/ekip/arda-tonka.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/arda-tonka.webp",
       "linkedin": "https://www.linkedin.com/in/arda-yiğit-tonka-38aba2395?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       "status": "active",
       "modalRole": null,
@@ -479,7 +479,7 @@
       "id": "aslihan-elif-akturan",
       "slug": "aslihan-elif-akturan",
       "name": "Aslıhan Elif Akturan",
-      "image": "https://test.gazisiber.org/assets/images/ekip/aslihan-elif-akturan.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/aslihan-elif-akturan.webp",
       "linkedin": "https://www.linkedin.com/in/aslıhan-elif-akturan-0b19a6389?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       "status": "active",
       "modalRole": null,
@@ -510,7 +510,7 @@
       "id": "ayse-unver",
       "slug": "ayse-unver",
       "name": "Ayşe Naz Ünver",
-      "image": "https://test.gazisiber.org/assets/images/ekip/ayse-unver.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/ayse-unver.webp",
       "linkedin": "https://www.linkedin.com/in/ay%C5%9Fe-%C3%BCnver-530596378?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
       "status": "active",
       "modalRole": {
@@ -560,7 +560,7 @@
       "id": "azra-kurtoglu",
       "slug": "azra-kurtoglu",
       "name": "Azra Kurtoğlu",
-      "image": "https://test.gazisiber.org/assets/images/ekip/azra-kurtoglu.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/azra-kurtoglu.webp",
       "linkedin": "https://www.linkedin.com/in/azra-kurto%C4%9Flu-53372b376/",
       "status": "active",
       "modalRole": null,
@@ -591,7 +591,7 @@
       "id": "azra-on",
       "slug": "azra-on",
       "name": "Azra Ön",
-      "image": "https://test.gazisiber.org/assets/images/ekip/azra-on.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/azra-on.webp",
       "linkedin": "https://www.linkedin.com/in/azra-%C3%B6n-4571b9376",
       "status": "active",
       "modalRole": null,
@@ -622,7 +622,7 @@
       "id": "baris-donmez",
       "slug": "baris-donmez",
       "name": "Barış Dönmez",
-      "image": "https://test.gazisiber.org/assets/images/ekip/baris-donmez.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/baris-donmez.webp",
       "linkedin": "https://www.linkedin.com/in/bar%C4%B1%C5%9F-d%C3%B6nmez-21a5b72b2",
       "status": "active",
       "modalRole": null,
@@ -667,7 +667,7 @@
       "id": "batincan-yurtoglu",
       "slug": "batincan-yurtoglu",
       "name": "Batıncan Yurtoğlu",
-      "image": "https://test.gazisiber.org/assets/images/ekip/batincan-yurtoglu.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/batincan-yurtoglu.webp",
       "linkedin": "https://www.linkedin.com/in/batincanyurtoglu",
       "status": "active",
       "modalRole": null,
@@ -712,7 +712,7 @@
       "id": "batuhan-canal",
       "slug": "batuhan-canal",
       "name": "Batuhan Canal",
-      "image": "https://test.gazisiber.org/assets/images/ekip/batuhan-canal.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/batuhan-canal.webp",
       "linkedin": "https://www.linkedin.com/in/batuhancanal",
       "status": "active",
       "modalRole": null,
@@ -774,8 +774,8 @@
             "tr": "EĞİTİM",
             "en": "TRAINING"
           },
-          "cover": "https://test.gazisiber.org/assets/images/events/siber-egitimleri-2026.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=siber-egitimleri-2026"
+          "cover": "https://gazisiber.org/assets/images/events/siber-egitimleri-2026.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=siber-egitimleri-2026"
         },
         {
           "id": "ctf-aksami-2026",
@@ -794,8 +794,8 @@
             "tr": "DUYURU",
             "en": "ANNOUNCEMENT"
           },
-          "cover": "https://test.gazisiber.org/assets/images/events/ctf-aksami-2026.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=ctf-aksami-2026"
+          "cover": "https://gazisiber.org/assets/images/events/ctf-aksami-2026.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=ctf-aksami-2026"
         },
         {
           "id": "e-safe-11-ikincilik",
@@ -814,8 +814,8 @@
             "tr": "İKİNCİLİK",
             "en": "2ND PLACE"
           },
-          "cover": "https://test.gazisiber.org/assets/images/events/e-safe-11-4.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=e-safe-11-ikincilik"
+          "cover": "https://gazisiber.org/assets/images/events/e-safe-11-4.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=e-safe-11-ikincilik"
         }
       ]
     },
@@ -823,7 +823,7 @@
       "id": "batuhan-turkyilmaz",
       "slug": "batuhan-turkyilmaz",
       "name": "Batuhan Türkyılmaz",
-      "image": "https://test.gazisiber.org/assets/images/ekip/batuhan-turkyilmaz.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/batuhan-turkyilmaz.webp",
       "linkedin": "https://www.linkedin.com/in/batuhant%C3%BCrky%C4%B1lmaz/",
       "status": "active",
       "modalRole": null,
@@ -884,7 +884,7 @@
             "en": "TALK"
           },
           "cover": "",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=yz-sohbetleri-1"
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=yz-sohbetleri-1"
         }
       ]
     },
@@ -892,7 +892,7 @@
       "id": "begum-sezgin",
       "slug": "begum-sezgin",
       "name": "Begüm Sezgin",
-      "image": "https://test.gazisiber.org/assets/images/ekip/begum-sezgin.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/begum-sezgin.webp",
       "linkedin": "https://www.linkedin.com/in/beg%C3%BCm-sezgin-000ba5439?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
       "status": "active",
       "modalRole": null,
@@ -923,7 +923,7 @@
       "id": "bensu-ogut",
       "slug": "bensu-ogut",
       "name": "Bensu Öğüt",
-      "image": "https://test.gazisiber.org/assets/images/ekip/bensu-ogut.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/bensu-ogut.webp",
       "linkedin": "https://www.linkedin.com/in/bensu-öğüt-177424369",
       "status": "active",
       "modalRole": null,
@@ -968,7 +968,7 @@
       "id": "berat-kartal",
       "slug": "berat-kartal",
       "name": "Berat Kartal",
-      "image": "https://test.gazisiber.org/assets/images/ekip/berat-kartal.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/berat-kartal.webp",
       "linkedin": "https://www.linkedin.com/in/berat-kartal-809231389?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       "status": "active",
       "modalRole": null,
@@ -999,7 +999,7 @@
       "id": "bilal-ayas",
       "slug": "bilal-ayas",
       "name": "Bilal Ayaş",
-      "image": "https://test.gazisiber.org/assets/images/ekip/bilal-ayas.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/bilal-ayas.webp",
       "linkedin": "https://www.linkedin.com/in/bilal-ayas/",
       "status": "active",
       "modalRole": null,
@@ -1044,7 +1044,7 @@
       "id": "bilge-kagan-arifogullari",
       "slug": "bilge-kagan-arifogullari",
       "name": "Bilge Kağan Arifoğulları",
-      "image": "https://test.gazisiber.org/assets/images/ekip/bilge-kagan-arifogullari.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/bilge-kagan-arifogullari.webp",
       "linkedin": "https://www.linkedin.com/in/bilge-kagan-arifogullari/",
       "status": "active",
       "modalRole": null,
@@ -1075,7 +1075,7 @@
       "id": "cemal-tarik-tekin",
       "slug": "cemal-tarik-tekin",
       "name": "Cemal Tarık Tekin",
-      "image": "https://test.gazisiber.org/assets/images/ekip/cemal-tarik-tekin.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/cemal-tarik-tekin.webp",
       "linkedin": "https://www.linkedin.com/in/cemal-tarık-tekin-53543b398",
       "status": "active",
       "modalRole": null,
@@ -1119,7 +1119,7 @@
       "id": "cemil-karaca",
       "slug": "cemil-karaca",
       "name": "Cemil Karaca",
-      "image": "https://test.gazisiber.org/assets/images/ekip/cemil-karaca.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/cemil-karaca.webp",
       "linkedin": "https://www.linkedin.com/in/cemil-karaca-b83215324",
       "status": "active",
       "modalRole": null,
@@ -1150,7 +1150,7 @@
       "id": "davut-sipahi",
       "slug": "davut-sipahi",
       "name": "Davut Sipahi",
-      "image": "https://test.gazisiber.org/assets/images/ekip/davut-sipahi.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/davut-sipahi.webp",
       "linkedin": "https://www.linkedin.com/in/davut-sipahi-3b4711419?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       "status": "active",
       "modalRole": null,
@@ -1181,7 +1181,7 @@
       "id": "defne-denizoglu",
       "slug": "defne-denizoglu",
       "name": "Defne Denizoğlu",
-      "image": "https://test.gazisiber.org/assets/images/ekip/defne-denizoglu.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/defne-denizoglu.webp",
       "linkedin": "https://www.linkedin.com/in/defne-denizo%C4%9Flu-196ba0378?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
       "status": "active",
       "modalRole": null,
@@ -1212,7 +1212,7 @@
       "id": "deniz-topcuoglu",
       "slug": "deniz-topcuoglu",
       "name": "Deniz Topçuoğlu",
-      "image": "https://test.gazisiber.org/assets/images/ekip/deniz-topcuoglu.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/deniz-topcuoglu.webp",
       "linkedin": "https://www.linkedin.com/in/topcuogly",
       "status": "active",
       "modalRole": null,
@@ -1285,8 +1285,8 @@
             "tr": "EĞİTİM",
             "en": "TRAINING"
           },
-          "cover": "https://test.gazisiber.org/assets/images/events/linux-egitimleri-2026.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=linux-egitimleri-2026"
+          "cover": "https://gazisiber.org/assets/images/events/linux-egitimleri-2026.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=linux-egitimleri-2026"
         }
       ]
     },
@@ -1294,7 +1294,7 @@
       "id": "dilanur-sinem-karagoz",
       "slug": "dilanur-sinem-karagoz",
       "name": "Dilanur Sinem Karagöz",
-      "image": "https://test.gazisiber.org/assets/images/ekip/dilanur-sinem-karagoz.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/dilanur-sinem-karagoz.webp",
       "linkedin": "https://www.linkedin.com/in/dilanur-sinem-karagöz-98b951388?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       "status": "active",
       "modalRole": null,
@@ -1325,7 +1325,7 @@
       "id": "dorukhan-cirakman",
       "slug": "dorukhan-cirakman",
       "name": "Dorukhan Çırakman",
-      "image": "https://test.gazisiber.org/assets/images/ekip/dorukhan-cirakman.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/dorukhan-cirakman.webp",
       "linkedin": "https://www.linkedin.com/in/dorukhan-%C3%A7%C4%B1rakman-07b602301?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
       "status": "active",
       "modalRole": null,
@@ -1356,7 +1356,7 @@
       "id": "duriye-ikbal-yasar",
       "slug": "duriye-ikbal-yasar",
       "name": "Düriye İkbal Yaşar",
-      "image": "https://test.gazisiber.org/assets/images/ekip/duriye-ikbal-yasar.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/duriye-ikbal-yasar.webp",
       "linkedin": "https://www.linkedin.com/in/düriye-ikbal-yaşar-7bb150416?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       "status": "active",
       "modalRole": null,
@@ -1387,7 +1387,7 @@
       "id": "ebrar-bozkurt",
       "slug": "ebrar-bozkurt",
       "name": "Ebrar Bozkurt",
-      "image": "https://test.gazisiber.org/assets/images/ekip/ebrar-bozkurt.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/ebrar-bozkurt.webp",
       "linkedin": "https://www.linkedin.com/in/ebrar-bozkurt-15974843b",
       "status": "active",
       "modalRole": null,
@@ -1418,7 +1418,7 @@
       "id": "edip-hazuri",
       "slug": "edip-hazuri",
       "name": "Edip Hazuri",
-      "image": "https://test.gazisiber.org/assets/images/ekip/edip-hazuri.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/edip-hazuri.webp",
       "linkedin": "https://www.linkedin.com/in/edip-hazuri/",
       "status": "active",
       "modalRole": null,
@@ -1479,8 +1479,8 @@
             "tr": "BİRİNCİLİK",
             "en": "1ST PLACE"
           },
-          "cover": "https://test.gazisiber.org/assets/images/events/anadolu-penguenleri-2.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=teknofest-26-pardus-birincilik"
+          "cover": "https://gazisiber.org/assets/images/events/anadolu-penguenleri-2.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=teknofest-26-pardus-birincilik"
         },
         {
           "id": "hackmetu-26-ikincilik",
@@ -1499,8 +1499,8 @@
             "tr": "DERECE",
             "en": "DERECE"
           },
-          "cover": "https://test.gazisiber.org/data/trophies/hackmetu26/1772207544306.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=hackmetu-26-ikincilik"
+          "cover": "https://gazisiber.org/data/trophies/hackmetu26/1772207544306.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=hackmetu-26-ikincilik"
         }
       ]
     },
@@ -1508,7 +1508,7 @@
       "id": "efe-turkut",
       "slug": "efe-turkut",
       "name": "Efe Turkut",
-      "image": "https://test.gazisiber.org/assets/images/ekip/efe-turkut.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/efe-turkut.webp",
       "linkedin": "https://www.linkedin.com/in/efe-turkut-927233366?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       "status": "active",
       "modalRole": null,
@@ -1539,7 +1539,7 @@
       "id": "elif-berra-baylar",
       "slug": "elif-berra-baylar",
       "name": "Elif Berra Baylar",
-      "image": "https://test.gazisiber.org/assets/images/ekip/elif-berra-baylar.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/elif-berra-baylar.webp",
       "linkedin": "",
       "status": "active",
       "modalRole": null,
@@ -1584,7 +1584,7 @@
       "id": "elif-nisa-yagmur",
       "slug": "elif-nisa-yagmur",
       "name": "Elif Nisa Yağmur",
-      "image": "https://test.gazisiber.org/assets/images/ekip/elif-nisa-yagmur.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/elif-nisa-yagmur.webp",
       "linkedin": "",
       "status": "active",
       "modalRole": null,
@@ -1615,7 +1615,7 @@
       "id": "emir-duman",
       "slug": "emir-duman",
       "name": "Emir Duman",
-      "image": "https://test.gazisiber.org/assets/images/ekip/emir-duman.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/emir-duman.webp",
       "linkedin": "https://www.linkedin.com/in/emir-duman-b36532456",
       "status": "active",
       "modalRole": null,
@@ -1646,7 +1646,7 @@
       "id": "emirhan-senturk",
       "slug": "emirhan-senturk",
       "name": "Emirhan Şentürk",
-      "image": "https://test.gazisiber.org/assets/images/ekip/emirhan-senturk.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/emirhan-senturk.webp",
       "linkedin": "https://www.linkedin.com/in/emirhan-şentürk-0246133b4?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       "status": "active",
       "modalRole": null,
@@ -1677,7 +1677,7 @@
       "id": "enes-bunsuz",
       "slug": "enes-bunsuz",
       "name": "Enes Bunsuz",
-      "image": "https://test.gazisiber.org/assets/images/ekip/enes-bunsuz.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/enes-bunsuz.webp",
       "linkedin": "https://www.linkedin.com/in/enes-bunsuz-37aabb2a4?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       "status": "active",
       "modalRole": null,
@@ -1708,7 +1708,7 @@
       "id": "eren-zeyrek",
       "slug": "eren-zeyrek",
       "name": "Eren Zeyrek",
-      "image": "https://test.gazisiber.org/assets/images/ekip/eren-zeyrek.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/eren-zeyrek.webp",
       "linkedin": "https://www.linkedin.com/in/eren-zeyrek-b5ab76386",
       "status": "active",
       "modalRole": null,
@@ -1739,7 +1739,7 @@
       "id": "esra-erkan",
       "slug": "esra-erkan",
       "name": "Esra Erkan",
-      "image": "https://test.gazisiber.org/assets/images/ekip/esra-erkan.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/esra-erkan.webp",
       "linkedin": "https://www.linkedin.com/in/esra-erkan-288345399?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
       "status": "active",
       "modalRole": null,
@@ -1770,7 +1770,7 @@
       "id": "eyyub-guler",
       "slug": "eyyub-guler",
       "name": "Eyyub Güler",
-      "image": "https://test.gazisiber.org/assets/images/ekip/eyyub-guler.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/eyyub-guler.webp",
       "linkedin": "",
       "status": "active",
       "modalRole": null,
@@ -1857,8 +1857,8 @@
             "tr": "BİRİNCİLİK",
             "en": "1ST PLACE"
           },
-          "cover": "https://test.gazisiber.org/assets/images/events/anadolu-penguenleri-2.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=teknofest-26-pardus-birincilik"
+          "cover": "https://gazisiber.org/assets/images/events/anadolu-penguenleri-2.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=teknofest-26-pardus-birincilik"
         }
       ]
     },
@@ -1866,7 +1866,7 @@
       "id": "fatma-safak",
       "slug": "fatma-safak",
       "name": "Fatma Şafak",
-      "image": "https://test.gazisiber.org/assets/images/ekip/fatma-safak.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/fatma-safak.webp",
       "linkedin": "https://www.linkedin.com/in/fatma-şafak-45948b386?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       "status": "active",
       "modalRole": null,
@@ -1897,7 +1897,7 @@
       "id": "furkan-camcioglu",
       "slug": "furkan-camcioglu",
       "name": "Furkan Camcıoğlu",
-      "image": "https://test.gazisiber.org/assets/images/ekip/furkan-camcioglu.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/furkan-camcioglu.webp",
       "linkedin": "https://www.linkedin.com/in/furkan-camcioglu/",
       "status": "active",
       "modalRole": null,
@@ -1928,7 +1928,7 @@
       "id": "furkan-ferdi-isman",
       "slug": "furkan-ferdi-isman",
       "name": "Furkan Ferdi İşman",
-      "image": "https://test.gazisiber.org/assets/images/ekip/furkan-ferdi-isman.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/furkan-ferdi-isman.webp",
       "linkedin": "https://www.linkedin.com/in/furkan-ferdi-işman-b45878428?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       "status": "active",
       "modalRole": null,
@@ -1959,7 +1959,7 @@
       "id": "gokhan-tonkal",
       "slug": "gokhan-tonkal",
       "name": "Gökhan Tonkal",
-      "image": "https://test.gazisiber.org/assets/images/ekip/gokhan-tonkal.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/gokhan-tonkal.webp",
       "linkedin": "https://www.linkedin.com/in/g%C3%B6khan-tonkal0",
       "status": "active",
       "modalRole": null,
@@ -2007,8 +2007,8 @@
             "tr": "ZİRVE",
             "en": "ZİRVE"
           },
-          "cover": "https://test.gazisiber.org/assets/images/seconf26/seconf7.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=seconf-26"
+          "cover": "https://gazisiber.org/assets/images/seconf26/seconf7.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=seconf-26"
         },
         {
           "id": "e-safe-11-ikincilik",
@@ -2027,8 +2027,8 @@
             "tr": "İKİNCİLİK",
             "en": "2ND PLACE"
           },
-          "cover": "https://test.gazisiber.org/assets/images/events/e-safe-11-4.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=e-safe-11-ikincilik"
+          "cover": "https://gazisiber.org/assets/images/events/e-safe-11-4.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=e-safe-11-ikincilik"
         }
       ]
     },
@@ -2036,7 +2036,7 @@
       "id": "hamdi-kucuk",
       "slug": "hamdi-kucuk",
       "name": "Hamdi Küçük",
-      "image": "https://test.gazisiber.org/assets/images/ekip/hamdi-kucuk.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/hamdi-kucuk.webp",
       "linkedin": "https://www.linkedin.com/in/hamdi-küçük-01a988380?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       "status": "active",
       "modalRole": null,
@@ -2067,7 +2067,7 @@
       "id": "harun-rasit-mertoglu",
       "slug": "harun-rasit-mertoglu",
       "name": "Harun Raşit Mertoğlu",
-      "image": "https://test.gazisiber.org/assets/images/ekip/harun-rasit-mertoglu.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/harun-rasit-mertoglu.webp",
       "linkedin": "https://www.linkedin.com/in/harunrasitmertoglu/",
       "status": "active",
       "modalRole": null,
@@ -2098,7 +2098,7 @@
       "id": "havva-betul-barut",
       "slug": "havva-betul-barut",
       "name": "Havva Betül Barut",
-      "image": "https://test.gazisiber.org/assets/images/ekip/havva-betul-barut.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/havva-betul-barut.webp",
       "linkedin": "https://www.linkedin.com/in/havva-betül-barut-11254a444?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
       "status": "active",
       "modalRole": null,
@@ -2143,7 +2143,7 @@
       "id": "huseyin-sonmez",
       "slug": "huseyin-sonmez",
       "name": "Hüseyin Sönmez",
-      "image": "https://test.gazisiber.org/assets/images/ekip/huseyin-sonmez.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/huseyin-sonmez.webp",
       "linkedin": "https://www.linkedin.com/in/h%C3%BCseyin-s%C3%B6nmez-139a61434?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
       "status": "active",
       "modalRole": null,
@@ -2174,7 +2174,7 @@
       "id": "irem-onder",
       "slug": "irem-onder",
       "name": "İrem Önder",
-      "image": "https://test.gazisiber.org/assets/images/ekip/irem-onder.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/irem-onder.webp",
       "linkedin": "https://www.linkedin.com/in/irem-%C3%B6nder-960a52293/",
       "status": "active",
       "modalRole": null,
@@ -2205,7 +2205,7 @@
       "id": "ismail-ustunol",
       "slug": "ismail-ustunol",
       "name": "İsmail Üstünol",
-      "image": "https://test.gazisiber.org/assets/images/ekip/ismail-ustunol.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/ismail-ustunol.webp",
       "linkedin": "https://www.linkedin.com/in/ismail-%C3%BCst%C3%BCnol-17a630295?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
       "status": "active",
       "modalRole": null,
@@ -2236,7 +2236,7 @@
       "id": "kerem-durgut",
       "slug": "kerem-durgut",
       "name": "Kerem Durgut",
-      "image": "https://test.gazisiber.org/assets/images/ekip/kerem-durgut.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/kerem-durgut.webp",
       "linkedin": "https://www.linkedin.com/in/kerem-durgut-bb/",
       "status": "active",
       "modalRole": null,
@@ -2297,8 +2297,8 @@
             "tr": "EĞİTİM",
             "en": "TRAINING"
           },
-          "cover": "https://test.gazisiber.org/assets/images/events/c-egitimleri-2026.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=c-egitimleri-2026"
+          "cover": "https://gazisiber.org/assets/images/events/c-egitimleri-2026.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=c-egitimleri-2026"
         },
         {
           "id": "linux-egitimleri-2026",
@@ -2317,8 +2317,8 @@
             "tr": "EĞİTİM",
             "en": "TRAINING"
           },
-          "cover": "https://test.gazisiber.org/assets/images/events/linux-egitimleri-2026.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=linux-egitimleri-2026"
+          "cover": "https://gazisiber.org/assets/images/events/linux-egitimleri-2026.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=linux-egitimleri-2026"
         }
       ]
     },
@@ -2326,7 +2326,7 @@
       "id": "mehmet-asaf-akdogan",
       "slug": "mehmet-asaf-akdogan",
       "name": "Mehmet Asaf Akdoğan",
-      "image": "https://test.gazisiber.org/assets/images/ekip/mehmet-asaf-akdogan.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/mehmet-asaf-akdogan.webp",
       "linkedin": "",
       "status": "active",
       "modalRole": {
@@ -2390,7 +2390,7 @@
             "en": "TRAINING"
           },
           "cover": "",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=kicad-egitimi"
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=kicad-egitimi"
         }
       ]
     },
@@ -2398,7 +2398,7 @@
       "id": "mehmet-emir-yilmaz",
       "slug": "mehmet-emir-yilmaz",
       "name": "Mehmet Emir Yılmaz",
-      "image": "https://test.gazisiber.org/assets/images/ekip/mehmet-emir-yilmaz.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/mehmet-emir-yilmaz.webp",
       "linkedin": "https://www.linkedin.com/in/mehmet-emir-yılmaz-609bba373",
       "status": "active",
       "modalRole": null,
@@ -2442,7 +2442,7 @@
       "id": "mehmet-eren-iskender",
       "slug": "mehmet-eren-iskender",
       "name": "Mehmet Eren İskender",
-      "image": "https://test.gazisiber.org/assets/images/ekip/mehmet-eren-iskender.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/mehmet-eren-iskender.webp",
       "linkedin": "",
       "status": "active",
       "modalRole": null,
@@ -2473,7 +2473,7 @@
       "id": "mehmet-hirali",
       "slug": "mehmet-hirali",
       "name": "Mehmet Hıralı",
-      "image": "https://test.gazisiber.org/assets/images/ekip/mehmet-hirali.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/mehmet-hirali.webp",
       "linkedin": "",
       "status": "active",
       "modalRole": null,
@@ -2518,7 +2518,7 @@
       "id": "melike-erkocoglu",
       "slug": "melike-erkocoglu",
       "name": "Melike Erkoçoğlu",
-      "image": "https://test.gazisiber.org/assets/images/ekip/melike-erkocoglu.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/melike-erkocoglu.webp",
       "linkedin": "https://www.linkedin.com/in/melike-erko%C3%A7o%C4%9Flu-8609643a6?trk=contact-info",
       "status": "active",
       "modalRole": null,
@@ -2549,7 +2549,7 @@
       "id": "mert-yigit",
       "slug": "mert-yigit",
       "name": "Mert Yiğit",
-      "image": "https://test.gazisiber.org/assets/images/ekip/mert-yigit.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/mert-yigit.webp",
       "linkedin": "https://www.linkedin.com/in/mert-yigit1",
       "status": "active",
       "modalRole": {
@@ -2585,7 +2585,7 @@
       "id": "merve-han",
       "slug": "merve-han",
       "name": "Merve Han",
-      "image": "https://test.gazisiber.org/assets/images/ekip/merve-han.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/merve-han.webp",
       "linkedin": "https://www.linkedin.com/in/merve-han-a99258304/",
       "status": "active",
       "modalRole": null,
@@ -2616,7 +2616,7 @@
       "id": "muhammed-berat-yuzer",
       "slug": "muhammed-berat-yuzer",
       "name": "Muhammed Berat Yüzer",
-      "image": "https://test.gazisiber.org/assets/images/ekip/muhammed-berat-yuzer.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/muhammed-berat-yuzer.webp",
       "linkedin": "https://www.linkedin.com/in/muhammed-berat-y%C3%BCzer-039113388/",
       "status": "active",
       "modalRole": null,
@@ -2647,7 +2647,7 @@
       "id": "muhammed-emin-korkut",
       "slug": "muhammed-emin-korkut",
       "name": "Muhammed Emin Korkut",
-      "image": "https://test.gazisiber.org/assets/images/ekip/emin-korkut.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/emin-korkut.webp",
       "linkedin": "https://www.linkedin.com/in/muhammedeminkorkut",
       "status": "active",
       "modalRole": null,
@@ -2710,7 +2710,7 @@
             "en": "TRAINING"
           },
           "cover": "",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=yz-101-egitimi"
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=yz-101-egitimi"
         },
         {
           "id": "dataforge-26-birincilik",
@@ -2729,8 +2729,8 @@
             "tr": "DERECE",
             "en": "DERECE"
           },
-          "cover": "https://test.gazisiber.org/assets/images/events/dataforce1.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=dataforge-26-birincilik"
+          "cover": "https://gazisiber.org/assets/images/events/dataforce1.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=dataforge-26-birincilik"
         },
         {
           "id": "yz-sohbetleri-1",
@@ -2750,7 +2750,7 @@
             "en": "TALK"
           },
           "cover": "",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=yz-sohbetleri-1"
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=yz-sohbetleri-1"
         }
       ]
     },
@@ -2758,7 +2758,7 @@
       "id": "muhammed-kurhan",
       "slug": "muhammed-kurhan",
       "name": "Muhammed Kurhan",
-      "image": "https://test.gazisiber.org/assets/images/ekip/muhammed-kurhan.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/muhammed-kurhan.webp",
       "linkedin": "https://www.linkedin.com/in/muhammed-kurhan-b55927350?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       "status": "active",
       "modalRole": null,
@@ -2789,7 +2789,7 @@
       "id": "murat-yalcin",
       "slug": "murat-yalcin",
       "name": "Murat Yalçın",
-      "image": "https://test.gazisiber.org/assets/images/ekip/murat-yalcin.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/murat-yalcin.webp",
       "linkedin": "https://www.linkedin.com/in/murat-yalçın-a294ba32b",
       "status": "active",
       "modalRole": null,
@@ -2876,8 +2876,8 @@
             "tr": "BİRİNCİLİK",
             "en": "1ST PLACE"
           },
-          "cover": "https://test.gazisiber.org/assets/images/events/anadolu-penguenleri-2.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=teknofest-26-pardus-birincilik"
+          "cover": "https://gazisiber.org/assets/images/events/anadolu-penguenleri-2.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=teknofest-26-pardus-birincilik"
         }
       ]
     },
@@ -2885,7 +2885,7 @@
       "id": "mustafa-cevik",
       "slug": "mustafa-cevik",
       "name": "Mustafa Çevik",
-      "image": "https://test.gazisiber.org/assets/images/ekip/mustafa-cevik.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/mustafa-cevik.webp",
       "linkedin": "https://www.linkedin.com/in/mustafa-mert-cevik-23902b363/",
       "status": "active",
       "modalRole": null,
@@ -2916,7 +2916,7 @@
       "id": "nehir-darici",
       "slug": "nehir-darici",
       "name": "Nehir Darıcı",
-      "image": "https://test.gazisiber.org/assets/images/ekip/nehir-darici.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/nehir-darici.webp",
       "linkedin": "https://www.linkedin.com/in/nehir-dar%C4%B1c%C4%B1-636483331?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
       "status": "active",
       "modalRole": {
@@ -2952,7 +2952,7 @@
       "id": "nisa-avsar",
       "slug": "nisa-avsar",
       "name": "Nisa Avşar",
-      "image": "https://test.gazisiber.org/assets/images/ekip/nisa-avsar.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/nisa-avsar.webp",
       "linkedin": "https://www.linkedin.com/in/nisa-av%C5%9Far-609a8a340?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
       "status": "active",
       "modalRole": null,
@@ -2983,7 +2983,7 @@
       "id": "nurefsan-gormez",
       "slug": "nurefsan-gormez",
       "name": "Nurefşan Görmez",
-      "image": "https://test.gazisiber.org/assets/images/ekip/nurefsan-gormez.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/nurefsan-gormez.webp",
       "linkedin": "https://www.linkedin.com/in/nuref%C5%9Fan-g%C3%B6rmez-31188533b/",
       "status": "active",
       "modalRole": null,
@@ -3014,7 +3014,7 @@
       "id": "oguz-gulec",
       "slug": "oguz-gulec",
       "name": "Oğuz Güleç",
-      "image": "https://test.gazisiber.org/assets/images/ekip/oguz-gulec.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/oguz-gulec.webp",
       "linkedin": "https://www.linkedin.com/in/oğuz-güleç-a21805355/",
       "status": "active",
       "modalRole": null,
@@ -3045,7 +3045,7 @@
       "id": "ozkan-simsek",
       "slug": "ozkan-simsek",
       "name": "Özkan Şimşek",
-      "image": "https://test.gazisiber.org/assets/images/ekip/ozkan-simsek.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/ozkan-simsek.webp",
       "linkedin": "https://www.linkedin.com/in/ozkan-simsek?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       "status": "active",
       "modalRole": null,
@@ -3076,7 +3076,7 @@
       "id": "ibrahim-alper-dogru",
       "slug": "ibrahim-alper-dogru",
       "name": "Prof. Dr. İbrahim Alper Doğru",
-      "image": "https://test.gazisiber.org/assets/images/ekip/ibrahim-alper-dogru.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/ibrahim-alper-dogru.webp",
       "linkedin": "https://www.linkedin.com/in/ibrahim-alper-do%C4%9Fru-96871560/",
       "status": "active",
       "modalRole": null,
@@ -3123,8 +3123,8 @@
             "tr": "ZİRVE",
             "en": "ZİRVE"
           },
-          "cover": "https://test.gazisiber.org/assets/images/seconf26/seconf7.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=seconf-26"
+          "cover": "https://gazisiber.org/assets/images/seconf26/seconf7.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=seconf-26"
         }
       ]
     },
@@ -3132,7 +3132,7 @@
       "id": "recep-karabulut",
       "slug": "recep-karabulut",
       "name": "Recep Karabulut",
-      "image": "https://test.gazisiber.org/assets/images/ekip/recep-karabulut.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/recep-karabulut.webp",
       "linkedin": "https://www.linkedin.com/in/recep-karabulut-29b49932b/",
       "status": "active",
       "modalRole": null,
@@ -3177,7 +3177,7 @@
       "id": "resul-kekis",
       "slug": "resul-kekis",
       "name": "Resul Kekiş",
-      "image": "https://test.gazisiber.org/assets/images/ekip/resul-kekis.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/resul-kekis.webp",
       "linkedin": "https://www.linkedin.com/in/resul-kekil-bb15a63a0?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
       "status": "active",
       "modalRole": null,
@@ -3208,7 +3208,7 @@
       "id": "ruveyda-mumcu",
       "slug": "ruveyda-mumcu",
       "name": "Rüveyda Mumcu",
-      "image": "https://test.gazisiber.org/assets/images/ekip/ruveyda-mumcu.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/ruveyda-mumcu.webp",
       "linkedin": "https://www.linkedin.com/in/rüveyda-m-013793378?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       "status": "active",
       "modalRole": null,
@@ -3253,7 +3253,7 @@
       "id": "salih-yigit-olmez",
       "slug": "salih-yigit-olmez",
       "name": "Salih Yiğit Ölmez",
-      "image": "https://test.gazisiber.org/assets/images/ekip/salih-yigit-olmez.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/salih-yigit-olmez.webp",
       "linkedin": "https://www.linkedin.com/in/salih-yi%C4%9Fit-%C3%B6lmez-815333322/",
       "status": "active",
       "modalRole": null,
@@ -3312,8 +3312,8 @@
             "tr": "EĞİTİM",
             "en": "TRAINING"
           },
-          "cover": "https://test.gazisiber.org/assets/images/events/c-egitimleri-2026.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=c-egitimleri-2026"
+          "cover": "https://gazisiber.org/assets/images/events/c-egitimleri-2026.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=c-egitimleri-2026"
         }
       ]
     },
@@ -3321,7 +3321,7 @@
       "id": "selma-nur-sabirlar",
       "slug": "selma-nur-sabirlar",
       "name": "Selma Nur Sabırlar",
-      "image": "https://test.gazisiber.org/assets/images/ekip/selma-nur-sabirlar.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/selma-nur-sabirlar.webp",
       "linkedin": "https://www.linkedin.com/in/selma-nur-sab%C4%B1rlar-1b9b3b41a/?lipi=urn%3Ali%3Apage%3Ap_mwlite_feed%3B1EyWLFe4SCyktmUlurOJxg%3D%3D",
       "status": "active",
       "modalRole": null,
@@ -3352,7 +3352,7 @@
       "id": "serhat-sezgin",
       "slug": "serhat-sezgin",
       "name": "Serhat Sezgin",
-      "image": "https://test.gazisiber.org/assets/images/ekip/serhat-sezgin.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/serhat-sezgin.webp",
       "linkedin": "https://www.linkedin.com/in/serhat-sezgin-853b93387",
       "status": "active",
       "modalRole": null,
@@ -3383,7 +3383,7 @@
       "id": "seyda-nur-karabayir",
       "slug": "seyda-nur-karabayir",
       "name": "Seyda Nur Karabayır",
-      "image": "https://test.gazisiber.org/assets/images/ekip/seyda-nur-karabayir.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/seyda-nur-karabayir.webp",
       "linkedin": "https://www.linkedin.com/in/seyda-nur-karabay%C4%B1r-7758743b6/",
       "status": "active",
       "modalRole": null,
@@ -3428,7 +3428,7 @@
       "id": "talha-avci",
       "slug": "talha-avci",
       "name": "Talha Avcı",
-      "image": "https://test.gazisiber.org/assets/images/ekip/talha-avci.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/talha-avci.webp",
       "linkedin": "https://www.linkedin.com/in/talha-avc%C4%B1-b46265434/",
       "status": "active",
       "modalRole": null,
@@ -3473,7 +3473,7 @@
       "id": "tuana-naz-isik",
       "slug": "tuana-naz-isik",
       "name": "Tuana Naz Işık",
-      "image": "https://test.gazisiber.org/assets/images/ekip/tuana-naz-isik.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/tuana-naz-isik.webp",
       "linkedin": "https://www.linkedin.com/in/tuana-naz-i%C5%9F%C4%B1k-92177b388?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
       "status": "active",
       "modalRole": null,
@@ -3518,7 +3518,7 @@
       "id": "umit-dogan",
       "slug": "umit-dogan",
       "name": "Ümit Doğan",
-      "image": "https://test.gazisiber.org/assets/images/ekip/umit-dogan.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/umit-dogan.webp",
       "linkedin": "https://www.linkedin.com/in/umitdogan33",
       "status": "active",
       "modalRole": {
@@ -3580,7 +3580,7 @@
       "id": "veysel-kayra-kurnaz",
       "slug": "veysel-kayra-kurnaz",
       "name": "Veysel Kayra Kurnaz",
-      "image": "https://test.gazisiber.org/assets/images/ekip/veysel-kayra-kurnaz.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/veysel-kayra-kurnaz.webp",
       "linkedin": "https://www.linkedin.com/in/veysel-kayra-kurnaz-531467443?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
       "status": "active",
       "modalRole": null,
@@ -3611,7 +3611,7 @@
       "id": "yagiz-alp-durur",
       "slug": "yagiz-alp-durur",
       "name": "Yağız Alp Durur",
-      "image": "https://test.gazisiber.org/assets/images/ekip/yagiz-alp-durur.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/yagiz-alp-durur.webp",
       "linkedin": "https://www.linkedin.com/in/yağız-alp-durur-634977289/",
       "status": "active",
       "modalRole": null,
@@ -3673,7 +3673,7 @@
             "en": "TRAINING"
           },
           "cover": "",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mekanik-ilk-egitim"
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=mekanik-ilk-egitim"
         },
         {
           "id": "mekanik-temel-araclar-egitimi",
@@ -3693,7 +3693,7 @@
             "en": "TRAINING"
           },
           "cover": "",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mekanik-temel-araclar-egitimi"
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=mekanik-temel-araclar-egitimi"
         }
       ]
     },
@@ -3701,7 +3701,7 @@
       "id": "yigit-efe-bulut",
       "slug": "yigit-efe-bulut",
       "name": "Yiğit Efe Bulut",
-      "image": "https://test.gazisiber.org/assets/images/ekip/yigit-efe-bulut.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/yigit-efe-bulut.webp",
       "linkedin": "https://www.linkedin.com/in/yi%C4%9Fit-efe-bulut-b01841317",
       "status": "active",
       "modalRole": null,
@@ -3732,7 +3732,7 @@
       "id": "yigit-kaya",
       "slug": "yigit-kaya",
       "name": "Yiğit Kaya",
-      "image": "https://test.gazisiber.org/assets/images/ekip/yigit-kaya.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/yigit-kaya.webp",
       "linkedin": "https://www.linkedin.com/in/yi%C4%9Fit-kaya-544183311",
       "status": "active",
       "modalRole": null,
@@ -3763,7 +3763,7 @@
       "id": "yunus-emre-sofuoglu",
       "slug": "yunus-emre-sofuoglu",
       "name": "Yunus Emre Sofuoğlu",
-      "image": "https://test.gazisiber.org/assets/images/ekip/yunus-emre-sofuoglu.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/yunus-emre-sofuoglu.webp",
       "linkedin": "https://www.linkedin.com/in/yunus-emre-sofuo%C4%9Flu-a724871a2/",
       "status": "active",
       "modalRole": null,
@@ -3794,7 +3794,7 @@
       "id": "yunus-erdem-ergul",
       "slug": "yunus-erdem-ergul",
       "name": "Yunus Erdem Ergül",
-      "image": "https://test.gazisiber.org/assets/images/ekip/yunus-erdem-ergul.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/yunus-erdem-ergul.webp",
       "linkedin": "https://www.linkedin.com/in/yunus-erdem-erg%C3%BCl-8b20b4331/",
       "status": "active",
       "modalRole": {
@@ -3885,8 +3885,8 @@
             "tr": "BİRİNCİLİK",
             "en": "1ST PLACE"
           },
-          "cover": "https://test.gazisiber.org/assets/images/events/anadolu-penguenleri-2.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=teknofest-26-pardus-birincilik"
+          "cover": "https://gazisiber.org/assets/images/events/anadolu-penguenleri-2.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=teknofest-26-pardus-birincilik"
         },
         {
           "id": "hackmetu-26-ikincilik",
@@ -3905,8 +3905,8 @@
             "tr": "DERECE",
             "en": "DERECE"
           },
-          "cover": "https://test.gazisiber.org/data/trophies/hackmetu26/1772207544306.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=hackmetu-26-ikincilik"
+          "cover": "https://gazisiber.org/data/trophies/hackmetu26/1772207544306.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=hackmetu-26-ikincilik"
         }
       ]
     },
@@ -3914,7 +3914,7 @@
       "id": "zehra-zeren-bekci",
       "slug": "zehra-zeren-bekci",
       "name": "Zehra Zeren Bekci",
-      "image": "https://test.gazisiber.org/assets/images/ekip/zehra-zeren-bekci.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/zehra-zeren-bekci.webp",
       "linkedin": "https://www.linkedin.com/in/zehra-zeren-bekci-1288a0426",
       "status": "active",
       "modalRole": null,
@@ -4007,7 +4007,7 @@
       "id": "zeynep-morgil",
       "slug": "zeynep-morgil",
       "name": "Zeynep Morgil",
-      "image": "https://test.gazisiber.org/assets/images/ekip/zeynep-morgil.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/zeynep-morgil.webp",
       "linkedin": "https://www.linkedin.com/in/zeynep-morgil-65a516389",
       "status": "active",
       "modalRole": null,
@@ -4038,7 +4038,7 @@
       "id": "zeynep-nisa-zaim",
       "slug": "zeynep-nisa-zaim",
       "name": "Zeynep Nisa Zaim",
-      "image": "https://test.gazisiber.org/assets/images/ekip/zeynep-nisa-zaim.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/zeynep-nisa-zaim.webp",
       "linkedin": "https://www.linkedin.com/in/zeynep-nisa-z-81b863362?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       "status": "active",
       "modalRole": null,
@@ -4069,7 +4069,7 @@
       "id": "zeynep-saltik",
       "slug": "zeynep-saltik",
       "name": "Zeynep Saltık",
-      "image": "https://test.gazisiber.org/assets/images/ekip/zeynep-saltik.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/zeynep-saltik.webp",
       "linkedin": "https://www.linkedin.com/in/zeynepsalt%C4%B1k?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
       "status": "active",
       "modalRole": {
@@ -4119,7 +4119,7 @@
       "id": "zuleyha-kucuktoka",
       "slug": "zuleyha-kucuktoka",
       "name": "Züleyha Küçüktoka",
-      "image": "https://test.gazisiber.org/assets/images/ekip/zuleyha-kucuktoka.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/zuleyha-kucuktoka.webp",
       "linkedin": "https://www.linkedin.com/in/züleyha-küçüktoka-92522b389?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       "status": "active",
       "modalRole": null,
@@ -4150,7 +4150,7 @@
       "id": "ahmet-kilic",
       "slug": "ahmet-kilic",
       "name": "Ahmet Kılıç",
-      "image": "https://test.gazisiber.org/assets/images/ekip/ahmet-kilic.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/ahmet-kilic.webp",
       "linkedin": "https://www.linkedin.com/in/ahmet-kili%C3%A7-962431321/",
       "status": "alumni",
       "modalRole": null,
@@ -4196,8 +4196,8 @@
             "tr": "İKİNCİLİK",
             "en": "2ND PLACE"
           },
-          "cover": "https://test.gazisiber.org/assets/images/events/e-safe-11-4.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=e-safe-11-ikincilik"
+          "cover": "https://gazisiber.org/assets/images/events/e-safe-11-4.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=e-safe-11-ikincilik"
         }
       ]
     },
@@ -4205,7 +4205,7 @@
       "id": "anil-eray-kocabiyik",
       "slug": "anil-eray-kocabiyik",
       "name": "Anıl Eray KOCABIYIK",
-      "image": "https://test.gazisiber.org/assets/images/izbirakanlar/anil-eray-kocabiyik.webp",
+      "image": "https://gazisiber.org/assets/images/izbirakanlar/anil-eray-kocabiyik.webp",
       "linkedin": "https://www.linkedin.com/in/an%C4%B1l-eray-kocab%C4%B1y%C4%B1k/",
       "status": "alumni",
       "modalRole": null,
@@ -4237,7 +4237,7 @@
       "id": "atakan-erdogan",
       "slug": "atakan-erdogan",
       "name": "Atakan Erdoğan",
-      "image": "https://test.gazisiber.org/assets/images/ekip/atakan-erdogan.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/atakan-erdogan.webp",
       "linkedin": "https://www.linkedin.com/in/atakanerdognn/",
       "status": "alumni",
       "modalRole": null,
@@ -4283,8 +4283,8 @@
             "tr": "MANSİYON",
             "en": "MANSİYON"
           },
-          "cover": "https://test.gazisiber.org/data/trophies/UDHAM/UDHAM_odul.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=udham-mansiyon-odulu"
+          "cover": "https://gazisiber.org/data/trophies/UDHAM/UDHAM_odul.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=udham-mansiyon-odulu"
         }
       ]
     },
@@ -4292,7 +4292,7 @@
       "id": "betul-doruk",
       "slug": "betul-doruk",
       "name": "Betül Doruk",
-      "image": "https://test.gazisiber.org/assets/images/ekip/betul-doruk.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/betul-doruk.webp",
       "linkedin": "https://www.linkedin.com/in/bet%C3%BCl-doruk-59828529a/",
       "status": "alumni",
       "modalRole": {
@@ -4342,7 +4342,7 @@
       "id": "burak-cayir",
       "slug": "burak-cayir",
       "name": "Burak ÇAYIR",
-      "image": "https://test.gazisiber.org/assets/images/izbirakanlar/burak-cayir.webp",
+      "image": "https://gazisiber.org/assets/images/izbirakanlar/burak-cayir.webp",
       "linkedin": "https://www.linkedin.com/in/burakcayir18/",
       "status": "alumni",
       "modalRole": null,
@@ -4374,7 +4374,7 @@
       "id": "burcum-eken",
       "slug": "burcum-eken",
       "name": "Burcum EKEN",
-      "image": "https://test.gazisiber.org/assets/images/izbirakanlar/burcum-eken.webp",
+      "image": "https://gazisiber.org/assets/images/izbirakanlar/burcum-eken.webp",
       "linkedin": "https://www.linkedin.com/in/burcumeken/",
       "status": "alumni",
       "modalRole": null,
@@ -4406,7 +4406,7 @@
       "id": "cem-civelek",
       "slug": "cem-civelek",
       "name": "Cem Civelek",
-      "image": "https://test.gazisiber.org/assets/images/ekip/cem-civelek.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/cem-civelek.webp",
       "linkedin": "https://www.linkedin.com/pub/dir/Cem/Civelek",
       "status": "alumni",
       "modalRole": null,
@@ -4438,7 +4438,7 @@
       "id": "cinar-genc",
       "slug": "cinar-genc",
       "name": "Çınar Genç",
-      "image": "https://test.gazisiber.org/assets/images/ekip/cinar-genc.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/cinar-genc.webp",
       "linkedin": "",
       "status": "alumni",
       "modalRole": null,
@@ -4470,7 +4470,7 @@
       "id": "dogukan-baysal",
       "slug": "dogukan-baysal",
       "name": "Doğukan BAYSAL",
-      "image": "https://test.gazisiber.org/assets/images/izbirakanlar/dogukan-baysal.webp",
+      "image": "https://gazisiber.org/assets/images/izbirakanlar/dogukan-baysal.webp",
       "linkedin": "https://www.linkedin.com/in/do%C4%9Fukan-baysal-467603220/",
       "status": "alumni",
       "modalRole": null,
@@ -4502,7 +4502,7 @@
       "id": "gulfem-erva-altun",
       "slug": "gulfem-erva-altun",
       "name": "Gülfem Erva Altun",
-      "image": "https://test.gazisiber.org/assets/images/ekip/gulfem-erva-altun.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/gulfem-erva-altun.webp",
       "linkedin": "https://www.linkedin.com/in/g%C3%BClfem-erva-altun-239b49294/",
       "status": "alumni",
       "modalRole": null,
@@ -4534,7 +4534,7 @@
       "id": "hilal-tat",
       "slug": "hilal-tat",
       "name": "Hilal Tat",
-      "image": "https://test.gazisiber.org/assets/images/ekip/hilal-tat.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/hilal-tat.webp",
       "linkedin": "https://www.linkedin.com/in/hilaltat/",
       "status": "alumni",
       "modalRole": null,
@@ -4566,7 +4566,7 @@
       "id": "ilayda-cati",
       "slug": "ilayda-cati",
       "name": "İlayda Çatı",
-      "image": "https://test.gazisiber.org/assets/images/izbirakanlar/ilayda-cati.webp",
+      "image": "https://gazisiber.org/assets/images/izbirakanlar/ilayda-cati.webp",
       "linkedin": "https://www.linkedin.com/in/ilayda-cati/",
       "status": "alumni",
       "modalRole": null,
@@ -4612,8 +4612,8 @@
             "tr": "MANSİYON",
             "en": "MANSİYON"
           },
-          "cover": "https://test.gazisiber.org/data/trophies/UDHAM/UDHAM_odul.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=udham-mansiyon-odulu"
+          "cover": "https://gazisiber.org/data/trophies/UDHAM/UDHAM_odul.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=udham-mansiyon-odulu"
         }
       ]
     },
@@ -4621,7 +4621,7 @@
       "id": "mert-colak",
       "slug": "mert-colak",
       "name": "Mert Çolak",
-      "image": "https://test.gazisiber.org/assets/images/ekip/mert-colak.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/mert-colak.webp",
       "linkedin": "https://www.linkedin.com/in/mert-%C3%A7olak-25135b287/",
       "status": "alumni",
       "modalRole": null,
@@ -4653,7 +4653,7 @@
       "id": "muhammed-emin-ergin",
       "slug": "muhammed-emin-ergin",
       "name": "Muhammed Emin Ergin",
-      "image": "https://test.gazisiber.org/assets/images/izbirakanlar/muhammed-emin-ergin.webp",
+      "image": "https://gazisiber.org/assets/images/izbirakanlar/muhammed-emin-ergin.webp",
       "linkedin": "https://www.linkedin.com/in/muhammed-emin-ergin-b7705a34b/",
       "status": "alumni",
       "modalRole": null,
@@ -4685,7 +4685,7 @@
       "id": "murat-yildiz",
       "slug": "murat-yildiz",
       "name": "Murat YILDIZ",
-      "image": "https://test.gazisiber.org/assets/images/izbirakanlar/murat-yildiz.webp",
+      "image": "https://gazisiber.org/assets/images/izbirakanlar/murat-yildiz.webp",
       "linkedin": "https://www.linkedin.com/in/murat-y%C4%B1ld%C4%B1z-3a258513a/",
       "status": "alumni",
       "modalRole": null,
@@ -4717,7 +4717,7 @@
       "id": "muberra-bozkurt",
       "slug": "muberra-bozkurt",
       "name": "Müberra Bozkurt",
-      "image": "https://test.gazisiber.org/assets/images/ekip/muberra-bozkurt.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/muberra-bozkurt.webp",
       "linkedin": "https://www.linkedin.com/in/muberra-bozkurt/",
       "status": "alumni",
       "modalRole": null,
@@ -4764,7 +4764,7 @@
       "id": "ramin-karimkhani",
       "slug": "ramin-karimkhani",
       "name": "Ramin KARİMKHANİ",
-      "image": "https://test.gazisiber.org/assets/images/izbirakanlar/ramin-karimkhani.webp",
+      "image": "https://gazisiber.org/assets/images/izbirakanlar/ramin-karimkhani.webp",
       "linkedin": "https://www.linkedin.com/in/ramin-karimkhani-b1902513a/",
       "status": "alumni",
       "modalRole": null,
@@ -4796,7 +4796,7 @@
       "id": "sahra-dede",
       "slug": "sahra-dede",
       "name": "Sahra Dede",
-      "image": "https://test.gazisiber.org/assets/images/ekip/sahra-dede.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/sahra-dede.webp",
       "linkedin": "https://www.linkedin.com/in/sahradede/",
       "status": "alumni",
       "modalRole": null,
@@ -4828,7 +4828,7 @@
       "id": "sedat-kizilcinar",
       "slug": "sedat-kizilcinar",
       "name": "Sedat KIZILÇINAR",
-      "image": "https://test.gazisiber.org/assets/images/izbirakanlar/sedat-kizilcinar.webp",
+      "image": "https://gazisiber.org/assets/images/izbirakanlar/sedat-kizilcinar.webp",
       "linkedin": "https://www.linkedin.com/in/sedatkizilcinar/",
       "status": "alumni",
       "modalRole": null,
@@ -4860,7 +4860,7 @@
       "id": "turkan-karabulut",
       "slug": "turkan-karabulut",
       "name": "Türkan Karabulut",
-      "image": "https://test.gazisiber.org/assets/images/ekip/turkan-karabulut.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/turkan-karabulut.webp",
       "linkedin": "https://www.linkedin.com/in/turkankarabulut/",
       "status": "alumni",
       "modalRole": null,
@@ -4892,7 +4892,7 @@
       "id": "yigit-demirbag",
       "slug": "yigit-demirbag",
       "name": "Yiğit Demirbağ",
-      "image": "https://test.gazisiber.org/assets/images/ekip/yigit-demirbag.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/yigit-demirbag.webp",
       "linkedin": "https://www.linkedin.com/in/yigit-demirbag/",
       "status": "alumni",
       "modalRole": null,
@@ -4938,8 +4938,8 @@
             "tr": "MANSİYON",
             "en": "MANSİYON"
           },
-          "cover": "https://test.gazisiber.org/data/trophies/UDHAM/UDHAM_odul.webp",
-          "url": "https://test.gazisiber.org/etkinlik-detay.html?id=udham-mansiyon-odulu"
+          "cover": "https://gazisiber.org/data/trophies/UDHAM/UDHAM_odul.webp",
+          "url": "https://gazisiber.org/etkinlik-detay.html?id=udham-mansiyon-odulu"
         }
       ]
     },
@@ -4947,7 +4947,7 @@
       "id": "yusuf-kuru",
       "slug": "yusuf-kuru",
       "name": "Yusuf Kuru",
-      "image": "https://test.gazisiber.org/assets/images/ekip/yusuf-kuru.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/yusuf-kuru.webp",
       "linkedin": "https://www.linkedin.com/in/yusufkuru4206?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
       "status": "alumni",
       "modalRole": null,
@@ -4993,7 +4993,7 @@
       "id": "zeren-kavaz",
       "slug": "zeren-kavaz",
       "name": "Zeren Kavaz",
-      "image": "https://test.gazisiber.org/assets/images/ekip/zeren-kavaz.webp",
+      "image": "https://gazisiber.org/assets/images/ekip/zeren-kavaz.webp",
       "linkedin": "https://tr.linkedin.com/in/zerenkavaz",
       "status": "alumni",
       "modalRole": null,
@@ -5041,7 +5041,7 @@
         "en": "ANNOUNCEMENT"
       },
       "cover": "",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=ekip-odevlendirme-mulakat-2026",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=ekip-odevlendirme-mulakat-2026",
       "categoryColor": "rgb(0, 103, 194)"
     },
     {
@@ -5062,7 +5062,7 @@
         "en": "TRAINING"
       },
       "cover": "",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mekanik-temel-araclar-egitimi",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=mekanik-temel-araclar-egitimi",
       "categoryColor": "rgb(144, 92, 6)"
     },
     {
@@ -5083,7 +5083,7 @@
         "en": "TRAINING"
       },
       "cover": "",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mekanik-ilk-egitim",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=mekanik-ilk-egitim",
       "categoryColor": "rgb(144, 92, 6)"
     },
     {
@@ -5103,8 +5103,8 @@
         "tr": "EĞİTİM",
         "en": "TRAINING"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/siber-egitimleri-2026.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=siber-egitimleri-2026",
+      "cover": "https://gazisiber.org/assets/images/events/siber-egitimleri-2026.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=siber-egitimleri-2026",
       "categoryColor": "rgb(10, 118, 83)"
     },
     {
@@ -5125,7 +5125,7 @@
         "en": "TRAINING"
       },
       "cover": "",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=yz-101-egitimi",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=yz-101-egitimi",
       "categoryColor": "rgb(175, 17, 199)"
     },
     {
@@ -5145,8 +5145,8 @@
         "tr": "KUTLAMA",
         "en": "CELEBRATION"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/kde-30-dogum-gunu.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=kde-dogum-gunu-partisi-2026",
+      "cover": "https://gazisiber.org/assets/images/events/kde-30-dogum-gunu.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=kde-dogum-gunu-partisi-2026",
       "categoryColor": "rgb(0, 103, 194)"
     },
     {
@@ -5166,8 +5166,8 @@
         "tr": "EĞİTİM",
         "en": "TRAINING"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/linux-egitimleri-2026.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=linux-egitimleri-2026",
+      "cover": "https://gazisiber.org/assets/images/events/linux-egitimleri-2026.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=linux-egitimleri-2026",
       "categoryColor": "rgb(173, 73, 4)"
     },
     {
@@ -5187,8 +5187,8 @@
         "tr": "EĞİTİM",
         "en": "TRAINING"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/c-egitimleri-2026.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=c-egitimleri-2026",
+      "cover": "https://gazisiber.org/assets/images/events/c-egitimleri-2026.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=c-egitimleri-2026",
       "categoryColor": "rgb(4, 114, 132)"
     },
     {
@@ -5208,8 +5208,8 @@
         "tr": "TANIŞMA",
         "en": "TANIŞMA"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/stand-tanisma-gunleri-2026.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=stand-tanisma-gunleri-2026",
+      "cover": "https://gazisiber.org/assets/images/events/stand-tanisma-gunleri-2026.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=stand-tanisma-gunleri-2026",
       "categoryColor": "rgb(10, 118, 83)"
     },
     {
@@ -5229,8 +5229,8 @@
         "tr": "TANIŞMA",
         "en": "TANIŞMA"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/tanisma-toplantisi-2026.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=tanisma-toplantisi-2026",
+      "cover": "https://gazisiber.org/assets/images/events/tanisma-toplantisi-2026.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=tanisma-toplantisi-2026",
       "categoryColor": "rgb(10, 118, 83)"
     },
     {
@@ -5250,8 +5250,8 @@
         "tr": "KAMP",
         "en": "KAMP"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/ozgur-yazilim-kampi-2026-1.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=ozgur-yazilim-kampi-2026",
+      "cover": "https://gazisiber.org/assets/images/events/ozgur-yazilim-kampi-2026-1.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=ozgur-yazilim-kampi-2026",
       "categoryColor": "rgb(10, 118, 83)"
     },
     {
@@ -5271,8 +5271,8 @@
         "tr": "ZİRVE",
         "en": "ZİRVE"
       },
-      "cover": "https://test.gazisiber.org/assets/images/seconf26/seconf7.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=seconf-26",
+      "cover": "https://gazisiber.org/assets/images/seconf26/seconf7.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=seconf-26",
       "categoryColor": "rgb(0, 103, 194)"
     },
     {
@@ -5293,7 +5293,7 @@
         "en": "SİMÜLASYON"
       },
       "cover": "",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=ankara-diplomasi-simulasyonu-2026",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=ankara-diplomasi-simulasyonu-2026",
       "categoryColor": "rgb(10, 118, 83)"
     },
     {
@@ -5313,8 +5313,8 @@
         "tr": "ZİRVE",
         "en": "ZİRVE"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/cyberrise-women-26.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=cyberrise-women-2026",
+      "cover": "https://gazisiber.org/assets/images/events/cyberrise-women-26.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=cyberrise-women-2026",
       "categoryColor": "rgb(175, 17, 199)"
     },
     {
@@ -5334,8 +5334,8 @@
         "tr": "EĞİTİM",
         "en": "EĞİTİM"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/guvenli-internet-egitimi.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=guvenli-internet-egitimi",
+      "cover": "https://gazisiber.org/assets/images/events/guvenli-internet-egitimi.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=guvenli-internet-egitimi",
       "categoryColor": "rgb(10, 118, 83)"
     },
     {
@@ -5355,8 +5355,8 @@
         "tr": "DUYURU",
         "en": "DUYURU"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/btk-iftar.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=btk-iftar-programi",
+      "cover": "https://gazisiber.org/assets/images/events/btk-iftar.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=btk-iftar-programi",
       "categoryColor": "rgb(11, 94, 229)"
     },
     {
@@ -5376,8 +5376,8 @@
         "tr": "EĞİTİM",
         "en": "EĞİTİM"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/llm-101.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=llm-101-webinar",
+      "cover": "https://gazisiber.org/assets/images/events/llm-101.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=llm-101-webinar",
       "categoryColor": "rgb(10, 118, 83)"
     },
     {
@@ -5397,8 +5397,8 @@
         "tr": "DATATHON",
         "en": "DATATHON"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/data-league.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=data-league-datathon",
+      "cover": "https://gazisiber.org/assets/images/events/data-league.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=data-league-datathon",
       "categoryColor": "rgb(11, 94, 229)"
     },
     {
@@ -5419,7 +5419,7 @@
         "en": "PROGRAM"
       },
       "cover": "",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=siber-vatan-2026",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=siber-vatan-2026",
       "categoryColor": "rgb(10, 118, 83)"
     },
     {
@@ -5439,8 +5439,8 @@
         "tr": "KONFERANS",
         "en": "KONFERANS"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/ozgur-yazilim-konferansi.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=ozgur-yazilim-konferansi",
+      "cover": "https://gazisiber.org/assets/images/events/ozgur-yazilim-konferansi.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=ozgur-yazilim-konferansi",
       "categoryColor": "rgb(175, 17, 199)"
     },
     {
@@ -5460,8 +5460,8 @@
         "tr": "SÖYLEŞİ",
         "en": "SÖYLEŞİ"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/tea-talk-battal-koc.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=tea-talk-battal-koc",
+      "cover": "https://gazisiber.org/assets/images/events/tea-talk-battal-koc.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=tea-talk-battal-koc",
       "categoryColor": "rgb(0, 103, 194)"
     },
     {
@@ -5481,8 +5481,8 @@
         "tr": "SÖYLEŞİ",
         "en": "SÖYLEŞİ"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/tea-talk-kaan-can-yilmaz.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=tea-talk-kaan-can-yilmaz",
+      "cover": "https://gazisiber.org/assets/images/events/tea-talk-kaan-can-yilmaz.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=tea-talk-kaan-can-yilmaz",
       "categoryColor": "rgb(0, 103, 194)"
     },
     {
@@ -5502,8 +5502,8 @@
         "tr": "EĞİTİM",
         "en": "EĞİTİM"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/c-programlama-egitimi.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=c-programlama-egitimi",
+      "cover": "https://gazisiber.org/assets/images/events/c-programlama-egitimi.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=c-programlama-egitimi",
       "categoryColor": "rgb(10, 118, 83)"
     },
     {
@@ -5523,8 +5523,8 @@
         "tr": "EĞİTİM",
         "en": "EĞİTİM"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/java-programlama-egitimi.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=java-programlama-egitimi",
+      "cover": "https://gazisiber.org/assets/images/events/java-programlama-egitimi.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=java-programlama-egitimi",
       "categoryColor": "rgb(10, 118, 83)"
     },
     {
@@ -5544,8 +5544,8 @@
         "tr": "EĞİTİM",
         "en": "EĞİTİM"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/sui-move-workshop.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=sui-move-workshop",
+      "cover": "https://gazisiber.org/assets/images/events/sui-move-workshop.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=sui-move-workshop",
       "categoryColor": "rgb(10, 118, 83)"
     },
     {
@@ -5565,8 +5565,8 @@
         "tr": "EĞİTİM",
         "en": "EĞİTİM"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/solidworks-egitimi.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=solidworks-egitimi",
+      "cover": "https://gazisiber.org/assets/images/events/solidworks-egitimi.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=solidworks-egitimi",
       "categoryColor": "rgb(10, 118, 83)"
     },
     {
@@ -5586,8 +5586,8 @@
         "tr": "EĞİTİM",
         "en": "EĞİTİM"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/yazilim-ve-regulasyonlar.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=yazilim-ve-regulasyonlar",
+      "cover": "https://gazisiber.org/assets/images/events/yazilim-ve-regulasyonlar.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=yazilim-ve-regulasyonlar",
       "categoryColor": "rgb(10, 118, 83)"
     },
     {
@@ -5607,8 +5607,8 @@
         "tr": "EĞİTİM",
         "en": "EĞİTİM"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/mobil-101-egitimi.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mobil-101-egitimi",
+      "cover": "https://gazisiber.org/assets/images/events/mobil-101-egitimi.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=mobil-101-egitimi",
       "categoryColor": "rgb(10, 118, 83)"
     },
     {
@@ -5628,8 +5628,8 @@
         "tr": "EĞİTİM",
         "en": "EĞİTİM"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/defensive-security-workshop.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=defensive-security-workshop",
+      "cover": "https://gazisiber.org/assets/images/events/defensive-security-workshop.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=defensive-security-workshop",
       "categoryColor": "rgb(10, 118, 83)"
     },
     {
@@ -5649,8 +5649,8 @@
         "tr": "ZİRVE",
         "en": "ZİRVE"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/tech-security-summit-25.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=tech-security-summit-25",
+      "cover": "https://gazisiber.org/assets/images/events/tech-security-summit-25.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=tech-security-summit-25",
       "categoryColor": "rgb(175, 17, 199)"
     },
     {
@@ -5670,8 +5670,8 @@
         "tr": "SEMPOZYUM",
         "en": "SEMPOZYUM"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/mobil-yazilim-gelistirme-sempozyumu.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mobil-yazilim-gelistirme-sempozyumu",
+      "cover": "https://gazisiber.org/assets/images/events/mobil-yazilim-gelistirme-sempozyumu.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=mobil-yazilim-gelistirme-sempozyumu",
       "categoryColor": "rgb(175, 17, 199)"
     },
     {
@@ -5691,8 +5691,8 @@
         "tr": "ZİRVE",
         "en": "ZİRVE"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/data-league-summit-2.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=data-league-summit-2",
+      "cover": "https://gazisiber.org/assets/images/events/data-league-summit-2.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=data-league-summit-2",
       "categoryColor": "rgb(175, 17, 199)"
     },
     {
@@ -5712,8 +5712,8 @@
         "tr": "KONFERANS",
         "en": "KONFERANS"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/veri-odakli-psikiyatrik-degerlendirme.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=veri-odakli-psikiyatrik-degerlendirme",
+      "cover": "https://gazisiber.org/assets/images/events/veri-odakli-psikiyatrik-degerlendirme.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=veri-odakli-psikiyatrik-degerlendirme",
       "categoryColor": "rgb(175, 17, 199)"
     },
     {
@@ -5734,7 +5734,7 @@
         "en": "TRAINING"
       },
       "cover": "",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=kicad-egitimi",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=kicad-egitimi",
       "categoryColor": "rgb(4, 114, 132)"
     },
     {
@@ -5754,8 +5754,8 @@
         "tr": "DUYURU",
         "en": "ANNOUNCEMENT"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/ctf-aksami-2026.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=ctf-aksami-2026",
+      "cover": "https://gazisiber.org/assets/images/events/ctf-aksami-2026.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=ctf-aksami-2026",
       "categoryColor": "rgb(207, 18, 18)"
     },
     {
@@ -5776,7 +5776,7 @@
         "en": "TALK"
       },
       "cover": "",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=yz-sohbetleri-1",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=yz-sohbetleri-1",
       "categoryColor": "rgb(175, 17, 199)"
     },
     {
@@ -5797,7 +5797,7 @@
         "en": "TRAINING"
       },
       "cover": "",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mekanik-egitimleri",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=mekanik-egitimleri",
       "categoryColor": "rgb(144, 92, 6)"
     },
     {
@@ -5817,8 +5817,8 @@
         "tr": "İKİNCİLİK",
         "en": "2ND PLACE"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/e-safe-11-4.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=e-safe-11-ikincilik",
+      "cover": "https://gazisiber.org/assets/images/events/e-safe-11-4.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=e-safe-11-ikincilik",
       "categoryColor": "rgb(82, 104, 143)"
     },
     {
@@ -5838,8 +5838,8 @@
         "tr": "BİRİNCİLİK",
         "en": "1ST PLACE"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/anadolu-penguenleri-2.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=teknofest-26-pardus-birincilik",
+      "cover": "https://gazisiber.org/assets/images/events/anadolu-penguenleri-2.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=teknofest-26-pardus-birincilik",
       "categoryColor": "rgb(207, 18, 18)"
     },
     {
@@ -5859,8 +5859,8 @@
         "tr": "DERECE",
         "en": "DERECE"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/dataforce1.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=dataforge-26-birincilik",
+      "cover": "https://gazisiber.org/assets/images/events/dataforce1.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=dataforge-26-birincilik",
       "categoryColor": "rgb(207, 18, 18)"
     },
     {
@@ -5880,8 +5880,8 @@
         "tr": "DERECE",
         "en": "DERECE"
       },
-      "cover": "https://test.gazisiber.org/data/trophies/hackmetu26/1772207544306.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=hackmetu-26-ikincilik",
+      "cover": "https://gazisiber.org/data/trophies/hackmetu26/1772207544306.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=hackmetu-26-ikincilik",
       "categoryColor": "rgb(207, 18, 18)"
     },
     {
@@ -5901,8 +5901,8 @@
         "tr": "MANSİYON",
         "en": "MANSİYON"
       },
-      "cover": "https://test.gazisiber.org/data/trophies/UDHAM/UDHAM_odul.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=udham-mansiyon-odulu",
+      "cover": "https://gazisiber.org/data/trophies/UDHAM/UDHAM_odul.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=udham-mansiyon-odulu",
       "categoryColor": "rgb(144, 92, 6)"
     },
     {
@@ -5922,8 +5922,8 @@
         "tr": "DESTEK",
         "en": "DESTEK"
       },
-      "cover": "https://test.gazisiber.org/data/trophies/E-Safe/1771263595605.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=e-safe-zirve-destegi",
+      "cover": "https://gazisiber.org/data/trophies/E-Safe/1771263595605.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=e-safe-zirve-destegi",
       "categoryColor": "rgb(9, 110, 156)"
     },
     {
@@ -5943,8 +5943,8 @@
         "tr": "ÖDÜL",
         "en": "ÖDÜL"
       },
-      "cover": "https://test.gazisiber.org/data/trophies/5g-konumlandirma-yarismasi/5g_odul.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=5g-konumlandirma-ozgun-yazilim-odulu",
+      "cover": "https://gazisiber.org/data/trophies/5g-konumlandirma-yarismasi/5g_odul.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=5g-konumlandirma-ozgun-yazilim-odulu",
       "categoryColor": "rgb(207, 18, 18)"
     }
   ],
@@ -5967,7 +5967,7 @@
         "en": "ANNOUNCEMENT"
       },
       "cover": "",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=ekip-odevlendirme-mulakat-2026",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=ekip-odevlendirme-mulakat-2026",
       "categoryColor": "rgb(0, 103, 194)"
     },
     "mekanik-temel-araclar-egitimi": {
@@ -5988,7 +5988,7 @@
         "en": "TRAINING"
       },
       "cover": "",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mekanik-temel-araclar-egitimi",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=mekanik-temel-araclar-egitimi",
       "categoryColor": "rgb(144, 92, 6)"
     },
     "mekanik-ilk-egitim": {
@@ -6009,7 +6009,7 @@
         "en": "TRAINING"
       },
       "cover": "",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mekanik-ilk-egitim",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=mekanik-ilk-egitim",
       "categoryColor": "rgb(144, 92, 6)"
     },
     "siber-egitimleri-2026": {
@@ -6029,8 +6029,8 @@
         "tr": "EĞİTİM",
         "en": "TRAINING"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/siber-egitimleri-2026.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=siber-egitimleri-2026",
+      "cover": "https://gazisiber.org/assets/images/events/siber-egitimleri-2026.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=siber-egitimleri-2026",
       "categoryColor": "rgb(10, 118, 83)"
     },
     "yz-101-egitimi": {
@@ -6051,7 +6051,7 @@
         "en": "TRAINING"
       },
       "cover": "",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=yz-101-egitimi",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=yz-101-egitimi",
       "categoryColor": "rgb(175, 17, 199)"
     },
     "kde-dogum-gunu-partisi-2026": {
@@ -6071,8 +6071,8 @@
         "tr": "KUTLAMA",
         "en": "CELEBRATION"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/kde-30-dogum-gunu.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=kde-dogum-gunu-partisi-2026",
+      "cover": "https://gazisiber.org/assets/images/events/kde-30-dogum-gunu.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=kde-dogum-gunu-partisi-2026",
       "categoryColor": "rgb(0, 103, 194)"
     },
     "linux-egitimleri-2026": {
@@ -6092,8 +6092,8 @@
         "tr": "EĞİTİM",
         "en": "TRAINING"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/linux-egitimleri-2026.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=linux-egitimleri-2026",
+      "cover": "https://gazisiber.org/assets/images/events/linux-egitimleri-2026.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=linux-egitimleri-2026",
       "categoryColor": "rgb(173, 73, 4)"
     },
     "c-egitimleri-2026": {
@@ -6113,8 +6113,8 @@
         "tr": "EĞİTİM",
         "en": "TRAINING"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/c-egitimleri-2026.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=c-egitimleri-2026",
+      "cover": "https://gazisiber.org/assets/images/events/c-egitimleri-2026.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=c-egitimleri-2026",
       "categoryColor": "rgb(4, 114, 132)"
     },
     "stand-tanisma-gunleri-2026": {
@@ -6134,8 +6134,8 @@
         "tr": "TANIŞMA",
         "en": "TANIŞMA"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/stand-tanisma-gunleri-2026.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=stand-tanisma-gunleri-2026",
+      "cover": "https://gazisiber.org/assets/images/events/stand-tanisma-gunleri-2026.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=stand-tanisma-gunleri-2026",
       "categoryColor": "rgb(10, 118, 83)"
     },
     "tanisma-toplantisi-2026": {
@@ -6155,8 +6155,8 @@
         "tr": "TANIŞMA",
         "en": "TANIŞMA"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/tanisma-toplantisi-2026.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=tanisma-toplantisi-2026",
+      "cover": "https://gazisiber.org/assets/images/events/tanisma-toplantisi-2026.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=tanisma-toplantisi-2026",
       "categoryColor": "rgb(10, 118, 83)"
     },
     "ozgur-yazilim-kampi-2026": {
@@ -6176,8 +6176,8 @@
         "tr": "KAMP",
         "en": "KAMP"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/ozgur-yazilim-kampi-2026-1.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=ozgur-yazilim-kampi-2026",
+      "cover": "https://gazisiber.org/assets/images/events/ozgur-yazilim-kampi-2026-1.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=ozgur-yazilim-kampi-2026",
       "categoryColor": "rgb(10, 118, 83)"
     },
     "seconf-26": {
@@ -6197,8 +6197,8 @@
         "tr": "ZİRVE",
         "en": "ZİRVE"
       },
-      "cover": "https://test.gazisiber.org/assets/images/seconf26/seconf7.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=seconf-26",
+      "cover": "https://gazisiber.org/assets/images/seconf26/seconf7.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=seconf-26",
       "categoryColor": "rgb(0, 103, 194)"
     },
     "ankara-diplomasi-simulasyonu-2026": {
@@ -6219,7 +6219,7 @@
         "en": "SİMÜLASYON"
       },
       "cover": "",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=ankara-diplomasi-simulasyonu-2026",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=ankara-diplomasi-simulasyonu-2026",
       "categoryColor": "rgb(10, 118, 83)"
     },
     "cyberrise-women-2026": {
@@ -6239,8 +6239,8 @@
         "tr": "ZİRVE",
         "en": "ZİRVE"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/cyberrise-women-26.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=cyberrise-women-2026",
+      "cover": "https://gazisiber.org/assets/images/events/cyberrise-women-26.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=cyberrise-women-2026",
       "categoryColor": "rgb(175, 17, 199)"
     },
     "guvenli-internet-egitimi": {
@@ -6260,8 +6260,8 @@
         "tr": "EĞİTİM",
         "en": "EĞİTİM"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/guvenli-internet-egitimi.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=guvenli-internet-egitimi",
+      "cover": "https://gazisiber.org/assets/images/events/guvenli-internet-egitimi.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=guvenli-internet-egitimi",
       "categoryColor": "rgb(10, 118, 83)"
     },
     "btk-iftar-programi": {
@@ -6281,8 +6281,8 @@
         "tr": "DUYURU",
         "en": "DUYURU"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/btk-iftar.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=btk-iftar-programi",
+      "cover": "https://gazisiber.org/assets/images/events/btk-iftar.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=btk-iftar-programi",
       "categoryColor": "rgb(11, 94, 229)"
     },
     "llm-101-webinar": {
@@ -6302,8 +6302,8 @@
         "tr": "EĞİTİM",
         "en": "EĞİTİM"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/llm-101.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=llm-101-webinar",
+      "cover": "https://gazisiber.org/assets/images/events/llm-101.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=llm-101-webinar",
       "categoryColor": "rgb(10, 118, 83)"
     },
     "data-league-datathon": {
@@ -6323,8 +6323,8 @@
         "tr": "DATATHON",
         "en": "DATATHON"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/data-league.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=data-league-datathon",
+      "cover": "https://gazisiber.org/assets/images/events/data-league.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=data-league-datathon",
       "categoryColor": "rgb(11, 94, 229)"
     },
     "siber-vatan-2026": {
@@ -6345,7 +6345,7 @@
         "en": "PROGRAM"
       },
       "cover": "",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=siber-vatan-2026",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=siber-vatan-2026",
       "categoryColor": "rgb(10, 118, 83)"
     },
     "ozgur-yazilim-konferansi": {
@@ -6365,8 +6365,8 @@
         "tr": "KONFERANS",
         "en": "KONFERANS"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/ozgur-yazilim-konferansi.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=ozgur-yazilim-konferansi",
+      "cover": "https://gazisiber.org/assets/images/events/ozgur-yazilim-konferansi.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=ozgur-yazilim-konferansi",
       "categoryColor": "rgb(175, 17, 199)"
     },
     "tea-talk-battal-koc": {
@@ -6386,8 +6386,8 @@
         "tr": "SÖYLEŞİ",
         "en": "SÖYLEŞİ"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/tea-talk-battal-koc.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=tea-talk-battal-koc",
+      "cover": "https://gazisiber.org/assets/images/events/tea-talk-battal-koc.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=tea-talk-battal-koc",
       "categoryColor": "rgb(0, 103, 194)"
     },
     "tea-talk-kaan-can-yilmaz": {
@@ -6407,8 +6407,8 @@
         "tr": "SÖYLEŞİ",
         "en": "SÖYLEŞİ"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/tea-talk-kaan-can-yilmaz.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=tea-talk-kaan-can-yilmaz",
+      "cover": "https://gazisiber.org/assets/images/events/tea-talk-kaan-can-yilmaz.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=tea-talk-kaan-can-yilmaz",
       "categoryColor": "rgb(0, 103, 194)"
     },
     "c-programlama-egitimi": {
@@ -6428,8 +6428,8 @@
         "tr": "EĞİTİM",
         "en": "EĞİTİM"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/c-programlama-egitimi.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=c-programlama-egitimi",
+      "cover": "https://gazisiber.org/assets/images/events/c-programlama-egitimi.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=c-programlama-egitimi",
       "categoryColor": "rgb(10, 118, 83)"
     },
     "java-programlama-egitimi": {
@@ -6449,8 +6449,8 @@
         "tr": "EĞİTİM",
         "en": "EĞİTİM"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/java-programlama-egitimi.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=java-programlama-egitimi",
+      "cover": "https://gazisiber.org/assets/images/events/java-programlama-egitimi.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=java-programlama-egitimi",
       "categoryColor": "rgb(10, 118, 83)"
     },
     "sui-move-workshop": {
@@ -6470,8 +6470,8 @@
         "tr": "EĞİTİM",
         "en": "EĞİTİM"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/sui-move-workshop.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=sui-move-workshop",
+      "cover": "https://gazisiber.org/assets/images/events/sui-move-workshop.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=sui-move-workshop",
       "categoryColor": "rgb(10, 118, 83)"
     },
     "solidworks-egitimi": {
@@ -6491,8 +6491,8 @@
         "tr": "EĞİTİM",
         "en": "EĞİTİM"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/solidworks-egitimi.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=solidworks-egitimi",
+      "cover": "https://gazisiber.org/assets/images/events/solidworks-egitimi.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=solidworks-egitimi",
       "categoryColor": "rgb(10, 118, 83)"
     },
     "yazilim-ve-regulasyonlar": {
@@ -6512,8 +6512,8 @@
         "tr": "EĞİTİM",
         "en": "EĞİTİM"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/yazilim-ve-regulasyonlar.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=yazilim-ve-regulasyonlar",
+      "cover": "https://gazisiber.org/assets/images/events/yazilim-ve-regulasyonlar.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=yazilim-ve-regulasyonlar",
       "categoryColor": "rgb(10, 118, 83)"
     },
     "mobil-101-egitimi": {
@@ -6533,8 +6533,8 @@
         "tr": "EĞİTİM",
         "en": "EĞİTİM"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/mobil-101-egitimi.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mobil-101-egitimi",
+      "cover": "https://gazisiber.org/assets/images/events/mobil-101-egitimi.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=mobil-101-egitimi",
       "categoryColor": "rgb(10, 118, 83)"
     },
     "defensive-security-workshop": {
@@ -6554,8 +6554,8 @@
         "tr": "EĞİTİM",
         "en": "EĞİTİM"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/defensive-security-workshop.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=defensive-security-workshop",
+      "cover": "https://gazisiber.org/assets/images/events/defensive-security-workshop.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=defensive-security-workshop",
       "categoryColor": "rgb(10, 118, 83)"
     },
     "tech-security-summit-25": {
@@ -6575,8 +6575,8 @@
         "tr": "ZİRVE",
         "en": "ZİRVE"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/tech-security-summit-25.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=tech-security-summit-25",
+      "cover": "https://gazisiber.org/assets/images/events/tech-security-summit-25.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=tech-security-summit-25",
       "categoryColor": "rgb(175, 17, 199)"
     },
     "mobil-yazilim-gelistirme-sempozyumu": {
@@ -6596,8 +6596,8 @@
         "tr": "SEMPOZYUM",
         "en": "SEMPOZYUM"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/mobil-yazilim-gelistirme-sempozyumu.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mobil-yazilim-gelistirme-sempozyumu",
+      "cover": "https://gazisiber.org/assets/images/events/mobil-yazilim-gelistirme-sempozyumu.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=mobil-yazilim-gelistirme-sempozyumu",
       "categoryColor": "rgb(175, 17, 199)"
     },
     "data-league-summit-2": {
@@ -6617,8 +6617,8 @@
         "tr": "ZİRVE",
         "en": "ZİRVE"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/data-league-summit-2.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=data-league-summit-2",
+      "cover": "https://gazisiber.org/assets/images/events/data-league-summit-2.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=data-league-summit-2",
       "categoryColor": "rgb(175, 17, 199)"
     },
     "veri-odakli-psikiyatrik-degerlendirme": {
@@ -6638,8 +6638,8 @@
         "tr": "KONFERANS",
         "en": "KONFERANS"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/veri-odakli-psikiyatrik-degerlendirme.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=veri-odakli-psikiyatrik-degerlendirme",
+      "cover": "https://gazisiber.org/assets/images/events/veri-odakli-psikiyatrik-degerlendirme.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=veri-odakli-psikiyatrik-degerlendirme",
       "categoryColor": "rgb(175, 17, 199)"
     },
     "kicad-egitimi": {
@@ -6660,7 +6660,7 @@
         "en": "TRAINING"
       },
       "cover": "",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=kicad-egitimi",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=kicad-egitimi",
       "categoryColor": "rgb(4, 114, 132)"
     },
     "ctf-aksami-2026": {
@@ -6680,8 +6680,8 @@
         "tr": "DUYURU",
         "en": "ANNOUNCEMENT"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/ctf-aksami-2026.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=ctf-aksami-2026",
+      "cover": "https://gazisiber.org/assets/images/events/ctf-aksami-2026.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=ctf-aksami-2026",
       "categoryColor": "rgb(207, 18, 18)"
     },
     "yz-sohbetleri-1": {
@@ -6702,7 +6702,7 @@
         "en": "TALK"
       },
       "cover": "",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=yz-sohbetleri-1",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=yz-sohbetleri-1",
       "categoryColor": "rgb(175, 17, 199)"
     },
     "mekanik-egitimleri": {
@@ -6723,7 +6723,7 @@
         "en": "TRAINING"
       },
       "cover": "",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=mekanik-egitimleri",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=mekanik-egitimleri",
       "categoryColor": "rgb(144, 92, 6)"
     },
     "e-safe-11-ikincilik": {
@@ -6743,8 +6743,8 @@
         "tr": "İKİNCİLİK",
         "en": "2ND PLACE"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/e-safe-11-4.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=e-safe-11-ikincilik",
+      "cover": "https://gazisiber.org/assets/images/events/e-safe-11-4.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=e-safe-11-ikincilik",
       "categoryColor": "rgb(82, 104, 143)"
     },
     "teknofest-26-pardus-birincilik": {
@@ -6764,8 +6764,8 @@
         "tr": "BİRİNCİLİK",
         "en": "1ST PLACE"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/anadolu-penguenleri-2.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=teknofest-26-pardus-birincilik",
+      "cover": "https://gazisiber.org/assets/images/events/anadolu-penguenleri-2.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=teknofest-26-pardus-birincilik",
       "categoryColor": "rgb(207, 18, 18)"
     },
     "dataforge-26-birincilik": {
@@ -6785,8 +6785,8 @@
         "tr": "DERECE",
         "en": "DERECE"
       },
-      "cover": "https://test.gazisiber.org/assets/images/events/dataforce1.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=dataforge-26-birincilik",
+      "cover": "https://gazisiber.org/assets/images/events/dataforce1.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=dataforge-26-birincilik",
       "categoryColor": "rgb(207, 18, 18)"
     },
     "hackmetu-26-ikincilik": {
@@ -6806,8 +6806,8 @@
         "tr": "DERECE",
         "en": "DERECE"
       },
-      "cover": "https://test.gazisiber.org/data/trophies/hackmetu26/1772207544306.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=hackmetu-26-ikincilik",
+      "cover": "https://gazisiber.org/data/trophies/hackmetu26/1772207544306.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=hackmetu-26-ikincilik",
       "categoryColor": "rgb(207, 18, 18)"
     },
     "udham-mansiyon-odulu": {
@@ -6827,8 +6827,8 @@
         "tr": "MANSİYON",
         "en": "MANSİYON"
       },
-      "cover": "https://test.gazisiber.org/data/trophies/UDHAM/UDHAM_odul.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=udham-mansiyon-odulu",
+      "cover": "https://gazisiber.org/data/trophies/UDHAM/UDHAM_odul.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=udham-mansiyon-odulu",
       "categoryColor": "rgb(144, 92, 6)"
     },
     "e-safe-zirve-destegi": {
@@ -6848,8 +6848,8 @@
         "tr": "DESTEK",
         "en": "DESTEK"
       },
-      "cover": "https://test.gazisiber.org/data/trophies/E-Safe/1771263595605.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=e-safe-zirve-destegi",
+      "cover": "https://gazisiber.org/data/trophies/E-Safe/1771263595605.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=e-safe-zirve-destegi",
       "categoryColor": "rgb(9, 110, 156)"
     },
     "5g-konumlandirma-ozgun-yazilim-odulu": {
@@ -6869,8 +6869,8 @@
         "tr": "ÖDÜL",
         "en": "ÖDÜL"
       },
-      "cover": "https://test.gazisiber.org/data/trophies/5g-konumlandirma-yarismasi/5g_odul.webp",
-      "url": "https://test.gazisiber.org/etkinlik-detay.html?id=5g-konumlandirma-ozgun-yazilim-odulu",
+      "cover": "https://gazisiber.org/data/trophies/5g-konumlandirma-yarismasi/5g_odul.webp",
+      "url": "https://gazisiber.org/etkinlik-detay.html?id=5g-konumlandirma-ozgun-yazilim-odulu",
       "categoryColor": "rgb(207, 18, 18)"
     }
   }
