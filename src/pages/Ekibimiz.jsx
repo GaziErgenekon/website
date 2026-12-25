@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { FaArrowDown } from "react-icons/fa6";
 import {
-  Link,
   useLocation,
   useNavigate,
   useSearchParams,
@@ -175,25 +174,6 @@ const Ekibimiz = () => {
             />
           ))}
 
-        <section className="mt-12 sm:mt-20">
-          <Link
-            to="/iz-birakanlar"
-            className="group mx-auto flex h-full w-full max-w-2xl flex-col items-center justify-center rounded-2xl border border-secondary/10 bg-foreground/[0.02] p-6 text-center transition-colors hover:border-primary/40 sm:p-10"
-          >
-            <span className="inline-flex items-center gap-2 text-lg font-bold text-foreground transition-colors group-hover:text-primary sm:text-xl">
-              {t("team.alumniCta")}
-              <span
-                aria-hidden="true"
-                className="transition-transform group-hover:translate-x-1"
-              >
-                →
-              </span>
-            </span>
-            <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-foreground/60 sm:text-base">
-              {t("team.alumniCtaText")}
-            </p>
-          </Link>
-        </section>
       </div>
 
       <PersonModal person={selected} onClose={handleClosePerson} />
