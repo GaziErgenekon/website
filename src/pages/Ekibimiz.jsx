@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { FaArrowDown } from "react-icons/fa6";
 import {
   Link,
   useLocation,
@@ -130,47 +131,32 @@ const Ekibimiz = () => {
           </div>
         </section>
 
-        <section
-          aria-labelledby="team-management-heading"
-          className="mb-10 sm:mb-16"
-        >
-          <h2
-            id="team-management-heading"
-            className="mb-8 text-center text-base font-bold uppercase tracking-widest text-foreground/50"
+        <div className="mx-auto mb-6 sm:mb-8">
+          <a
+            href="https://test.gazisiber.org/ekipler.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group flex w-full flex-col items-center justify-center rounded-2xl border border-primary/25 bg-radial-[at_50%_0%] from-primary/15 via-primary/5 to-transparent p-6 text-center transition-colors hover:border-primary/60 sm:p-8"
           >
-            {t("team.management")}
-          </h2>
-          <div className="mx-auto grid max-w-6xl grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4 xl:grid-cols-5">
-            {teamStructure.managementBoard.map((person) => (
-              <PersonCard
-                key={person.id}
-                person={person}
-                onOpen={handleOpenPerson}
-              />
-            ))}
+            <span className="inline-flex items-center gap-2 text-lg font-bold text-foreground transition-colors group-hover:text-primary sm:text-xl">
+              {t("team.technicalLink")}
+              <span aria-hidden="true" className="text-sm">
+                ↗
+              </span>
+            </span>
+            <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-foreground/60 sm:text-base">
+              {t("team.technicalLinkText")}
+            </p>
+            <span className="mt-3 text-xs font-medium text-primary/70">
+              {lang === "tr"
+                ? `${gazisiberStats.people} kişi · ${gazisiberStats.events} faaliyet`
+                : `${gazisiberStats.people} people · ${gazisiberStats.events} events`}
+            </span>
+          </a>
+          <div className="mt-4 flex justify-center sm:mt-5" aria-hidden="true">
+            <FaArrowDown className="text-primary/70" size={18} />
           </div>
-        </section>
-
-        <section
-          aria-labelledby="team-audit-heading"
-          className="mb-10 sm:mb-16"
-        >
-          <h2
-            id="team-audit-heading"
-            className="mb-8 text-center text-base font-bold uppercase tracking-widest text-foreground/50"
-          >
-            {t("team.audit")}
-          </h2>
-          <div className="mx-auto grid max-w-2xl grid-cols-1 gap-4 sm:gap-6 md:grid-cols-2">
-            {teamStructure.auditBoard.map((person) => (
-              <PersonCard
-                key={person.id}
-                person={person}
-                onOpen={handleOpenPerson}
-              />
-            ))}
-          </div>
-        </section>
+        </div>
 
         <CompetitionTeams
           openTeamId={openTeamId}
@@ -189,10 +175,10 @@ const Ekibimiz = () => {
             />
           ))}
 
-        <section className="mt-12 grid gap-4 sm:mt-20 sm:grid-cols-2">
+        <section className="mt-12 sm:mt-20">
           <Link
             to="/iz-birakanlar"
-            className="group flex h-full flex-col items-center justify-center rounded-2xl border border-secondary/10 bg-foreground/[0.02] p-6 text-center transition-colors hover:border-primary/40 sm:p-10"
+            className="group mx-auto flex h-full w-full max-w-2xl flex-col items-center justify-center rounded-2xl border border-secondary/10 bg-foreground/[0.02] p-6 text-center transition-colors hover:border-primary/40 sm:p-10"
           >
             <span className="inline-flex items-center gap-2 text-lg font-bold text-foreground transition-colors group-hover:text-primary sm:text-xl">
               {t("team.alumniCta")}
@@ -207,28 +193,6 @@ const Ekibimiz = () => {
               {t("team.alumniCtaText")}
             </p>
           </Link>
-
-          <a
-            href="https://test.gazisiber.org/ekipler.html"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group flex h-full flex-col items-center justify-center rounded-2xl border border-secondary/10 bg-foreground/[0.02] p-6 text-center transition-colors hover:border-primary/40 sm:p-10"
-          >
-            <span className="inline-flex items-center gap-2 text-lg font-bold text-foreground transition-colors group-hover:text-primary sm:text-xl">
-              {t("team.technicalLink")}
-              <span aria-hidden="true" className="text-sm">
-                ↗
-              </span>
-            </span>
-            <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-foreground/60 sm:text-base">
-              {t("team.technicalLinkText")}
-            </p>
-            <span className="mt-3 text-xs font-medium text-primary/70">
-              {lang === "tr"
-                ? `${gazisiberStats.people} kişi · ${gazisiberStats.events} faaliyet`
-                : `${gazisiberStats.people} people · ${gazisiberStats.events} events`}
-            </span>
-          </a>
         </section>
       </div>
 
