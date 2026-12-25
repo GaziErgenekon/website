@@ -3,7 +3,11 @@ import { Link } from "react-router-dom";
 import { FaLinkedinIn } from "react-icons/fa";
 import Modal from "../ui/Modal";
 import Button from "../ui/Button";
-import { activitiesBySlug, projectsBySlug } from "../../constants";
+import {
+  activitiesBySlug,
+  projectsBySlug,
+  ROLES,
+} from "../../constants";
 import {
   getGazisiberEventUrl,
   getGazisiberPerson,
@@ -19,9 +23,11 @@ const getInitials = (name = "") =>
     .slice(0, 2)
     .join("");
 
-const getPrimaryRole = (person) =>
-  person?.positions?.find((position) => position.current)?.title ??
-  person?.positions?.[0]?.title ??
+const HIDDEN_ROLE_TITLES = new Set([ROLES.management, ROLES.audit]);
+
+const getPrimaryRole = (positions) =>
+  positions.find((position) => position.current)?.title ??
+  positions[0]?.title ??
   "";
 
 const SectionHeading = ({ id, children }) => (
@@ -40,7 +46,10 @@ const PersonModal = ({ person, onClose }) => {
 
   const isAlumni = person.status === "alumni";
   const initials = getInitials(person.name);
-  const primaryRole = getPrimaryRole(person);
+  const positions = (person.positions ?? []).filter(
+    (position) => !HIDDEN_ROLE_TITLES.has(position.title),
+  );
+  const primaryRole = getPrimaryRole(positions);
   const gazisiber = getGazisiberPerson(person);
   const gazisiberSummary = gazisiber
     ? lang === "tr"
@@ -139,40 +148,42 @@ const PersonModal = ({ person, onClose }) => {
         </div>
 
         {/* Görevler */}
-        <section aria-labelledby="person-positions-heading">
-          <SectionHeading id="person-positions-heading">
-            {t("team.positions")}
-          </SectionHeading>
-          <div className="grid gap-3 sm:grid-cols-2">
-            {person.positions?.map((position, index) => (
-              <div
-                key={`${tx(position.org)}-${index}`}
-                className="rounded-xl border border-secondary/10 bg-foreground/[0.02] p-4"
-              >
-                <p className="text-[11px] uppercase tracking-wider text-foreground/40">
-                  {tx(position.org)}
-                </p>
-                <p className="mt-1 font-semibold text-foreground">
-                  {tx(position.title)}
-                </p>
-                <div className="mt-2 flex flex-wrap items-center gap-2 text-xs text-foreground/50">
-                  <span>{position.period}</span>
-                  <span
-                    className={`rounded-full border px-2 py-0.5 font-medium ${
-                      position.current
-                        ? "border-success/30 bg-success/10 text-success"
-                        : "border-secondary/15 bg-foreground/5 text-foreground/50"
-                    }`}
-                  >
-                    {position.current
-                      ? t("team.current")
-                      : t("team.pastPeriod")}
-                  </span>
+        {positions.length > 0 && (
+          <section aria-labelledby="person-positions-heading">
+            <SectionHeading id="person-positions-heading">
+              {t("team.positions")}
+            </SectionHeading>
+            <div className="grid gap-3 sm:grid-cols-2">
+              {positions.map((position, index) => (
+                <div
+                  key={`${tx(position.org)}-${index}`}
+                  className="rounded-xl border border-secondary/10 bg-foreground/[0.02] p-4"
+                >
+                  <p className="text-[11px] uppercase tracking-wider text-foreground/40">
+                    {tx(position.org)}
+                  </p>
+                  <p className="mt-1 font-semibold text-foreground">
+                    {tx(position.title)}
+                  </p>
+                  <div className="mt-2 flex flex-wrap items-center gap-2 text-xs text-foreground/50">
+                    <span>{position.period}</span>
+                    <span
+                      className={`rounded-full border px-2 py-0.5 font-medium ${
+                        position.current
+                          ? "border-success/30 bg-success/10 text-success"
+                          : "border-secondary/15 bg-foreground/5 text-foreground/50"
+                      }`}
+                    >
+                      {position.current
+                        ? t("team.current")
+                        : t("team.pastPeriod")}
+                    </span>
+                  </div>
                 </div>
-              </div>
-            ))}
-          </div>
-        </section>
+              ))}
+            </div>
+          </section>
+        )}
 
         {gazisiber && gazisiber.positions.length > 0 && (
           <section aria-labelledby="person-gazisiber-positions-heading">
