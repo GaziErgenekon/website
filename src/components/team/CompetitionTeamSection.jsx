@@ -49,11 +49,11 @@ const ROLE_BY_TEAM = {
 };
 
 const RosterPlaceholder = ({ label }) => (
-  <div className="col-center h-full rounded-xl border border-dashed border-secondary/20 bg-foreground/[0.02] p-3 text-center sm:p-4">
-    <div className="mb-3 flex size-20 items-center justify-center rounded-full border-2 border-dashed border-secondary/15 bg-secondary/5 text-foreground/30 sm:size-24">
-      <FaPlus size={18} aria-hidden="true" />
+  <div className="col-center h-full rounded-xl border border-dashed border-secondary/20 bg-foreground/[0.02] p-4 text-center sm:p-6">
+    <div className="mb-4 flex size-28 items-center justify-center rounded-full border-2 border-dashed border-secondary/15 bg-secondary/5 text-foreground/30 xs:size-32 sm:size-40 lg:size-48">
+      <FaPlus size={22} aria-hidden="true" />
     </div>
-    <p className="text-xs font-medium leading-snug text-foreground/50 sm:text-sm">
+    <p className="text-sm font-medium leading-snug text-foreground/50 sm:text-base">
       {label}
     </p>
   </div>
@@ -72,7 +72,7 @@ const CompetitionTeamSection = ({ team, open, onClose, onOpenPerson }) => {
   const roster = ROSTER_BY_TEAM[team.id] ?? [];
   const resolveRole = ROLE_BY_TEAM[team.id];
   const contentClass = project
-    ? "grid gap-8 lg:grid-cols-[1.15fr_0.85fr]"
+    ? "grid gap-6 lg:grid-cols-[0.85fr_1.15fr] lg:items-start"
     : "mx-auto max-w-2xl";
 
   const rosterBlock = (
@@ -84,13 +84,12 @@ const CompetitionTeamSection = ({ team, open, onClose, onOpenPerson }) => {
         <span className="text-xs text-foreground/40">{roster.length}</span>
       </div>
 
-      <div className="grid grid-cols-2 gap-3">
+      <div className="grid grid-cols-1 gap-3 xs:grid-cols-2 sm:gap-4">
         {roster.map((person) => (
           <PersonCard
             key={person.id}
             person={person}
             role={resolveRole ? resolveRole(person) : undefined}
-            compact
             onOpen={onOpenPerson}
           />
         ))}
@@ -138,18 +137,18 @@ const CompetitionTeamSection = ({ team, open, onClose, onOpenPerson }) => {
 
           <div className={contentClass}>
             {project && (
-              <div className="space-y-5">
-                <div className="flex-center rounded-xl border border-secondary/10 bg-radial-[at_50%_0%] from-primary/10 via-primary/5 to-transparent p-4">
+              <div className="space-y-3 sm:space-y-4">
+                <div className="flex-center rounded-xl border border-secondary/10 bg-radial-[at_50%_0%] from-primary/10 via-primary/5 to-transparent p-3">
                   <img
                     src={project.image}
                     alt={project.title}
                     loading="lazy"
                     decoding="async"
-                    className="h-48 w-full object-contain sm:h-64"
+                    className="h-36 w-full object-contain sm:h-44"
                   />
                 </div>
 
-                <p className="text-sm leading-relaxed text-foreground/70 sm:text-base">
+                <p className="text-sm leading-relaxed text-foreground/70">
                   {tx(project.fullDescription)}
                 </p>
 

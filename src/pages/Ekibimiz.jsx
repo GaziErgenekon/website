@@ -21,6 +21,8 @@ import { getGazisiberStats } from "../data/gazisiber";
 const getPersonFromSlug = (slug) =>
   slug ? peopleBySlug[slug] || null : null;
 
+const activeTeams = competitionTeams.filter((team) => team.active);
+
 const Ekibimiz = () => {
   const { t, lang } = useLanguage();
   const gazisiberStats = getGazisiberStats();
@@ -36,12 +38,10 @@ const Ekibimiz = () => {
   );
   const [openTeamId, setOpenTeamId] = useState(() => {
     const hashId = hash.replace(/^#/, "");
-    return competitionTeams.some(
-      (team) => team.active && team.id === hashId,
-    )
-      ? hashId
-      : null;
+    if (activeTeams.some((team) => team.id === hashId)) return hashId;
+    return activeTeams[0]?.id ?? null;
   });
+  const [autoRotate, setAutoRotate] = useState(true);
 
   useEffect(() => {
     setSelected(getPersonFromSlug(personSlug));
@@ -49,13 +49,47 @@ const Ekibimiz = () => {
 
   useEffect(() => {
     const hashId = hash.replace(/^#/, "");
-    if (
-      hashId &&
-      competitionTeams.some((team) => team.active && team.id === hashId)
-    ) {
+    if (activeTeams.some((team) => team.id === hashId)) {
       setOpenTeamId(hashId);
     }
   }, [hash]);
+
+  useEffect(() => {
+    if (!autoRotate || activeTeams.length < 2) return undefined;
+
+    const intervalId = window.setInterval(() => {
+      setOpenTeamId((currentId) => {
+        const currentIndex = activeTeams.findIndex(
+          (team) => team.id === currentId,
+        );
+        return activeTeams[(currentIndex + 1) % activeTeams.length].id;
+      });
+    }, 5000);
+
+    return () => window.clearInterval(intervalId);
+  }, [autoRotate]);
+
+  useEffect(() => {
+    if (!autoRotate) return undefined;
+
+    const stopAutoRotate = () => setAutoRotate(false);
+    const events = [
+      "pointermove",
+      "pointerdown",
+      "wheel",
+      "touchstart",
+      "keydown",
+    ];
+    events.forEach((event) =>
+      window.addEventListener(event, stopAutoRotate, { passive: true }),
+    );
+
+    return () => {
+      events.forEach((event) =>
+        window.removeEventListener(event, stopAutoRotate),
+      );
+    };
+  }, [autoRotate]);
 
   const updateUyeParam = (slug) => {
     const next = new URLSearchParams(searchParams);
@@ -71,6 +105,7 @@ const Ekibimiz = () => {
 
   const handleOpenPerson = (person) => {
     if (!person) return;
+    setAutoRotate(false);
     setSelected(person);
     updateUyeParam(person.slug);
   };
@@ -81,11 +116,13 @@ const Ekibimiz = () => {
   };
 
   const handleCloseTeam = () => {
+    setAutoRotate(false);
     setOpenTeamId(null);
   };
 
   const handleToggleTeam = (teamId) => {
     const next = openTeamId === teamId ? null : teamId;
+    setAutoRotate(false);
     setOpenTeamId(next);
 
     if (next) {
@@ -162,17 +199,15 @@ const Ekibimiz = () => {
           onToggleTeam={handleToggleTeam}
         />
 
-        {competitionTeams
-          .filter((team) => team.active)
-          .map((team) => (
-            <CompetitionTeamSection
-              key={team.id}
-              team={team}
-              open={openTeamId === team.id}
-              onClose={handleCloseTeam}
-              onOpenPerson={handleOpenPerson}
-            />
-          ))}
+        {activeTeams.map((team) => (
+          <CompetitionTeamSection
+            key={team.id}
+            team={team}
+            open={openTeamId === team.id}
+            onClose={handleCloseTeam}
+            onOpenPerson={handleOpenPerson}
+          />
+        ))}
 
       </div>
 
